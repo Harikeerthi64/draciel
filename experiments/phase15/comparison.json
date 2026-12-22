@@ -1,0 +1,334 @@
+{
+  "all": {
+    "baseline": {
+      "tp": 31,
+      "tn": 40,
+      "fp": 4,
+      "fn": 25,
+      "skips": 0,
+      "correct": 71,
+      "total": 100,
+      "balanced_accuracy": 0.7313311688311688
+    },
+    "candidate": {
+      "tp": 47,
+      "tn": 33,
+      "fp": 11,
+      "fn": 9,
+      "skips": 0,
+      "correct": 80,
+      "total": 100,
+      "balanced_accuracy": 0.7946428571428572
+    }
+  },
+  "direct": {
+    "baseline": {
+      "tp": 26,
+      "tn": 18,
+      "fp": 4,
+      "fn": 2,
+      "skips": 0,
+      "correct": 44,
+      "total": 50,
+      "balanced_accuracy": 0.8733766233766234
+    },
+    "candidate": {
+      "tp": 23,
+      "tn": 16,
+      "fp": 6,
+      "fn": 5,
+      "skips": 0,
+      "correct": 39,
+      "total": 50,
+      "balanced_accuracy": 0.7743506493506493
+    }
+  },
+  "playback": {
+    "baseline": {
+      "tp": 5,
+      "tn": 22,
+      "fp": 0,
+      "fn": 23,
+      "skips": 0,
+      "correct": 27,
+      "total": 50,
+      "balanced_accuracy": 0.5892857142857143
+    },
+    "candidate": {
+      "tp": 24,
+      "tn": 17,
+      "fp": 5,
+      "fn": 4,
+      "skips": 0,
+      "correct": 41,
+      "total": 50,
+      "balanced_accuracy": 0.8149350649350648
+    }
+  },
+  "la_all": {
+    "baseline": {
+      "tp": 12,
+      "tn": 20,
+      "fp": 0,
+      "fn": 8,
+      "skips": 0,
+      "correct": 32,
+      "total": 40,
+      "balanced_accuracy": 0.8
+    },
+    "candidate": {
+      "tp": 18,
+      "tn": 20,
+      "fp": 0,
+      "fn": 2,
+      "skips": 0,
+      "correct": 38,
+      "total": 40,
+      "balanced_accuracy": 0.95
+    }
+  },
+  "la_playback": {
+    "baseline": {
+      "tp": 2,
+      "tn": 10,
+      "fp": 0,
+      "fn": 8,
+      "skips": 0,
+      "correct": 12,
+      "total": 20,
+      "balanced_accuracy": 0.6
+    },
+    "candidate": {
+      "tp": 10,
+      "tn": 10,
+      "fp": 0,
+      "fn": 0,
+      "skips": 0,
+      "correct": 20,
+      "total": 20,
+      "balanced_accuracy": 1.0
+    }
+  },
+  "la_direct": {
+    "baseline": {
+      "tp": 10,
+      "tn": 10,
+      "fp": 0,
+      "fn": 0,
+      "skips": 0,
+      "correct": 20,
+      "total": 20,
+      "balanced_accuracy": 1.0
+    },
+    "candidate": {
+      "tp": 8,
+      "tn": 10,
+      "fp": 0,
+      "fn": 2,
+      "skips": 0,
+      "correct": 18,
+      "total": 20,
+      "balanced_accuracy": 0.9
+    }
+  },
+  "wild_all": {
+    "baseline": {
+      "tp": 6,
+      "tn": 11,
+      "fp": 1,
+      "fn": 6,
+      "skips": 0,
+      "correct": 17,
+      "total": 24,
+      "balanced_accuracy": 0.7083333333333333
+    },
+    "candidate": {
+      "tp": 9,
+      "tn": 10,
+      "fp": 2,
+      "fn": 3,
+      "skips": 0,
+      "correct": 19,
+      "total": 24,
+      "balanced_accuracy": 0.7916666666666667
+    }
+  },
+  "wild_playback": {
+    "baseline": {
+      "tp": 1,
+      "tn": 6,
+      "fp": 0,
+      "fn": 5,
+      "skips": 0,
+      "correct": 7,
+      "total": 12,
+      "balanced_accuracy": 0.5833333333333334
+    },
+    "candidate": {
+      "tp": 4,
+      "tn": 5,
+      "fp": 1,
+      "fn": 2,
+      "skips": 0,
+      "correct": 9,
+      "total": 12,
+      "balanced_accuracy": 0.75
+    }
+  },
+  "wild_direct": {
+    "baseline": {
+      "tp": 5,
+      "tn": 5,
+      "fp": 1,
+      "fn": 1,
+      "skips": 0,
+      "correct": 10,
+      "total": 12,
+      "balanced_accuracy": 0.8333333333333334
+    },
+    "candidate": {
+      "tp": 5,
+      "tn": 5,
+      "fp": 1,
+      "fn": 1,
+      "skips": 0,
+      "correct": 10,
+      "total": 12,
+      "balanced_accuracy": 0.8333333333333334
+    }
+  },
+  "telugu_all": {
+    "baseline": {
+      "tp": 7,
+      "tn": 9,
+      "fp": 3,
+      "fn": 5,
+      "skips": 0,
+      "correct": 16,
+      "total": 24,
+      "balanced_accuracy": 0.6666666666666667
+    },
+    "candidate": {
+      "tp": 12,
+      "tn": 3,
+      "fp": 9,
+      "fn": 0,
+      "skips": 0,
+      "correct": 15,
+      "total": 24,
+      "balanced_accuracy": 0.625
+    }
+  },
+  "telugu_playback": {
+    "baseline": {
+      "tp": 1,
+      "tn": 6,
+      "fp": 0,
+      "fn": 5,
+      "skips": 0,
+      "correct": 7,
+      "total": 12,
+      "balanced_accuracy": 0.5833333333333334
+    },
+    "candidate": {
+      "tp": 6,
+      "tn": 2,
+      "fp": 4,
+      "fn": 0,
+      "skips": 0,
+      "correct": 8,
+      "total": 12,
+      "balanced_accuracy": 0.6666666666666666
+    }
+  },
+  "telugu_direct": {
+    "baseline": {
+      "tp": 6,
+      "tn": 3,
+      "fp": 3,
+      "fn": 0,
+      "skips": 0,
+      "correct": 9,
+      "total": 12,
+      "balanced_accuracy": 0.75
+    },
+    "candidate": {
+      "tp": 6,
+      "tn": 1,
+      "fp": 5,
+      "fn": 0,
+      "skips": 0,
+      "correct": 7,
+      "total": 12,
+      "balanced_accuracy": 0.5833333333333334
+    }
+  },
+  "mlaad_all": {
+    "baseline": {
+      "tp": 6,
+      "tn": 0,
+      "fp": 0,
+      "fn": 6,
+      "skips": 0,
+      "correct": 6,
+      "total": 12,
+      "balanced_accuracy": null
+    },
+    "candidate": {
+      "tp": 8,
+      "tn": 0,
+      "fp": 0,
+      "fn": 4,
+      "skips": 0,
+      "correct": 8,
+      "total": 12,
+      "balanced_accuracy": null
+    }
+  },
+  "mlaad_playback": {
+    "baseline": {
+      "tp": 1,
+      "tn": 0,
+      "fp": 0,
+      "fn": 5,
+      "skips": 0,
+      "correct": 1,
+      "total": 6,
+      "balanced_accuracy": null
+    },
+    "candidate": {
+      "tp": 4,
+      "tn": 0,
+      "fp": 0,
+      "fn": 2,
+      "skips": 0,
+      "correct": 4,
+      "total": 6,
+      "balanced_accuracy": null
+    }
+  },
+  "mlaad_direct": {
+    "baseline": {
+      "tp": 5,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "skips": 0,
+      "correct": 5,
+      "total": 6,
+      "balanced_accuracy": null
+    },
+    "candidate": {
+      "tp": 4,
+      "tn": 0,
+      "fp": 0,
+      "fn": 2,
+      "skips": 0,
+      "correct": 4,
+      "total": 6,
+      "balanced_accuracy": null
+    }
+  },
+  "gate_passed": false,
+  "fusion_sha256": "3cb79ac18b4e5dbc41bf790063c32bb1698562aba920b8c4e53fa1c3c4b41c43"
+}

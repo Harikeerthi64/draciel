@@ -1,0 +1,100 @@
+[
+  {
+    "utterance_id": "LA_D_7399617",
+    "actual": "bonafide",
+    "report": {
+      "case_id": "6487472ee6f541aa8372e0b5846968b9",
+      "sha256": "cacc588875e13e28c688d70f256200b4fe2b3c9fa3534adce1a742a0cd740a6e",
+      "quality": {
+        "peak_before_gain": 0.999969482421875,
+        "rms_before_gain": 0.11865665477429108,
+        "clipped_fraction": 1.0317362056869299e-05,
+        "speech_seconds": 3.424,
+        "speech_coverage": 0.5652263629235277,
+        "flags": [],
+        "status": "ok"
+      },
+      "model": "AASIST",
+      "weights_sha256": "51d2d9cf0738172f61e2a384ec50a54a55363240f67c971ed55a92435bc1a1c0",
+      "raw_score": -5.512308120727539,
+      "synthetic_probability": 0.0007130969364210992,
+      "prediction": "genuine",
+      "raw_threshold": 1.0742918252944946,
+      "segments": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 4.0375,
+          "raw_score": -5.512308120727539,
+          "synthetic_probability": 0.0007130969364210992,
+          "prediction": "genuine"
+        },
+        {
+          "start_seconds": 2.01875,
+          "end_seconds": 6.05625,
+          "raw_score": -4.164222240447998,
+          "synthetic_probability": 0.004932122924275503,
+          "prediction": "genuine"
+        },
+        {
+          "start_seconds": 2.02025,
+          "end_seconds": 6.05775,
+          "raw_score": -4.37446928024292,
+          "synthetic_probability": 0.0036502129322590654,
+          "prediction": "genuine"
+        }
+      ],
+      "segment_disagreement": false,
+      "scope": "Official first 64600 samples, repeating short audio. Other windows are exploratory.",
+      "warning": "Development-calibrated estimates. Segment localization is unvalidated."
+    }
+  },
+  {
+    "utterance_id": "LA_D_1095842",
+    "actual": "spoof",
+    "report": {
+      "case_id": "88efbe29923345e2a9f11f381fb9215e",
+      "sha256": "e6b84ddb2114fa85276dde2a82a3eb4978628b00d2813c7e0f3d389edd456e66",
+      "quality": {
+        "peak_before_gain": 1.0,
+        "rms_before_gain": 0.14277657805487887,
+        "clipped_fraction": 1.8514918395497173e-05,
+        "speech_seconds": 6.5593125,
+        "speech_coverage": 0.9715610853445164,
+        "flags": [],
+        "status": "ok"
+      },
+      "model": "AASIST",
+      "weights_sha256": "51d2d9cf0738172f61e2a384ec50a54a55363240f67c971ed55a92435bc1a1c0",
+      "raw_score": 5.011003017425537,
+      "synthetic_probability": 0.9996234744647632,
+      "prediction": "synthetic",
+      "raw_threshold": 1.0742918252944946,
+      "segments": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 4.0375,
+          "raw_score": 5.011003017425537,
+          "synthetic_probability": 0.9996234744647632,
+          "prediction": "synthetic"
+        },
+        {
+          "start_seconds": 2.01875,
+          "end_seconds": 6.05625,
+          "raw_score": 4.5267863273620605,
+          "synthetic_probability": 0.9992449652305946,
+          "prediction": "synthetic"
+        },
+        {
+          "start_seconds": 2.7138125,
+          "end_seconds": 6.7513125,
+          "raw_score": 4.3837361335754395,
+          "synthetic_probability": 0.9990727212894441,
+          "prediction": "synthetic"
+        }
+      ],
+      "segment_disagreement": false,
+      "scope": "Official first 64600 samples, repeating short audio. Other windows are exploratory.",
+      "warning": "Development-calibrated estimates. Segment localization is unvalidated."
+    }
+  }
+]

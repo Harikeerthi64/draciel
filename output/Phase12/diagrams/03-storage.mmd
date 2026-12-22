@@ -1,0 +1,16 @@
+flowchart TD
+  A["React client<br/>Vite proxy on port 5173"]
+  B["FastAPI<br/>Local API on port 8000"]
+  C["Analysis worker<br/>One queued job at a time"]
+  D["Ollama<br/>Local model on port 11434"]
+  Z["cases<br/>Key, status, risk and verdict"]
+  E["recordings<br/>Audio bytes and metadata"]
+  F["artifacts<br/>Kind and JSON payload"]
+  G["events<br/>Time, stage and progress"]
+  A --> B
+  B --> C
+  C --> D
+  B --> Z
+  Z -->|1 to 1| E
+  Z -->|1 to many| F
+  Z -->|1 to many| G

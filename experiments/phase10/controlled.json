@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "case_id": "955924e2627749c88f4dc16343ccd0f4",
+  "assessment_sha256": "ec8429261394cd19016af8316d9de092f05929d6a405750868dc5bbc7b3c5525",
+  "generated_at": "2026-12-17T09:21:41.840172+00:00",
+  "generation": {
+    "mode": "ollama",
+    "model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "version": "0.40.23"
+    },
+    "attempts": 1,
+    "semantic_check": "passed",
+    "constraints": "Case-specific grammar and locked verdict"
+  },
+  "classification": "inconclusive",
+  "synthetic_speech_risk": "medium",
+  "review_required": true,
+  "summary": "The assessment is inconclusive. The detectors disagree and different windows yielded different predictions. Further review is needed.",
+  "technical": "The selected fusion method favored genuine speech, but the disagreement remains unresolved.",
+  "prose_refs": [
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E10",
+    "E11"
+  ],
+  "risk_explanation": "The investigation assigned medium synthetic-speech risk. Conflicting evidence requires review.",
+  "detector_estimates": [
+    {
+      "ref": "E04",
+      "model": "Logistic regression",
+      "estimate": 0.005990664940327406,
+      "prediction": "genuine"
+    },
+    {
+      "ref": "E05",
+      "model": "Random forest",
+      "estimate": 0.9775240840601807,
+      "prediction": "synthetic"
+    },
+    {
+      "ref": "E06",
+      "model": "XGBoost",
+      "estimate": 0.25679945756917166,
+      "prediction": "synthetic"
+    },
+    {
+      "ref": "E07",
+      "model": "AASIST",
+      "estimate": 0.0019039396740009396,
+      "prediction": "genuine"
+    }
+  ],
+  "evidence": [
+    {
+      "text": "Speech was detected in 77.4% of the recording.",
+      "refs": [
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "text": "Logistic regression and AASIST classified the recording as genuine.",
+      "refs": [
+        "E04",
+        "E07"
+      ]
+    },
+    {
+      "text": "Random forest and XGBoost classified the recording as synthetic.",
+      "refs": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "text": "The selected fusion method favored genuine speech. It combines the same detector outputs and adds no independent vote.",
+      "refs": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "text": "AASIST first differed from its initial prediction in the window from 4.0375 to 8.0750 seconds. This window cannot establish an edit boundary.",
+      "refs": [
+        "E07"
+      ]
+    },
+    {
+      "text": "Reanalysis reproduced the detector decisions and left the conflict unresolved.",
+      "refs": [
+        "E01",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ]
+    },
+    {
+      "text": "The largest recorded TreeSHAP contribution, mfcc_00_min (+4.560), pushed the XGBoost raw score toward synthetic. This describes model behavior only.",
+      "refs": [
+        "E06",
+        "E08",
+        "E09"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start_seconds": 0.0,
+      "end_seconds": 4.0375,
+      "raw_score": -4.828397750854492,
+      "synthetic_probability": 0.0019039396740009396,
+      "prediction": "genuine"
+    },
+    {
+      "start_seconds": 2.01875,
+      "end_seconds": 6.05625,
+      "raw_score": -2.309279680252075,
+      "synthetic_probability": 0.066595791500845,
+      "prediction": "genuine"
+    },
+    {
+      "start_seconds": 4.0375,
+      "end_seconds": 8.075,
+      "raw_score": 6.7436113357543945,
+      "synthetic_probability": 0.9999688016161513,
+      "prediction": "synthetic"
+    }
+  ],
+  "limitations": [
+    "Risk is a policy category. It does not establish authenticity or speaker identity.",
+    "Model estimates are experimental. Shared features can lead to correlated errors."
+  ]
+}

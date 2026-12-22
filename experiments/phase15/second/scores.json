@@ -1,0 +1,2547 @@
+[
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0001",
+    "y": 0,
+    "seed": 260000,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_1921321",
+      "LA_E_3299128",
+      "LA_E_1793461",
+      "LA_E_7017795",
+      "LA_E_2050154"
+    ],
+    "baseline": 0.39247281475836987,
+    "candidate": 0.23867401374409133,
+    "inputs": {
+      "paired_xgboost": 0.5196137428283691,
+      "dynamic_logistic": 1.1478167099642054,
+      "aasist_mean": -2.2788588851690292
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0001",
+    "y": 0,
+    "seed": 260000,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_1921321",
+      "LA_E_3299128",
+      "LA_E_1793461",
+      "LA_E_7017795",
+      "LA_E_2050154"
+    ],
+    "baseline": 0.08352729590027083,
+    "candidate": 0.25171881257198303,
+    "inputs": {
+      "paired_xgboost": -0.5825311541557312,
+      "dynamic_logistic": -2.326174542332013,
+      "aasist_mean": 1.2191803753376007
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0001",
+    "y": 1,
+    "seed": 260000,
+    "seconds": 14,
+    "play": false,
+    "attack": "A17",
+    "ids": [
+      "LA_E_5941186",
+      "LA_E_9890776",
+      "LA_E_5856070",
+      "LA_E_9775527"
+    ],
+    "baseline": 0.8615516542505415,
+    "candidate": 0.5436212629299623,
+    "inputs": {
+      "paired_xgboost": -0.06025980785489082,
+      "dynamic_logistic": 2.5019639315399265,
+      "aasist_mean": 2.602121447523435
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0001",
+    "y": 1,
+    "seed": 260000,
+    "seconds": 14,
+    "play": true,
+    "attack": "A17",
+    "ids": [
+      "LA_E_5941186",
+      "LA_E_9890776",
+      "LA_E_5856070",
+      "LA_E_9775527"
+    ],
+    "baseline": 0.18102576976232654,
+    "candidate": 0.5872090043567502,
+    "inputs": {
+      "paired_xgboost": 0.529956042766571,
+      "dynamic_logistic": 0.47158036159464256,
+      "aasist_mean": 3.5866006215413413
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0009",
+    "y": 0,
+    "seed": 260001,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_1925654",
+      "LA_E_3899988",
+      "LA_E_2717073",
+      "LA_E_9068947"
+    ],
+    "baseline": 0.2560889615382483,
+    "candidate": 0.07060387716491576,
+    "inputs": {
+      "paired_xgboost": -0.47803473472595215,
+      "dynamic_logistic": -5.870692662071635,
+      "aasist_mean": -2.453999181588491
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0009",
+    "y": 0,
+    "seed": 260001,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_1925654",
+      "LA_E_3899988",
+      "LA_E_2717073",
+      "LA_E_9068947"
+    ],
+    "baseline": 0.1114997602518234,
+    "candidate": 0.3088054590708351,
+    "inputs": {
+      "paired_xgboost": 0.15808942914009094,
+      "dynamic_logistic": 0.19115007401124373,
+      "aasist_mean": -0.020639806985855103
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0009",
+    "y": 1,
+    "seed": 260001,
+    "seconds": 14,
+    "play": false,
+    "attack": "A18",
+    "ids": [
+      "LA_E_2009570",
+      "LA_E_5852180",
+      "LA_E_3768251",
+      "LA_E_7449264",
+      "LA_E_7226311"
+    ],
+    "baseline": 0.4136107656317702,
+    "candidate": 0.17858535489035784,
+    "inputs": {
+      "paired_xgboost": -2.0141401290893555,
+      "dynamic_logistic": -0.47789015480478714,
+      "aasist_mean": 0.4482477108637492
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0009",
+    "y": 1,
+    "seed": 260001,
+    "seconds": 14,
+    "play": true,
+    "attack": "A18",
+    "ids": [
+      "LA_E_2009570",
+      "LA_E_5852180",
+      "LA_E_3768251",
+      "LA_E_7449264",
+      "LA_E_7226311"
+    ],
+    "baseline": 0.22829013138896115,
+    "candidate": 0.4149143062544797,
+    "inputs": {
+      "paired_xgboost": 0.7565971612930298,
+      "dynamic_logistic": -1.5425434146285557,
+      "aasist_mean": 1.8334652309616406
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0024",
+    "y": 0,
+    "seed": 260002,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_2981475",
+      "LA_E_8535892",
+      "LA_E_5831519",
+      "LA_E_7580717"
+    ],
+    "baseline": 0.19989644562554085,
+    "candidate": 0.07752455872531247,
+    "inputs": {
+      "paired_xgboost": -2.7736029624938965,
+      "dynamic_logistic": 0.7828374388909722,
+      "aasist_mean": -2.7332101265589395
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0024",
+    "y": 0,
+    "seed": 260002,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_2981475",
+      "LA_E_8535892",
+      "LA_E_5831519",
+      "LA_E_7580717"
+    ],
+    "baseline": 0.06524099912362631,
+    "candidate": 0.08316770951492918,
+    "inputs": {
+      "paired_xgboost": -1.9755743741989136,
+      "dynamic_logistic": -1.378852273163984,
+      "aasist_mean": -2.309894323348999
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0024",
+    "y": 1,
+    "seed": 260002,
+    "seconds": 14,
+    "play": false,
+    "attack": "A19",
+    "ids": [
+      "LA_E_2958512",
+      "LA_E_1358927",
+      "LA_E_2216439",
+      "LA_E_1623011"
+    ],
+    "baseline": 0.9207070496760774,
+    "candidate": 0.3758737963260358,
+    "inputs": {
+      "paired_xgboost": 0.7055607438087463,
+      "dynamic_logistic": 2.624853459166132,
+      "aasist_mean": -0.9180406133333842
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0024",
+    "y": 1,
+    "seed": 260002,
+    "seconds": 14,
+    "play": true,
+    "attack": "A19",
+    "ids": [
+      "LA_E_2958512",
+      "LA_E_1358927",
+      "LA_E_2216439",
+      "LA_E_1623011"
+    ],
+    "baseline": 0.20473099358885932,
+    "candidate": 0.3325641963254913,
+    "inputs": {
+      "paired_xgboost": 0.43045559525489807,
+      "dynamic_logistic": 2.6747179696435524,
+      "aasist_mean": -1.2889929885665576
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0002",
+    "y": 0,
+    "seed": 260003,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_8496261",
+      "LA_E_3795272",
+      "LA_E_7627670"
+    ],
+    "baseline": 0.24475687972712148,
+    "candidate": 0.057914024399250474,
+    "inputs": {
+      "paired_xgboost": -1.6022424697875977,
+      "dynamic_logistic": -3.050962473230914,
+      "aasist_mean": -3.30990833354493
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0002",
+    "y": 0,
+    "seed": 260003,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_8496261",
+      "LA_E_3795272",
+      "LA_E_7627670"
+    ],
+    "baseline": 0.11846943494390111,
+    "candidate": 0.16602026301062753,
+    "inputs": {
+      "paired_xgboost": -1.3855935335159302,
+      "dynamic_logistic": 0.7185507578208443,
+      "aasist_mean": -1.3035826658209164
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0002",
+    "y": 1,
+    "seed": 260003,
+    "seconds": 14,
+    "play": false,
+    "attack": "A07",
+    "ids": [
+      "LA_E_8997546",
+      "LA_E_6147917",
+      "LA_E_5110558",
+      "LA_E_1244317",
+      "LA_E_6799410",
+      "LA_E_3595769",
+      "LA_E_3160974"
+    ],
+    "baseline": 0.9685609785482796,
+    "candidate": 0.677449908061054,
+    "inputs": {
+      "paired_xgboost": 0.7864740490913391,
+      "dynamic_logistic": 4.224858266291215,
+      "aasist_mean": 2.6855711539586387
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0002",
+    "y": 1,
+    "seed": 260003,
+    "seconds": 14,
+    "play": true,
+    "attack": "A07",
+    "ids": [
+      "LA_E_8997546",
+      "LA_E_6147917",
+      "LA_E_5110558",
+      "LA_E_1244317",
+      "LA_E_6799410",
+      "LA_E_3595769",
+      "LA_E_3160974"
+    ],
+    "baseline": 0.07536362615798058,
+    "candidate": 0.7583826442838825,
+    "inputs": {
+      "paired_xgboost": 2.0515544414520264,
+      "dynamic_logistic": 3.9067068093541164,
+      "aasist_mean": 2.7248628536860147
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0043",
+    "y": 0,
+    "seed": 260004,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_7755673",
+      "LA_E_6502313",
+      "LA_E_9790629",
+      "LA_E_9943339",
+      "LA_E_3779448"
+    ],
+    "baseline": 0.2951843847727069,
+    "candidate": 0.17050031218911008,
+    "inputs": {
+      "paired_xgboost": 0.574664294719696,
+      "dynamic_logistic": 1.6640504272411816,
+      "aasist_mean": -4.163475712140401
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0043",
+    "y": 0,
+    "seed": 260004,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_7755673",
+      "LA_E_6502313",
+      "LA_E_9790629",
+      "LA_E_9943339",
+      "LA_E_3779448"
+    ],
+    "baseline": 0.09670717210880424,
+    "candidate": 0.49848868134746005,
+    "inputs": {
+      "paired_xgboost": 1.7485612630844116,
+      "dynamic_logistic": -0.44063491978543734,
+      "aasist_mean": 1.2270357633630435
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0043",
+    "y": 1,
+    "seed": 260004,
+    "seconds": 14,
+    "play": false,
+    "attack": "A08",
+    "ids": [
+      "LA_E_6003345",
+      "LA_E_5185674",
+      "LA_E_6700954",
+      "LA_E_8121731",
+      "LA_E_1019949",
+      "LA_E_9187139"
+    ],
+    "baseline": 0.9821009317216596,
+    "candidate": 0.9395237570752919,
+    "inputs": {
+      "paired_xgboost": 2.483757734298706,
+      "dynamic_logistic": 4.61237682571133,
+      "aasist_mean": 7.639086167017619
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0043",
+    "y": 1,
+    "seed": 260004,
+    "seconds": 14,
+    "play": true,
+    "attack": "A08",
+    "ids": [
+      "LA_E_6003345",
+      "LA_E_5185674",
+      "LA_E_6700954",
+      "LA_E_8121731",
+      "LA_E_1019949",
+      "LA_E_9187139"
+    ],
+    "baseline": 0.20290036727993474,
+    "candidate": 0.6644358156764911,
+    "inputs": {
+      "paired_xgboost": 2.1130001544952393,
+      "dynamic_logistic": -2.0681465020071954,
+      "aasist_mean": 4.148687402407329
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0047",
+    "y": 0,
+    "seed": 260005,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_2526979",
+      "LA_E_4655250",
+      "LA_E_9436645",
+      "LA_E_5996278"
+    ],
+    "baseline": 0.049673458764673585,
+    "candidate": 0.014369069390222417,
+    "inputs": {
+      "paired_xgboost": -3.1042261123657227,
+      "dynamic_logistic": -5.080542377400343,
+      "aasist_mean": -5.584720532099406
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0047",
+    "y": 0,
+    "seed": 260005,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_2526979",
+      "LA_E_4655250",
+      "LA_E_9436645",
+      "LA_E_5996278"
+    ],
+    "baseline": 0.1335063045842041,
+    "candidate": 0.33903429579511984,
+    "inputs": {
+      "paired_xgboost": 0.4747159481048584,
+      "dynamic_logistic": -0.20169398162746166,
+      "aasist_mean": 0.2930552860101064
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0047",
+    "y": 1,
+    "seed": 260005,
+    "seconds": 14,
+    "play": false,
+    "attack": "A09",
+    "ids": [
+      "LA_E_7586586",
+      "LA_E_2934016",
+      "LA_E_3590522",
+      "LA_E_5755658",
+      "LA_E_6393504",
+      "LA_E_5111859"
+    ],
+    "baseline": 0.9975308290653544,
+    "candidate": 0.9900493799911376,
+    "inputs": {
+      "paired_xgboost": 3.938108205795288,
+      "dynamic_logistic": 11.159529519363453,
+      "aasist_mean": 9.092744827270508
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0047",
+    "y": 1,
+    "seed": 260005,
+    "seconds": 14,
+    "play": true,
+    "attack": "A09",
+    "ids": [
+      "LA_E_7586586",
+      "LA_E_2934016",
+      "LA_E_3590522",
+      "LA_E_5755658",
+      "LA_E_6393504",
+      "LA_E_5111859"
+    ],
+    "baseline": 0.13331550825977526,
+    "candidate": 0.8664619598162663,
+    "inputs": {
+      "paired_xgboost": 2.231266975402832,
+      "dynamic_logistic": 5.639387575278767,
+      "aasist_mean": 4.2249646584192915
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0018",
+    "y": 0,
+    "seed": 260006,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_5988729",
+      "LA_E_2696932",
+      "LA_E_5960574",
+      "LA_E_2010621",
+      "LA_E_4631462"
+    ],
+    "baseline": 0.07869583241978848,
+    "candidate": 0.05147745653202809,
+    "inputs": {
+      "paired_xgboost": -1.5569183826446533,
+      "dynamic_logistic": -0.6313190823150334,
+      "aasist_mean": -5.110565622647603
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0018",
+    "y": 0,
+    "seed": 260006,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_5988729",
+      "LA_E_2696932",
+      "LA_E_5960574",
+      "LA_E_2010621",
+      "LA_E_4631462"
+    ],
+    "baseline": 0.05956925532205745,
+    "candidate": 0.08411509155331322,
+    "inputs": {
+      "paired_xgboost": -1.7431702613830566,
+      "dynamic_logistic": -4.078092527196469,
+      "aasist_mean": -1.12032546599706
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0018",
+    "y": 1,
+    "seed": 260006,
+    "seconds": 14,
+    "play": false,
+    "attack": "A10",
+    "ids": [
+      "LA_E_7573703",
+      "LA_E_1947442",
+      "LA_E_3479331",
+      "LA_E_4959322",
+      "LA_E_3631879"
+    ],
+    "baseline": 0.932256270321045,
+    "candidate": 0.5706523166748255,
+    "inputs": {
+      "paired_xgboost": 1.5695080757141113,
+      "dynamic_logistic": 4.3902579291084685,
+      "aasist_mean": -0.059940844774246216
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0018",
+    "y": 1,
+    "seed": 260006,
+    "seconds": 14,
+    "play": true,
+    "attack": "A10",
+    "ids": [
+      "LA_E_7573703",
+      "LA_E_1947442",
+      "LA_E_3479331",
+      "LA_E_4959322",
+      "LA_E_3631879"
+    ],
+    "baseline": 0.10652556288179332,
+    "candidate": 0.6402921222326449,
+    "inputs": {
+      "paired_xgboost": 2.351276159286499,
+      "dynamic_logistic": -0.2743842774770613,
+      "aasist_mean": 2.5041134357452393
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0006",
+    "y": 0,
+    "seed": 260007,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_9022942",
+      "LA_E_7685431",
+      "LA_E_8095708",
+      "LA_E_6649997"
+    ],
+    "baseline": 0.0798028831449207,
+    "candidate": 0.02613422871772978,
+    "inputs": {
+      "paired_xgboost": -3.078274726867676,
+      "dynamic_logistic": -2.3653730779810775,
+      "aasist_mean": -4.8372587362925215
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0006",
+    "y": 0,
+    "seed": 260007,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_9022942",
+      "LA_E_7685431",
+      "LA_E_8095708",
+      "LA_E_6649997"
+    ],
+    "baseline": 0.29159405561129015,
+    "candidate": 0.2200511550543145,
+    "inputs": {
+      "paired_xgboost": -0.25400295853614807,
+      "dynamic_logistic": -3.3235476901305754,
+      "aasist_mean": 0.6941071550051371
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0006",
+    "y": 1,
+    "seed": 260007,
+    "seconds": 14,
+    "play": false,
+    "attack": "A11",
+    "ids": [
+      "LA_E_1056646",
+      "LA_E_6282667",
+      "LA_E_6289045",
+      "LA_E_6546923"
+    ],
+    "baseline": 0.9901764223157631,
+    "candidate": 0.9258765050897868,
+    "inputs": {
+      "paired_xgboost": 3.7895798683166504,
+      "dynamic_logistic": 6.097808748167983,
+      "aasist_mean": 4.404619097709656
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0006",
+    "y": 1,
+    "seed": 260007,
+    "seconds": 14,
+    "play": true,
+    "attack": "A11",
+    "ids": [
+      "LA_E_1056646",
+      "LA_E_6282667",
+      "LA_E_6289045",
+      "LA_E_6546923"
+    ],
+    "baseline": 0.14636167256684257,
+    "candidate": 0.5960838279958307,
+    "inputs": {
+      "paired_xgboost": 1.016918659210205,
+      "dynamic_logistic": 0.03630083416558527,
+      "aasist_mean": 3.338110407193502
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0016",
+    "y": 0,
+    "seed": 260008,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_5560200",
+      "LA_E_2739746",
+      "LA_E_3574082",
+      "LA_E_4887012",
+      "LA_E_5291122",
+      "LA_E_1962518"
+    ],
+    "baseline": 0.19387231212577072,
+    "candidate": 0.042800120316812754,
+    "inputs": {
+      "paired_xgboost": -2.964855670928955,
+      "dynamic_logistic": -0.5169647306652871,
+      "aasist_mean": -4.101978222529094
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0016",
+    "y": 0,
+    "seed": 260008,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_5560200",
+      "LA_E_2739746",
+      "LA_E_3574082",
+      "LA_E_4887012",
+      "LA_E_5291122",
+      "LA_E_1962518"
+    ],
+    "baseline": 0.1516669655235273,
+    "candidate": 0.5495794037974848,
+    "inputs": {
+      "paired_xgboost": -1.0387085676193237,
+      "dynamic_logistic": 1.9270116084737436,
+      "aasist_mean": 4.230509281158447
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0016",
+    "y": 1,
+    "seed": 260008,
+    "seconds": 14,
+    "play": false,
+    "attack": "A12",
+    "ids": [
+      "LA_E_8799238",
+      "LA_E_6054219",
+      "LA_E_1592585",
+      "LA_E_7286441",
+      "LA_E_8071811"
+    ],
+    "baseline": 0.8061756332151517,
+    "candidate": 0.7230987592029658,
+    "inputs": {
+      "paired_xgboost": 2.751816987991333,
+      "dynamic_logistic": 5.540792646505123,
+      "aasist_mean": 0.2998710672060649
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0016",
+    "y": 1,
+    "seed": 260008,
+    "seconds": 14,
+    "play": true,
+    "attack": "A12",
+    "ids": [
+      "LA_E_8799238",
+      "LA_E_6054219",
+      "LA_E_1592585",
+      "LA_E_7286441",
+      "LA_E_8071811"
+    ],
+    "baseline": 0.13070706963336615,
+    "candidate": 0.6797579382390618,
+    "inputs": {
+      "paired_xgboost": 2.5434441566467285,
+      "dynamic_logistic": -0.5366109980030567,
+      "aasist_mean": 3.043611526489258
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0037",
+    "y": 0,
+    "seed": 260009,
+    "seconds": 14,
+    "play": false,
+    "attack": "-",
+    "ids": [
+      "LA_E_8085077",
+      "LA_E_6158294",
+      "LA_E_8179460",
+      "LA_E_1847184",
+      "LA_E_6693368"
+    ],
+    "baseline": 0.13601965800911714,
+    "candidate": 0.059847348381574524,
+    "inputs": {
+      "paired_xgboost": -2.2678332328796387,
+      "dynamic_logistic": -2.577491725247075,
+      "aasist_mean": -2.5950536777575812
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0037",
+    "y": 0,
+    "seed": 260009,
+    "seconds": 14,
+    "play": true,
+    "attack": "-",
+    "ids": [
+      "LA_E_8085077",
+      "LA_E_6158294",
+      "LA_E_8179460",
+      "LA_E_1847184",
+      "LA_E_6693368"
+    ],
+    "baseline": 0.04414814985734025,
+    "candidate": 0.1741812514224279,
+    "inputs": {
+      "paired_xgboost": -0.18401029706001282,
+      "dynamic_logistic": -1.0050266597328106,
+      "aasist_mean": -1.690543179710706
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0037",
+    "y": 1,
+    "seed": 260009,
+    "seconds": 14,
+    "play": false,
+    "attack": "A13",
+    "ids": [
+      "LA_E_5970960",
+      "LA_E_6761377",
+      "LA_E_2936623",
+      "LA_E_6871859",
+      "LA_E_9939077"
+    ],
+    "baseline": 0.9264746103221718,
+    "candidate": 0.8461065642617219,
+    "inputs": {
+      "paired_xgboost": 1.6111884117126465,
+      "dynamic_logistic": 7.118210449172871,
+      "aasist_mean": 3.615218162536621
+    }
+  },
+  {
+    "split": "test",
+    "domain": "la",
+    "speaker": "LA_0037",
+    "y": 1,
+    "seed": 260009,
+    "seconds": 14,
+    "play": true,
+    "attack": "A13",
+    "ids": [
+      "LA_E_5970960",
+      "LA_E_6761377",
+      "LA_E_2936623",
+      "LA_E_6871859",
+      "LA_E_9939077"
+    ],
+    "baseline": 0.8241688459945732,
+    "candidate": 0.9373005330448366,
+    "inputs": {
+      "paired_xgboost": 3.722705364227295,
+      "dynamic_logistic": 9.261297475798301,
+      "aasist_mean": 3.459511399269104
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "19",
+    "y": 0,
+    "seed": 260000,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_2972",
+      "ITW_1250",
+      "ITW_2224",
+      "ITW_3873",
+      "ITW_256",
+      "ITW_3533",
+      "ITW_75",
+      "ITW_554"
+    ],
+    "baseline": 0.1704995893361802,
+    "candidate": 0.10939263240974359,
+    "inputs": {
+      "paired_xgboost": -2.6234335899353027,
+      "dynamic_logistic": -3.0390781242433986,
+      "aasist_mean": 0.4976786623398463
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "19",
+    "y": 0,
+    "seed": 260000,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_2972",
+      "ITW_1250",
+      "ITW_2224",
+      "ITW_3873",
+      "ITW_256",
+      "ITW_3533",
+      "ITW_75",
+      "ITW_554"
+    ],
+    "baseline": 0.13846028046433814,
+    "candidate": 0.482663879816378,
+    "inputs": {
+      "paired_xgboost": -0.19714801013469696,
+      "dynamic_logistic": 1.801801798589878,
+      "aasist_mean": 2.2563553949197135
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "19",
+    "y": 1,
+    "seed": 260000,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_1205",
+      "ITW_3430",
+      "ITW_536",
+      "ITW_3898"
+    ],
+    "baseline": 0.5452467492599262,
+    "candidate": 0.5452467492599262
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "19",
+    "y": 1,
+    "seed": 260000,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_1205",
+      "ITW_3430",
+      "ITW_536",
+      "ITW_3898"
+    ],
+    "baseline": 0.11847264496942547,
+    "candidate": 0.6721175417130612,
+    "inputs": {
+      "paired_xgboost": 1.2516063451766968,
+      "dynamic_logistic": 4.173855453820751,
+      "aasist_mean": 2.037253806988398
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "39",
+    "y": 0,
+    "seed": 260001,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_2105",
+      "ITW_3261"
+    ],
+    "baseline": 0.5562138727552866,
+    "candidate": 0.26985989970589763,
+    "inputs": {
+      "paired_xgboost": -0.259417861700058,
+      "dynamic_logistic": -2.687534378878076,
+      "aasist_mean": 1.3474647502104442
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "39",
+    "y": 0,
+    "seed": 260001,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_2105",
+      "ITW_3261"
+    ],
+    "baseline": 0.538342226433246,
+    "candidate": 0.48612071273119084,
+    "inputs": {
+      "paired_xgboost": 0.7004921436309814,
+      "dynamic_logistic": -0.4625216029972101,
+      "aasist_mean": 2.380401134490967
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "39",
+    "y": 1,
+    "seed": 260001,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_297",
+      "ITW_1171",
+      "ITW_3159",
+      "ITW_3331",
+      "ITW_1735",
+      "ITW_560"
+    ],
+    "baseline": 0.8118038208659716,
+    "candidate": 0.23954935016838116,
+    "inputs": {
+      "paired_xgboost": -1.3513524532318115,
+      "dynamic_logistic": 0.8295496242117268,
+      "aasist_mean": 0.2686673402786255
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "39",
+    "y": 1,
+    "seed": 260001,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_297",
+      "ITW_1171",
+      "ITW_3159",
+      "ITW_3331",
+      "ITW_1735",
+      "ITW_560"
+    ],
+    "baseline": 0.26191805326357465,
+    "candidate": 0.5950123196315095,
+    "inputs": {
+      "paired_xgboost": 0.405352920293808,
+      "dynamic_logistic": 2.9175687151678797,
+      "aasist_mean": 2.5588183545817933
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "49",
+    "y": 0,
+    "seed": 260002,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_3677",
+      "ITW_1625",
+      "ITW_1733",
+      "ITW_1151",
+      "ITW_3194"
+    ],
+    "baseline": 0.1807046465632965,
+    "candidate": 0.07303220406238299,
+    "inputs": {
+      "paired_xgboost": -3.1126365661621094,
+      "dynamic_logistic": -5.058541394509691,
+      "aasist_mean": 0.5702363370607296
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "49",
+    "y": 0,
+    "seed": 260002,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_3677",
+      "ITW_1625",
+      "ITW_1733",
+      "ITW_1151",
+      "ITW_3194"
+    ],
+    "baseline": 0.07590477011399294,
+    "candidate": 0.21578924118573112,
+    "inputs": {
+      "paired_xgboost": -0.9113869071006775,
+      "dynamic_logistic": -0.8202954313524167,
+      "aasist_mean": 0.09894649125635624
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "49",
+    "y": 1,
+    "seed": 260002,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_3627",
+      "ITW_1697",
+      "ITW_3461",
+      "ITW_2375"
+    ],
+    "baseline": 0.8744263465363569,
+    "candidate": 0.6906555157893809,
+    "inputs": {
+      "paired_xgboost": 1.6709012985229492,
+      "dynamic_logistic": 4.332337533778821,
+      "aasist_mean": 1.73547858496507
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "49",
+    "y": 1,
+    "seed": 260002,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_3627",
+      "ITW_1697",
+      "ITW_3461",
+      "ITW_2375"
+    ],
+    "baseline": 0.09950910901279636,
+    "candidate": 0.2734673882450849,
+    "inputs": {
+      "paired_xgboost": -0.4906471371650696,
+      "dynamic_logistic": -0.8488536044871084,
+      "aasist_mean": 0.7263925274213155
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "43",
+    "y": 0,
+    "seed": 260003,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_1936",
+      "ITW_3054",
+      "ITW_3609",
+      "ITW_608",
+      "ITW_3662"
+    ],
+    "baseline": 0.7356495270264714,
+    "candidate": 0.3756397273485021,
+    "inputs": {
+      "paired_xgboost": -0.6507441401481628,
+      "dynamic_logistic": -3.8744297901795743,
+      "aasist_mean": 4.251126130421956
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "43",
+    "y": 0,
+    "seed": 260003,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_1936",
+      "ITW_3054",
+      "ITW_3609",
+      "ITW_608",
+      "ITW_3662"
+    ],
+    "baseline": 0.07976228830385129,
+    "candidate": 0.22513918574096817,
+    "inputs": {
+      "paired_xgboost": -1.0595240592956543,
+      "dynamic_logistic": -2.6519624912381934,
+      "aasist_mean": 1.4599564323822658
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "43",
+    "y": 1,
+    "seed": 260003,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_3492",
+      "ITW_3936"
+    ],
+    "baseline": 0.9281650597273232,
+    "candidate": 0.8978604227368706,
+    "inputs": {
+      "paired_xgboost": 2.95013427734375,
+      "dynamic_logistic": 6.298498786156056,
+      "aasist_mean": 4.074873248736064
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "43",
+    "y": 1,
+    "seed": 260003,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_3492",
+      "ITW_3936"
+    ],
+    "baseline": 0.6471305619065777,
+    "candidate": 0.4787893332403037,
+    "inputs": {
+      "paired_xgboost": 0.054251763969659805,
+      "dynamic_logistic": 0.043754750957208266,
+      "aasist_mean": 2.818925062815348
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "41",
+    "y": 0,
+    "seed": 260004,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_1187",
+      "ITW_762",
+      "ITW_510",
+      "ITW_3146"
+    ],
+    "baseline": 0.22622775907037462,
+    "candidate": 0.1637816078563832,
+    "inputs": {
+      "paired_xgboost": -2.371912717819214,
+      "dynamic_logistic": -2.2147001632590237,
+      "aasist_mean": 1.443779045715928
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "41",
+    "y": 0,
+    "seed": 260004,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_1187",
+      "ITW_762",
+      "ITW_510",
+      "ITW_3146"
+    ],
+    "baseline": 0.14388852647864572,
+    "candidate": 0.18687875418730623,
+    "inputs": {
+      "paired_xgboost": -2.1180837154388428,
+      "dynamic_logistic": -1.7358113347087967,
+      "aasist_mean": 1.452035943667094
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "41",
+    "y": 1,
+    "seed": 260004,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_3172",
+      "ITW_1867",
+      "ITW_1407",
+      "ITW_1974",
+      "ITW_2765",
+      "ITW_3092",
+      "ITW_3312"
+    ],
+    "baseline": 0.9447918683079124,
+    "candidate": 0.8258849739474043,
+    "inputs": {
+      "paired_xgboost": 4.431031227111816,
+      "dynamic_logistic": 4.014213501935327,
+      "aasist_mean": 1.172177478671074
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "41",
+    "y": 1,
+    "seed": 260004,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_3172",
+      "ITW_1867",
+      "ITW_1407",
+      "ITW_1974",
+      "ITW_2765",
+      "ITW_3092",
+      "ITW_3312"
+    ],
+    "baseline": 0.23835998378542458,
+    "candidate": 0.5166691912710376,
+    "inputs": {
+      "paired_xgboost": 0.8912273049354553,
+      "dynamic_logistic": 1.681594663877667,
+      "aasist_mean": 1.4437549511591594
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "47",
+    "y": 0,
+    "seed": 260005,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_3376",
+      "ITW_1949",
+      "ITW_3669",
+      "ITW_1823"
+    ],
+    "baseline": 0.4284413180165387,
+    "candidate": 0.4429194572269312,
+    "inputs": {
+      "paired_xgboost": -0.4528939127922058,
+      "dynamic_logistic": -1.8957642342587597,
+      "aasist_mean": 3.9648046096165976
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "47",
+    "y": 0,
+    "seed": 260005,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_3376",
+      "ITW_1949",
+      "ITW_3669",
+      "ITW_1823"
+    ],
+    "baseline": 0.10844373784630654,
+    "candidate": 0.40006538282164406,
+    "inputs": {
+      "paired_xgboost": 0.4850858747959137,
+      "dynamic_logistic": -1.7661918893374793,
+      "aasist_mean": 2.0707110365231833
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "47",
+    "y": 1,
+    "seed": 260005,
+    "seconds": 14,
+    "play": false,
+    "attack": "wild",
+    "ids": [
+      "ITW_1237",
+      "ITW_2732",
+      "ITW_2390",
+      "ITW_2984"
+    ],
+    "baseline": 0.7498205233178509,
+    "candidate": 0.4680096156153681,
+    "inputs": {
+      "paired_xgboost": 0.39267703890800476,
+      "dynamic_logistic": -1.6703023431187312,
+      "aasist_mean": 3.1471228698889413
+    }
+  },
+  {
+    "split": "test",
+    "domain": "wild",
+    "speaker": "47",
+    "y": 1,
+    "seed": 260005,
+    "seconds": 14,
+    "play": true,
+    "attack": "wild",
+    "ids": [
+      "ITW_1237",
+      "ITW_2732",
+      "ITW_2390",
+      "ITW_2984"
+    ],
+    "baseline": 0.20320061681456017,
+    "candidate": 0.2961698458120194,
+    "inputs": {
+      "paired_xgboost": -0.5870986580848694,
+      "dynamic_logistic": -3.4923226061169625,
+      "aasist_mean": 2.6628689567248025
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "Mars5",
+    "attack": "Mars5",
+    "y": 1,
+    "play": false,
+    "ids": [
+      "f7028e4346bc8749bfd4c262c8053f03fbae27a77ec641de38f01d700946c9c6",
+      "555cb67af06285bf68eb046ae9b077c044b9ff6f173c1dfbd614f65ce326584f",
+      "c41af7761cb042e9d1ef65bd2dce1f393379cf1d3e250c15c5876f7836f86ebe",
+      "463dc3061062f5086255a5936baec6e72db9aab8a7326274b7b3381b00d93908",
+      "ee508a5577faead2458753ce12bd3d3d1dbc964edbd07330c49619ef79547287",
+      "8d1ab9f964f3e1ba07d637e0a1430cfa8b632363011edbfa151e84504f384f46"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.8878949168850512,
+    "candidate": 0.8878886392433843,
+    "inputs": {
+      "paired_xgboost": 3.8460099697113037,
+      "dynamic_logistic": 4.405930461372861,
+      "aasist_mean": 3.572001983722051
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "Mars5",
+    "attack": "Mars5",
+    "y": 1,
+    "play": true,
+    "ids": [
+      "f7028e4346bc8749bfd4c262c8053f03fbae27a77ec641de38f01d700946c9c6",
+      "555cb67af06285bf68eb046ae9b077c044b9ff6f173c1dfbd614f65ce326584f",
+      "c41af7761cb042e9d1ef65bd2dce1f393379cf1d3e250c15c5876f7836f86ebe",
+      "463dc3061062f5086255a5936baec6e72db9aab8a7326274b7b3381b00d93908",
+      "ee508a5577faead2458753ce12bd3d3d1dbc964edbd07330c49619ef79547287",
+      "8d1ab9f964f3e1ba07d637e0a1430cfa8b632363011edbfa151e84504f384f46"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.5490181038452189,
+    "candidate": 0.758559537551973,
+    "inputs": {
+      "paired_xgboost": 2.814028263092041,
+      "dynamic_logistic": 2.528077484661223,
+      "aasist_mean": 2.5007193088531494
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "MeloTTS",
+    "attack": "MeloTTS",
+    "y": 1,
+    "play": false,
+    "ids": [
+      "a696b8ac85df89f08ae5431efa0a4c6fc3a097fc1df9265e05951bcdc72115ad",
+      "0a2b450f118d92d3659c785240b0bf365a8156b0ada7dcb50401382de22adca7",
+      "1b57f3535920339fc34c17efb7819c5f28f8d95815d12bcd23faa9c3312580c3",
+      "58541b925580c464c40b35c1f6df692df2aa88172f2582bf8d05109ccf63b001",
+      "8ad7bc0a4f8946667e617ef848a23ec92e8661bb89ece63a48b90ae8be42d3ad",
+      "6490640d5a134fba157067fc55c86add51129e84a657a60f2c416ebb0f4e56e2"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.9387400501433482,
+    "candidate": 0.6539225511564581,
+    "inputs": {
+      "paired_xgboost": 4.197749614715576,
+      "dynamic_logistic": 0.6210200275237501,
+      "aasist_mean": -0.08454662561416626
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "MeloTTS",
+    "attack": "MeloTTS",
+    "y": 1,
+    "play": true,
+    "ids": [
+      "a696b8ac85df89f08ae5431efa0a4c6fc3a097fc1df9265e05951bcdc72115ad",
+      "0a2b450f118d92d3659c785240b0bf365a8156b0ada7dcb50401382de22adca7",
+      "1b57f3535920339fc34c17efb7819c5f28f8d95815d12bcd23faa9c3312580c3",
+      "58541b925580c464c40b35c1f6df692df2aa88172f2582bf8d05109ccf63b001",
+      "8ad7bc0a4f8946667e617ef848a23ec92e8661bb89ece63a48b90ae8be42d3ad",
+      "6490640d5a134fba157067fc55c86add51129e84a657a60f2c416ebb0f4e56e2"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.2742615787581047,
+    "candidate": 0.5260305836537087,
+    "inputs": {
+      "paired_xgboost": 2.258225917816162,
+      "dynamic_logistic": 1.5831495638410815,
+      "aasist_mean": -0.09156707425912221
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "Metavoice-1B",
+    "attack": "Metavoice-1B",
+    "y": 1,
+    "play": false,
+    "ids": [
+      "1767fb8e93cc2fa133173019012c10650e7a3a7771ce8ce0ee4f7c5255055857",
+      "d5ce3126646b7746878bb8e4d4db7473e687f66bd8ec04bebdffce9e7b77ed34",
+      "d7430ca104c1c1e5635befc3ce2720e6c91ec82aad44f16ac08ba53cbed0d0fd",
+      "2e56dc8c927f1250572ade6d2ef1d2881b9f0d93ca30933fc5340aa46705634e",
+      "76b29cdf081b901eb46c93b03c9a195a618a6b095e2eafde299bc0d5f026a7eb",
+      "20c649de034b86435ce4118050a465eaef59c1d267c2da70054dd3257f9bd978"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.7398043755776551,
+    "candidate": 0.5773943661591613,
+    "inputs": {
+      "paired_xgboost": 2.4690704345703125,
+      "dynamic_logistic": 3.05479562544454,
+      "aasist_mean": -0.3829474374651909
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "Metavoice-1B",
+    "attack": "Metavoice-1B",
+    "y": 1,
+    "play": true,
+    "ids": [
+      "1767fb8e93cc2fa133173019012c10650e7a3a7771ce8ce0ee4f7c5255055857",
+      "d5ce3126646b7746878bb8e4d4db7473e687f66bd8ec04bebdffce9e7b77ed34",
+      "d7430ca104c1c1e5635befc3ce2720e6c91ec82aad44f16ac08ba53cbed0d0fd",
+      "2e56dc8c927f1250572ade6d2ef1d2881b9f0d93ca30933fc5340aa46705634e",
+      "76b29cdf081b901eb46c93b03c9a195a618a6b095e2eafde299bc0d5f026a7eb",
+      "20c649de034b86435ce4118050a465eaef59c1d267c2da70054dd3257f9bd978"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.084776862388525,
+    "candidate": 0.3931569345890931,
+    "inputs": {
+      "paired_xgboost": -0.5322189927101135,
+      "dynamic_logistic": -0.40580132029034743,
+      "aasist_mean": 2.5242594679196677
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "OpenVoiceV2",
+    "attack": "OpenVoiceV2",
+    "y": 1,
+    "play": false,
+    "ids": [
+      "4962a5820c3fcbfec40a7d8706f5f05f3b053ef4f38170800c028bedc60da9dc",
+      "1f82d216b59adb400250f9a447fe4654a4b734c40a70b21a8f80f074d4962282",
+      "59125f649e8e29020068569ccdb67cf4cbc3a43fd7207e97a6df52a2eb53a18c",
+      "87e8fbd213b6958b279c2320d5306f324807dc6f89a476929acba62579dfade1",
+      "56ff55eabd78a95568366355f1548ff7bb43abe62703982888a16a85400d44ef",
+      "c48dbf7b847656a1a4b214fccad29465bc9e5b895769e63b67c5559e1e644331"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.9188955663078261,
+    "candidate": 0.8109152077737,
+    "inputs": {
+      "paired_xgboost": 4.804144382476807,
+      "dynamic_logistic": 2.6527587457790416,
+      "aasist_mean": 1.058903381228447
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "OpenVoiceV2",
+    "attack": "OpenVoiceV2",
+    "y": 1,
+    "play": true,
+    "ids": [
+      "4962a5820c3fcbfec40a7d8706f5f05f3b053ef4f38170800c028bedc60da9dc",
+      "1f82d216b59adb400250f9a447fe4654a4b734c40a70b21a8f80f074d4962282",
+      "59125f649e8e29020068569ccdb67cf4cbc3a43fd7207e97a6df52a2eb53a18c",
+      "87e8fbd213b6958b279c2320d5306f324807dc6f89a476929acba62579dfade1",
+      "56ff55eabd78a95568366355f1548ff7bb43abe62703982888a16a85400d44ef",
+      "c48dbf7b847656a1a4b214fccad29465bc9e5b895769e63b67c5559e1e644331"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.1421373600277838,
+    "candidate": 0.7063539663545387,
+    "inputs": {
+      "paired_xgboost": 3.0032477378845215,
+      "dynamic_logistic": 4.084868322105346,
+      "aasist_mean": 0.4583989754319191
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "microsoft_speecht5_tts",
+    "attack": "microsoft_speecht5_tts",
+    "y": 1,
+    "play": false,
+    "ids": [
+      "da383325651b0706e519427aeaa04814b8ac54b0f82341ad41ac1afff6789990",
+      "683d6eaba4571cc49aa16c69a7b752cbfb67544c45f18abd3e10d5ace105eecf",
+      "f3dc8cf3934e4eaaa07549a92c82f457d055508b38de1ea4ce96f97629d81bdd",
+      "fa5243145ee12a1d5fcf04d0afa4e2d6b22ebc4eab143fcb0a610e4be4d69951",
+      "269596171b4897a92e629c8c806baa9c3ca3fc9bad597e9ea5622f7987f904d0",
+      "27979512f692904018fb340de5563c010d8747332f05fbcec57c327d0ac996d2"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.9446216923343531,
+    "candidate": 0.9146795162847977,
+    "inputs": {
+      "paired_xgboost": 5.204867362976074,
+      "dynamic_logistic": 10.522647610432427,
+      "aasist_mean": -0.2954111024737358
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "microsoft_speecht5_tts",
+    "attack": "microsoft_speecht5_tts",
+    "y": 1,
+    "play": true,
+    "ids": [
+      "da383325651b0706e519427aeaa04814b8ac54b0f82341ad41ac1afff6789990",
+      "683d6eaba4571cc49aa16c69a7b752cbfb67544c45f18abd3e10d5ace105eecf",
+      "f3dc8cf3934e4eaaa07549a92c82f457d055508b38de1ea4ce96f97629d81bdd",
+      "fa5243145ee12a1d5fcf04d0afa4e2d6b22ebc4eab143fcb0a610e4be4d69951",
+      "269596171b4897a92e629c8c806baa9c3ca3fc9bad597e9ea5622f7987f904d0",
+      "27979512f692904018fb340de5563c010d8747332f05fbcec57c327d0ac996d2"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.6748139399253461,
+    "candidate": 0.8878286127883384,
+    "inputs": {
+      "paired_xgboost": 4.55890417098999,
+      "dynamic_logistic": 8.09742011606365,
+      "aasist_mean": 0.7042293374737104
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "suno_bark",
+    "attack": "suno_bark",
+    "y": 1,
+    "play": false,
+    "ids": [
+      "9123ee5aece979629afa8e2bb1ed565fee6345ae13bd5129c178d746d849eb4b",
+      "d3ab6466f52a8906ad4758534997e3625e1f3896deb5a1d63d64d71e5f292b59",
+      "70cccb735d2ec7b63cd1234a2ba91c47a42ddc65a8a57bc6771337a6a6cb4c3f",
+      "0f2593046084cee3cc6649a51c6f17e2ca81791ca0bed1c2099bb2de2faf9f77",
+      "c2b3fe4f2bff50c978f46dd2c530d58b025bbfef2ab42478ee3f84247d364c2d",
+      "3226f56a3f3c4a731e2de487b7a28c62f553bc248e25e7ab7a8360ffbafba0c3"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.25862372114741294,
+    "candidate": 0.6957864457848794,
+    "inputs": {
+      "paired_xgboost": 1.4501738548278809,
+      "dynamic_logistic": 2.709091976091381,
+      "aasist_mean": 2.966563105583191
+    }
+  },
+  {
+    "domain": "mlaad",
+    "speaker": "suno_bark",
+    "attack": "suno_bark",
+    "y": 1,
+    "play": true,
+    "ids": [
+      "9123ee5aece979629afa8e2bb1ed565fee6345ae13bd5129c178d746d849eb4b",
+      "d3ab6466f52a8906ad4758534997e3625e1f3896deb5a1d63d64d71e5f292b59",
+      "70cccb735d2ec7b63cd1234a2ba91c47a42ddc65a8a57bc6771337a6a6cb4c3f",
+      "0f2593046084cee3cc6649a51c6f17e2ca81791ca0bed1c2099bb2de2faf9f77",
+      "c2b3fe4f2bff50c978f46dd2c530d58b025bbfef2ab42478ee3f84247d364c2d",
+      "3226f56a3f3c4a731e2de487b7a28c62f553bc248e25e7ab7a8360ffbafba0c3"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.22381052774706664,
+    "candidate": 0.6124513352964109,
+    "inputs": {
+      "paired_xgboost": 1.285941243171692,
+      "dynamic_logistic": 0.944613415508432,
+      "aasist_mean": 2.7646875778834024
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet0",
+    "attack": "human",
+    "y": 0,
+    "play": false,
+    "seed": 280000,
+    "ids": [
+      "test/10054709042905280078.wav",
+      "test/10085601229183142282.wav",
+      "test/10097262201978333927.wav",
+      "test/10145424547032356574.wav",
+      "test/10145868845413764406.wav",
+      "test/1018616296093099687.wav",
+      "test/10217994866191966871.wav",
+      "test/10252770362041562600.wav",
+      "test/10291149870624674262.wav",
+      "test/10373756234313480430.wav",
+      "test/1038171316850556262.wav",
+      "test/10421077295670162774.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.8402928945748056,
+    "candidate": 0.1594107785013473,
+    "inputs": {
+      "paired_xgboost": -1.0253962278366089,
+      "dynamic_logistic": -2.0879703147029804,
+      "aasist_mean": -0.4402350789556901
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet0",
+    "attack": "human",
+    "y": 0,
+    "play": true,
+    "seed": 280000,
+    "ids": [
+      "test/10054709042905280078.wav",
+      "test/10085601229183142282.wav",
+      "test/10097262201978333927.wav",
+      "test/10145424547032356574.wav",
+      "test/10145868845413764406.wav",
+      "test/1018616296093099687.wav",
+      "test/10217994866191966871.wav",
+      "test/10252770362041562600.wav",
+      "test/10291149870624674262.wav",
+      "test/10373756234313480430.wav",
+      "test/1038171316850556262.wav",
+      "test/10421077295670162774.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.06883752502883067,
+    "candidate": 0.1567753031594471,
+    "inputs": {
+      "paired_xgboost": -1.333174228668213,
+      "dynamic_logistic": -0.6351751778405257,
+      "aasist_mean": -0.8979745308558146
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "61",
+    "attack": "freevc24",
+    "y": 1,
+    "play": false,
+    "seed": 280000,
+    "ids": [
+      "274.0/61/844424931365736-274-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "274.0/61/844424931365736-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.7912509409634058,
+    "candidate": 0.7787839265531101,
+    "inputs": {
+      "paired_xgboost": 2.587071180343628,
+      "dynamic_logistic": 5.7520784535530005,
+      "aasist_mean": 1.4850869104266167
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "61",
+    "attack": "freevc24",
+    "y": 1,
+    "play": true,
+    "seed": 280000,
+    "ids": [
+      "274.0/61/844424931365736-274-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "26.0/61/844424931298101-26-f.wav",
+      "274.0/61/844424931365736-274-f.wav",
+      "274.0/61/844424931365736-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.1410442921444301,
+    "candidate": 0.7535915316429924,
+    "inputs": {
+      "paired_xgboost": 3.743138551712036,
+      "dynamic_logistic": 2.538621146556638,
+      "aasist_mean": 1.2246249318122864
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet1",
+    "attack": "human",
+    "y": 0,
+    "play": false,
+    "seed": 280001,
+    "ids": [
+      "test/10495283664299809767.wav",
+      "test/10529075416468337996.wav",
+      "test/10571599409452355137.wav",
+      "test/10646866174304187145.wav",
+      "test/10647602998943232854.wav",
+      "test/10654337921395647790.wav",
+      "test/10678516065550448203.wav",
+      "test/10695835431845558330.wav",
+      "test/10725877689074209222.wav",
+      "test/10732354101888311918.wav",
+      "test/10742717828213690189.wav",
+      "test/10801958075443782386.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.7303007441041637,
+    "candidate": 0.07568563943133072,
+    "inputs": {
+      "paired_xgboost": -3.5148677825927734,
+      "dynamic_logistic": -3.0997081312937516,
+      "aasist_mean": 0.17505772908528647
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet1",
+    "attack": "human",
+    "y": 0,
+    "play": true,
+    "seed": 280001,
+    "ids": [
+      "test/10495283664299809767.wav",
+      "test/10529075416468337996.wav",
+      "test/10571599409452355137.wav",
+      "test/10646866174304187145.wav",
+      "test/10647602998943232854.wav",
+      "test/10654337921395647790.wav",
+      "test/10678516065550448203.wav",
+      "test/10695835431845558330.wav",
+      "test/10725877689074209222.wav",
+      "test/10732354101888311918.wav",
+      "test/10742717828213690189.wav",
+      "test/10801958075443782386.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.2688062406843703,
+    "candidate": 0.14802775558771125,
+    "inputs": {
+      "paired_xgboost": -2.369107484817505,
+      "dynamic_logistic": -2.522097448809874,
+      "aasist_mean": 1.1668565670649211
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "79",
+    "attack": "freevc24",
+    "y": 1,
+    "play": false,
+    "seed": 280001,
+    "ids": [
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "26.0/79/844424931016441-26-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.5881665446345722,
+    "candidate": 0.8833255517522569,
+    "inputs": {
+      "paired_xgboost": 4.83161735534668,
+      "dynamic_logistic": 7.371988700944587,
+      "aasist_mean": 0.5843831350406011
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "79",
+    "attack": "freevc24",
+    "y": 1,
+    "play": true,
+    "seed": 280001,
+    "ids": [
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "26.0/79/844424931016441-26-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "274.0/79/844424930921954-274-f.wav",
+      "26.0/79/844424931016441-26-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.5177508312171781,
+    "candidate": 0.8169329935608677,
+    "inputs": {
+      "paired_xgboost": 3.7732419967651367,
+      "dynamic_logistic": 3.828401252192026,
+      "aasist_mean": 1.8783299724260967
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet2",
+    "attack": "human",
+    "y": 0,
+    "play": false,
+    "seed": 280002,
+    "ids": [
+      "test/10803837844244681170.wav",
+      "test/10900306686093962519.wav",
+      "test/10929767086764622169.wav",
+      "test/10937130790312519888.wav",
+      "test/11109327045538113410.wav",
+      "test/11159315830289882640.wav",
+      "test/11183151184555863988.wav",
+      "test/11199556481223489621.wav",
+      "test/11230545327404776983.wav",
+      "test/11343877899980638969.wav",
+      "test/11357068267453344044.wav",
+      "test/11420958400387010893.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.6637582956244463,
+    "candidate": 0.17233031654085643,
+    "inputs": {
+      "paired_xgboost": -1.624938726425171,
+      "dynamic_logistic": -3.375694642669796,
+      "aasist_mean": 1.3428869545459747
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet2",
+    "attack": "human",
+    "y": 0,
+    "play": true,
+    "seed": 280002,
+    "ids": [
+      "test/10803837844244681170.wav",
+      "test/10900306686093962519.wav",
+      "test/10929767086764622169.wav",
+      "test/10937130790312519888.wav",
+      "test/11109327045538113410.wav",
+      "test/11159315830289882640.wav",
+      "test/11183151184555863988.wav",
+      "test/11199556481223489621.wav",
+      "test/11230545327404776983.wav",
+      "test/11343877899980638969.wav",
+      "test/11357068267453344044.wav",
+      "test/11420958400387010893.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.16275365180785323,
+    "candidate": 0.4135511938871407,
+    "inputs": {
+      "paired_xgboost": -1.3343218564987183,
+      "dynamic_logistic": -0.7433674736861615,
+      "aasist_mean": 4.025262117385864
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "81",
+    "attack": "freevc24",
+    "y": 1,
+    "play": false,
+    "seed": 280002,
+    "ids": [
+      "26.0/81/844424931554099-26-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "26.0/81/844424931554099-26-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.08654087910749711,
+    "candidate": 0.781490222597472,
+    "inputs": {
+      "paired_xgboost": 2.363224983215332,
+      "dynamic_logistic": 8.136359582300795,
+      "aasist_mean": 0.5551461080710093
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "81",
+    "attack": "freevc24",
+    "y": 1,
+    "play": true,
+    "seed": 280002,
+    "ids": [
+      "26.0/81/844424931554099-26-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "274.0/81/844424930662178-274-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "26.0/81/844424931554099-26-f.wav",
+      "26.0/81/844424931554099-26-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.11005598682232191,
+    "candidate": 0.7194258538847667,
+    "inputs": {
+      "paired_xgboost": 1.1013081073760986,
+      "dynamic_logistic": 3.9085687101767634,
+      "aasist_mean": 3.184890627861023
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet3",
+    "attack": "human",
+    "y": 0,
+    "play": false,
+    "seed": 280003,
+    "ids": [
+      "test/1152675118770462164.wav",
+      "test/11530728089455611800.wav",
+      "test/1155737170846284065.wav",
+      "test/11601927595613225994.wav",
+      "test/11744822484959253541.wav",
+      "test/11785526232364778972.wav",
+      "test/11800201787645436840.wav",
+      "test/11805494484399312802.wav",
+      "test/11899046494525689376.wav",
+      "test/11991138478326084243.wav",
+      "test/11994346634291898641.wav",
+      "test/12040205849954416549.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.8567641514810059,
+    "candidate": 0.272332406204135,
+    "inputs": {
+      "paired_xgboost": -0.8313233256340027,
+      "dynamic_logistic": -3.871384265968592,
+      "aasist_mean": 2.745193580786387
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet3",
+    "attack": "human",
+    "y": 0,
+    "play": true,
+    "seed": 280003,
+    "ids": [
+      "test/1152675118770462164.wav",
+      "test/11530728089455611800.wav",
+      "test/1155737170846284065.wav",
+      "test/11601927595613225994.wav",
+      "test/11744822484959253541.wav",
+      "test/11785526232364778972.wav",
+      "test/11800201787645436840.wav",
+      "test/11805494484399312802.wav",
+      "test/11899046494525689376.wav",
+      "test/11991138478326084243.wav",
+      "test/11994346634291898641.wav",
+      "test/12040205849954416549.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.15190526883459668,
+    "candidate": 0.3179620666370388,
+    "inputs": {
+      "paired_xgboost": -1.6550394296646118,
+      "dynamic_logistic": -1.37778319230224,
+      "aasist_mean": 3.257772207260132
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "134",
+    "attack": "freevc24",
+    "y": 1,
+    "play": false,
+    "seed": 280003,
+    "ids": [
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.4828599809219724,
+    "candidate": 0.8584446443868516,
+    "inputs": {
+      "paired_xgboost": 3.046609878540039,
+      "dynamic_logistic": 5.39462724585425,
+      "aasist_mean": 3.0800183614095054
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "134",
+    "attack": "freevc24",
+    "y": 1,
+    "play": true,
+    "seed": 280003,
+    "ids": [
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav",
+      "274.0/134/844424931318386-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.11658885832512099,
+    "candidate": 0.7821249474553077,
+    "inputs": {
+      "paired_xgboost": 2.319178342819214,
+      "dynamic_logistic": 2.9843330698214436,
+      "aasist_mean": 3.368375539779663
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet4",
+    "attack": "human",
+    "y": 0,
+    "play": false,
+    "seed": 280004,
+    "ids": [
+      "test/120526665116427588.wav",
+      "test/12071995649421315271.wav",
+      "test/12117222453775356498.wav",
+      "test/12125941011208490554.wav",
+      "test/12175817476601380411.wav",
+      "test/12185150433001129739.wav",
+      "test/12221186966012528575.wav",
+      "test/12248585152137390232.wav",
+      "test/12283511119418369837.wav",
+      "test/12338079544923946892.wav",
+      "test/12351094474383461539.wav",
+      "test/12356525553516063852.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.7297622275975347,
+    "candidate": 0.12793653286626977,
+    "inputs": {
+      "paired_xgboost": -1.8992149829864502,
+      "dynamic_logistic": -1.8966246045348258,
+      "aasist_mean": -0.37637881686290103
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet4",
+    "attack": "human",
+    "y": 0,
+    "play": true,
+    "seed": 280004,
+    "ids": [
+      "test/120526665116427588.wav",
+      "test/12071995649421315271.wav",
+      "test/12117222453775356498.wav",
+      "test/12125941011208490554.wav",
+      "test/12175817476601380411.wav",
+      "test/12185150433001129739.wav",
+      "test/12221186966012528575.wav",
+      "test/12248585152137390232.wav",
+      "test/12283511119418369837.wav",
+      "test/12338079544923946892.wav",
+      "test/12351094474383461539.wav",
+      "test/12356525553516063852.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.07492290701549485,
+    "candidate": 0.17075986321125847,
+    "inputs": {
+      "paired_xgboost": -0.6583507061004639,
+      "dynamic_logistic": -4.418804637626575,
+      "aasist_mean": 0.6386798421541849
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "151",
+    "attack": "freevc24",
+    "y": 1,
+    "play": false,
+    "seed": 280004,
+    "ids": [
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.7688125199631121,
+    "candidate": 0.833613909976231,
+    "inputs": {
+      "paired_xgboost": 3.6846556663513184,
+      "dynamic_logistic": 5.15715252984846,
+      "aasist_mean": 1.7047262440125148
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "151",
+    "attack": "freevc24",
+    "y": 1,
+    "play": true,
+    "seed": 280004,
+    "ids": [
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav",
+      "274.0/151/844424931240613-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.40608477500951795,
+    "candidate": 0.8295536668743247,
+    "inputs": {
+      "paired_xgboost": 3.649301528930664,
+      "dynamic_logistic": 4.3153675140451355,
+      "aasist_mean": 2.0918990770975747
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet5",
+    "attack": "human",
+    "y": 0,
+    "play": false,
+    "seed": 280005,
+    "ids": [
+      "test/12366480436562345665.wav",
+      "test/12378438174678150767.wav",
+      "test/12386742514066475207.wav",
+      "test/12390331146953556140.wav",
+      "test/12420313077650920990.wav",
+      "test/12421261037291882826.wav",
+      "test/1243426477625760707.wav",
+      "test/12478032241047162095.wav",
+      "test/12498770425106753479.wav",
+      "test/12580058940162831280.wav",
+      "test/12588886511473191330.wav",
+      "test/12613889496305561238.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.18869100523920004,
+    "candidate": 0.3067442525824185,
+    "inputs": {
+      "paired_xgboost": -1.3120728731155396,
+      "dynamic_logistic": -0.7055857948361064,
+      "aasist_mean": 2.2764725436766944
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "indic-test.parquet5",
+    "attack": "human",
+    "y": 0,
+    "play": true,
+    "seed": 280005,
+    "ids": [
+      "test/12366480436562345665.wav",
+      "test/12378438174678150767.wav",
+      "test/12386742514066475207.wav",
+      "test/12390331146953556140.wav",
+      "test/12420313077650920990.wav",
+      "test/12421261037291882826.wav",
+      "test/1243426477625760707.wav",
+      "test/12478032241047162095.wav",
+      "test/12498770425106753479.wav",
+      "test/12580058940162831280.wav",
+      "test/12588886511473191330.wav",
+      "test/12613889496305561238.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.2144810818285513,
+    "candidate": 0.5237393130396779,
+    "inputs": {
+      "paired_xgboost": 0.9309062957763672,
+      "dynamic_logistic": 0.626538710501344,
+      "aasist_mean": 2.058999021848043
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "152",
+    "attack": "freevc24",
+    "y": 1,
+    "play": false,
+    "seed": 280005,
+    "ids": [
+      "274.0/152/844424931262678-274-f.wav",
+      "274.0/152/844424930955900-274-f.wav",
+      "274.0/152/844424930955886-274-f.wav",
+      "274.0/152/844424931262697-274-f.wav",
+      "274.0/152/844424931262678-274-f.wav",
+      "274.0/152/844424930584510-274-f.wav",
+      "274.0/152/844424930955886-274-f.wav",
+      "274.0/152/844424931262678-274-f.wav",
+      "274.0/152/844424931262697-274-f.wav",
+      "274.0/152/844424930584510-274-f.wav",
+      "274.0/152/844424930955900-274-f.wav",
+      "274.0/152/844424930955886-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.715046221903288,
+    "candidate": 0.8471269537427998,
+    "inputs": {
+      "paired_xgboost": 3.0432698726654053,
+      "dynamic_logistic": 6.629094653746797,
+      "aasist_mean": 2.097654964774847
+    }
+  },
+  {
+    "domain": "telugu",
+    "speaker": "152",
+    "attack": "freevc24",
+    "y": 1,
+    "play": true,
+    "seed": 280005,
+    "ids": [
+      "274.0/152/844424931262678-274-f.wav",
+      "274.0/152/844424930955900-274-f.wav",
+      "274.0/152/844424930955886-274-f.wav",
+      "274.0/152/844424931262697-274-f.wav",
+      "274.0/152/844424931262678-274-f.wav",
+      "274.0/152/844424930584510-274-f.wav",
+      "274.0/152/844424930955886-274-f.wav",
+      "274.0/152/844424931262678-274-f.wav",
+      "274.0/152/844424931262697-274-f.wav",
+      "274.0/152/844424930584510-274-f.wav",
+      "274.0/152/844424930955900-274-f.wav",
+      "274.0/152/844424930955886-274-f.wav"
+    ],
+    "seconds": 14,
+    "split": "test",
+    "baseline": 0.3501120256541602,
+    "candidate": 0.7659844213640596,
+    "inputs": {
+      "paired_xgboost": 2.5060951709747314,
+      "dynamic_logistic": 2.618405920497857,
+      "aasist_mean": 2.990613102912903
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "seconds": 60.65052154195011,
+  "environment": {
+    "version": 17,
+    "method": "call",
+    "reason": "limited_bandwidth",
+    "playback_score": 0.004162038676440716,
+    "cutoff": 0.5,
+    "sha256": "a9dc645fc383104e820a12f85bc92502ed36957615cc23005960c58dbf329c0c",
+    "high_fraction": 1.7500275134807453e-05,
+    "edge_fraction": 0.013833386823534966
+  },
+  "decision": "likely_genuine",
+  "score": 0.2407558335993886,
+  "replay": "reproduced"
+}

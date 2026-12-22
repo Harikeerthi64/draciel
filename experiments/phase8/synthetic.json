@@ -1,0 +1,123 @@
+{
+  "case_id": "fde8f30719354e9fa9f0d9c38f162f65",
+  "policy": "voice-risk-v1",
+  "analysis": {
+    "status": "ok",
+    "feature_count": 890,
+    "speech_coverage": 0.9418772721299987,
+    "measurements": {
+      "rms_mean": 0.18883416056632996,
+      "pitch_hz_mean": 191.1749725341797,
+      "centroid_hz_mean": 692.31396484375
+    },
+    "xgboost_contributors": [
+      {
+        "feature": "mfcc_00_min",
+        "value": -136.96363830566406,
+        "contribution": 3.476602554321289
+      },
+      {
+        "feature": "lfcc_16_median",
+        "value": 0.7271147966384888,
+        "contribution": -1.1400796175003052
+      },
+      {
+        "feature": "mfcc_06_skew",
+        "value": 0.5073455572128296,
+        "contribution": 1.0803314447402954
+      }
+    ],
+    "refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09"
+    ]
+  },
+  "validation": {
+    "status": "verified",
+    "synthetic_votes": 4,
+    "unanimous": true,
+    "probability_range": 0.008466879618649448,
+    "supporting": [
+      "E04",
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "conflicting": [],
+    "segment_count": 1,
+    "segment_conflict": false,
+    "reasons": [],
+    "selected": "stack",
+    "predictions": {
+      "logistic": "synthetic",
+      "forest": "synthetic",
+      "xgboost": "synthetic",
+      "aasist": "synthetic"
+    },
+    "refs": [
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11"
+    ]
+  },
+  "decision": {
+    "status": "assessed",
+    "classification": "likely_synthetic",
+    "synthetic_speech_risk": "high",
+    "reasons": [
+      "All four detectors and selected fusion support synthetic speech"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E10",
+      "E11"
+    ]
+  },
+  "trace": [
+    {
+      "agent": "evidence_analysis",
+      "tools": [
+        "inspect_package"
+      ],
+      "status": "ok",
+      "timestamp": "2026-12-17T09:03:20.615764+00:00"
+    },
+    {
+      "agent": "cross_validation",
+      "tools": [
+        "cross_check"
+      ],
+      "status": "verified",
+      "timestamp": "2026-12-17T09:03:20.752743+00:00"
+    },
+    {
+      "agent": "risk_assessment",
+      "tools": [
+        "risk_rules_v1"
+      ],
+      "status": "assessed",
+      "timestamp": "2026-12-17T09:03:20.753745+00:00"
+    }
+  ],
+  "limitations": [
+    "Risk is a rule-based category, not a probability or proof of authenticity.",
+    "Agreement can be wrong. Fusion and replay reuse the same detectors.",
+    "Source audio is verified only when replay reports hash_verified."
+  ]
+}

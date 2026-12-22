@@ -1,0 +1,106 @@
+[
+  {
+    "example": "genuine",
+    "case_id": "d392d3bb1a18462a9f3bafd159f9df26",
+    "filename": "LA_E_4581379.flac",
+    "sha256": "fea3910b35cb6478a9403d290967bac2704d63ac28515149da3050c354bfef67",
+    "status": "assessed",
+    "classification": "likely_genuine",
+    "synthetic_speech_risk": "low",
+    "reasons": [
+      "All four detectors and selected fusion support genuine speech"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E10",
+      "E11"
+    ],
+    "replay": "not_requested"
+  },
+  {
+    "example": "synthetic",
+    "case_id": "fde8f30719354e9fa9f0d9c38f162f65",
+    "filename": "LA_E_2834763.flac",
+    "sha256": "dca19033bbcc6ebf52e071bac8e9778ceae7e4ff0f390eafd03dcdb15d694d7e",
+    "status": "assessed",
+    "classification": "likely_synthetic",
+    "synthetic_speech_risk": "high",
+    "reasons": [
+      "All four detectors and selected fusion support synthetic speech"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E10",
+      "E11"
+    ],
+    "replay": "not_requested"
+  },
+  {
+    "example": "conflict",
+    "case_id": "43f3dc4decc94b7090cd052b2b59a011",
+    "filename": "LA_E_8339197.flac",
+    "sha256": "811d38ec14db3357f0b139b67078614fd2970c68fbc7f059b4fb4b4050da510c",
+    "status": "review",
+    "classification": "inconclusive",
+    "synthetic_speech_risk": "medium",
+    "reasons": [
+      "model_conflict"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E10",
+      "E11"
+    ],
+    "replay": "reproduced"
+  },
+  {
+    "example": "saved_upload",
+    "case_id": "d271f0c052014afea175725dd7dc398c",
+    "filename": "LA_E_2834763.flac",
+    "sha256": "dca19033bbcc6ebf52e071bac8e9778ceae7e4ff0f390eafd03dcdb15d694d7e",
+    "status": "assessed",
+    "classification": "likely_synthetic",
+    "synthetic_speech_risk": "high",
+    "reasons": [
+      "All four detectors and selected fusion support synthetic speech"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E10",
+      "E11"
+    ],
+    "replay": "not_requested"
+  }
+]

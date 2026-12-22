@@ -1,0 +1,16 @@
+{
+  "seconds": 20.475850340136056,
+  "environment": {
+    "version": 17,
+    "method": "playback",
+    "reason": "playback_features",
+    "playback_score": 0.9884797930717468,
+    "cutoff": 0.5,
+    "sha256": "a9dc645fc383104e820a12f85bc92502ed36957615cc23005960c58dbf329c0c",
+    "high_fraction": 0.0036628071684390306,
+    "edge_fraction": 0.00645146518945694
+  },
+  "decision": "likely_genuine",
+  "score": 0.14704251159171033,
+  "replay": "reproduced"
+}

@@ -1,0 +1,7 @@
+{
+  "best_iteration": 348,
+  "cal_coef": 1.377315758255739,
+  "cal_intercept": -1.4965014804247223,
+  "cutoff": 0.030965663492679596,
+  "xgboost_json_sha256": "5ff2db73ff108eb2be6949b25c15051f68ff9fcdca5c25575e00dfe911697004"
+}

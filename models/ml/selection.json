@@ -1,0 +1,47 @@
+{
+  "primary": "logistic",
+  "dev_speaker_roles": {
+    "LA_0104": "select",
+    "LA_0105": "select",
+    "LA_0099": "select",
+    "LA_0106": "select",
+    "LA_0102": "calibrate",
+    "LA_0101": "calibrate",
+    "LA_0103": "calibrate",
+    "LA_0108": "threshold",
+    "LA_0100": "threshold",
+    "LA_0107": "threshold",
+    "LA_0073": "select",
+    "LA_0077": "select",
+    "LA_0071": "select",
+    "LA_0075": "select",
+    "LA_0074": "calibrate",
+    "LA_0078": "calibrate",
+    "LA_0076": "calibrate",
+    "LA_0072": "threshold",
+    "LA_0069": "threshold",
+    "LA_0070": "threshold"
+  },
+  "trials": [
+    {
+      "name": "logistic",
+      "selection_eer": 0.002012072434607646
+    },
+    {
+      "name": "forest",
+      "selection_eer": 0.0027700831024930718
+    },
+    {
+      "name": "xgboost",
+      "depth": 4,
+      "trees": 349,
+      "selection_eer": 0.002077562326869832
+    },
+    {
+      "name": "xgboost",
+      "depth": 7,
+      "trees": 349,
+      "selection_eer": 0.002077562326869832
+    }
+  ]
+}

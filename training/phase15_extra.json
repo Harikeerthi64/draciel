@@ -1,0 +1,218 @@
+[
+  {
+    "rfilename": "fake/en/Mars5/piratesofersatz_05_leinster_64kb_f000149.wav",
+    "lfs": {
+      "sha256": "f7028e4346bc8749bfd4c262c8053f03fbae27a77ec641de38f01d700946c9c6"
+    }
+  },
+  {
+    "rfilename": "fake/en/Mars5/poisoned_pen_03_f000132.wav",
+    "lfs": {
+      "sha256": "555cb67af06285bf68eb046ae9b077c044b9ff6f173c1dfbd614f65ce326584f"
+    }
+  },
+  {
+    "rfilename": "fake/en/Mars5/jane_eyre_15_f000130.wav",
+    "lfs": {
+      "sha256": "c41af7761cb042e9d1ef65bd2dce1f393379cf1d3e250c15c5876f7836f86ebe"
+    }
+  },
+  {
+    "rfilename": "fake/en/Mars5/piratesofersatz_01_leinster_64kb_f000004.wav",
+    "lfs": {
+      "sha256": "463dc3061062f5086255a5936baec6e72db9aab8a7326274b7b3381b00d93908"
+    }
+  },
+  {
+    "rfilename": "fake/en/Mars5/jane_eyre_34_f000271.wav",
+    "lfs": {
+      "sha256": "ee508a5577faead2458753ce12bd3d3d1dbc964edbd07330c49619ef79547287"
+    }
+  },
+  {
+    "rfilename": "fake/en/Mars5/poisoned_pen_12_f000439.wav",
+    "lfs": {
+      "sha256": "8d1ab9f964f3e1ba07d637e0a1430cfa8b632363011edbfa151e84504f384f46"
+    }
+  },
+  {
+    "rfilename": "fake/en/MeloTTS/poisoned_pen_11_f000228.wav",
+    "lfs": {
+      "sha256": "a696b8ac85df89f08ae5431efa0a4c6fc3a097fc1df9265e05951bcdc72115ad"
+    }
+  },
+  {
+    "rfilename": "fake/en/MeloTTS/poisoned_pen_08_f000145.wav",
+    "lfs": {
+      "sha256": "0a2b450f118d92d3659c785240b0bf365a8156b0ada7dcb50401382de22adca7"
+    }
+  },
+  {
+    "rfilename": "fake/en/MeloTTS/jane_eyre_01_f000001.wav",
+    "lfs": {
+      "sha256": "1b57f3535920339fc34c17efb7819c5f28f8d95815d12bcd23faa9c3312580c3"
+    }
+  },
+  {
+    "rfilename": "fake/en/MeloTTS/jane_eyre_06_f000142.wav",
+    "lfs": {
+      "sha256": "58541b925580c464c40b35c1f6df692df2aa88172f2582bf8d05109ccf63b001"
+    }
+  },
+  {
+    "rfilename": "fake/en/MeloTTS/skyisland_17_baum_64kb_f000080.wav",
+    "lfs": {
+      "sha256": "8ad7bc0a4f8946667e617ef848a23ec92e8661bb89ece63a48b90ae8be42d3ad"
+    }
+  },
+  {
+    "rfilename": "fake/en/MeloTTS/wives_and_daughters_46_f000106.wav",
+    "lfs": {
+      "sha256": "6490640d5a134fba157067fc55c86add51129e84a657a60f2c416ebb0f4e56e2"
+    }
+  },
+  {
+    "rfilename": "fake/en/Metavoice-1B/northandsouth_43_f000114.wav",
+    "lfs": {
+      "sha256": "1767fb8e93cc2fa133173019012c10650e7a3a7771ce8ce0ee4f7c5255055857"
+    }
+  },
+  {
+    "rfilename": "fake/en/Metavoice-1B/wives_and_daughters_45_f000140.wav",
+    "lfs": {
+      "sha256": "d5ce3126646b7746878bb8e4d4db7473e687f66bd8ec04bebdffce9e7b77ed34"
+    }
+  },
+  {
+    "rfilename": "fake/en/Metavoice-1B/wives_and_daughters_53_f000191.wav",
+    "lfs": {
+      "sha256": "d7430ca104c1c1e5635befc3ce2720e6c91ec82aad44f16ac08ba53cbed0d0fd"
+    }
+  },
+  {
+    "rfilename": "fake/en/Metavoice-1B/skyisland_12_baum_64kb_f000060.wav",
+    "lfs": {
+      "sha256": "2e56dc8c927f1250572ade6d2ef1d2881b9f0d93ca30933fc5340aa46705634e"
+    }
+  },
+  {
+    "rfilename": "fake/en/Metavoice-1B/piratesofersatz_11_leinster_64kb_f000049.wav",
+    "lfs": {
+      "sha256": "76b29cdf081b901eb46c93b03c9a195a618a6b095e2eafde299bc0d5f026a7eb"
+    }
+  },
+  {
+    "rfilename": "fake/en/Metavoice-1B/hunters_space_08_f000019.wav",
+    "lfs": {
+      "sha256": "20c649de034b86435ce4118050a465eaef59c1d267c2da70054dd3257f9bd978"
+    }
+  },
+  {
+    "rfilename": "fake/en/microsoft_speecht5_tts/the_master_key_01_f000016.wav",
+    "lfs": {
+      "sha256": "da383325651b0706e519427aeaa04814b8ac54b0f82341ad41ac1afff6789990"
+    }
+  },
+  {
+    "rfilename": "fake/en/microsoft_speecht5_tts/silent_bullet_05_f000237.wav",
+    "lfs": {
+      "sha256": "683d6eaba4571cc49aa16c69a7b752cbfb67544c45f18abd3e10d5ace105eecf"
+    }
+  },
+  {
+    "rfilename": "fake/en/microsoft_speecht5_tts/northandsouth_04_f000096.wav",
+    "lfs": {
+      "sha256": "f3dc8cf3934e4eaaa07549a92c82f457d055508b38de1ea4ce96f97629d81bdd"
+    }
+  },
+  {
+    "rfilename": "fake/en/microsoft_speecht5_tts/pink_fairy_book_17_f000060.wav",
+    "lfs": {
+      "sha256": "fa5243145ee12a1d5fcf04d0afa4e2d6b22ebc4eab143fcb0a610e4be4d69951"
+    }
+  },
+  {
+    "rfilename": "fake/en/microsoft_speecht5_tts/northandsouth_12_f000009.wav",
+    "lfs": {
+      "sha256": "269596171b4897a92e629c8c806baa9c3ca3fc9bad597e9ea5622f7987f904d0"
+    }
+  },
+  {
+    "rfilename": "fake/en/microsoft_speecht5_tts/wives_and_daughters_05_f000137.wav",
+    "lfs": {
+      "sha256": "27979512f692904018fb340de5563c010d8747332f05fbcec57c327d0ac996d2"
+    }
+  },
+  {
+    "rfilename": "fake/en/OpenVoiceV2/northandsouth_35_f000213.wav",
+    "lfs": {
+      "sha256": "4962a5820c3fcbfec40a7d8706f5f05f3b053ef4f38170800c028bedc60da9dc"
+    }
+  },
+  {
+    "rfilename": "fake/en/OpenVoiceV2/northandsouth_14_f000012.wav",
+    "lfs": {
+      "sha256": "1f82d216b59adb400250f9a447fe4654a4b734c40a70b21a8f80f074d4962282"
+    }
+  },
+  {
+    "rfilename": "fake/en/OpenVoiceV2/northandsouth_03_f000163.wav",
+    "lfs": {
+      "sha256": "59125f649e8e29020068569ccdb67cf4cbc3a43fd7207e97a6df52a2eb53a18c"
+    }
+  },
+  {
+    "rfilename": "fake/en/OpenVoiceV2/piratesofersatz_09_leinster_64kb_f000054.wav",
+    "lfs": {
+      "sha256": "87e8fbd213b6958b279c2320d5306f324807dc6f89a476929acba62579dfade1"
+    }
+  },
+  {
+    "rfilename": "fake/en/OpenVoiceV2/ozma_of_oz_09_f000035.wav",
+    "lfs": {
+      "sha256": "56ff55eabd78a95568366355f1548ff7bb43abe62703982888a16a85400d44ef"
+    }
+  },
+  {
+    "rfilename": "fake/en/OpenVoiceV2/northandsouth_27_f000092.wav",
+    "lfs": {
+      "sha256": "c48dbf7b847656a1a4b214fccad29465bc9e5b895769e63b67c5559e1e644331"
+    }
+  },
+  {
+    "rfilename": "fake/en/suno_bark/midnight_passenger_06_f000062.wav",
+    "lfs": {
+      "sha256": "9123ee5aece979629afa8e2bb1ed565fee6345ae13bd5129c178d746d849eb4b"
+    }
+  },
+  {
+    "rfilename": "fake/en/suno_bark/poisoned_pen_06_f000025.wav",
+    "lfs": {
+      "sha256": "d3ab6466f52a8906ad4758534997e3625e1f3896deb5a1d63d64d71e5f292b59"
+    }
+  },
+  {
+    "rfilename": "fake/en/suno_bark/wives_and_daughters_41_f000128.wav",
+    "lfs": {
+      "sha256": "70cccb735d2ec7b63cd1234a2ba91c47a42ddc65a8a57bc6771337a6a6cb4c3f"
+    }
+  },
+  {
+    "rfilename": "fake/en/suno_bark/silent_bullet_03_f000006.wav",
+    "lfs": {
+      "sha256": "0f2593046084cee3cc6649a51c6f17e2ca81791ca0bed1c2099bb2de2faf9f77"
+    }
+  },
+  {
+    "rfilename": "fake/en/suno_bark/silent_bullet_05_f000187.wav",
+    "lfs": {
+      "sha256": "c2b3fe4f2bff50c978f46dd2c530d58b025bbfef2ab42478ee3f84247d364c2d"
+    }
+  },
+  {
+    "rfilename": "fake/en/suno_bark/northandsouth_35_f000188.wav",
+    "lfs": {
+      "sha256": "3226f56a3f3c4a731e2de487b7a28c62f553bc248e25e7ab7a8360ffbafba0c3"
+    }
+  }
+]

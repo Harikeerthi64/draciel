@@ -1,0 +1,27 @@
+{
+  "direct": {
+    "genuine": {
+      "genuine": 6,
+      "synthetic": 0,
+      "skipped": 0
+    },
+    "synthetic": {
+      "genuine": 0,
+      "synthetic": 6,
+      "skipped": 0
+    }
+  },
+  "playback": {
+    "genuine": {
+      "genuine": 6,
+      "synthetic": 0,
+      "skipped": 0
+    },
+    "synthetic": {
+      "genuine": 3,
+      "synthetic": 3,
+      "skipped": 0
+    }
+  },
+  "changed_predictions": 3
+}

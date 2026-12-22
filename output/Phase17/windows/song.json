@@ -1,0 +1,25 @@
+{
+  "seconds": 20.475850340136056,
+  "environment": {
+    "version": 17,
+    "method": "playback",
+    "reason": "playback_features",
+    "playback_score": 0.9769806095532009,
+    "cutoff": 0.74,
+    "sha256": "2c5851f6e1eb2a8829a867465f3b89d8c5f94b67372676c049a93cd19abfe54c",
+    "high_fraction": 0.0036628071684390306,
+    "edge_fraction": 0.00645146518945694,
+    "window_scores": [
+      0.9792118072509766,
+      0.9240100979804993,
+      0.9943951368331909,
+      0.9917336702346802,
+      0.98148512840271,
+      0.9830495715141296,
+      0.9849788546562195
+    ]
+  },
+  "decision": "likely_genuine",
+  "score": 0.14704251159171033,
+  "replay": "reproduced"
+}

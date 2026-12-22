@@ -1,0 +1,21 @@
+flowchart TD
+  A["Audio input<br/>Validate upload and hash"]
+  B["Preprocessing<br/>16 kHz mono and quality check"]
+  C["Feature analysis<br/>890 acoustic measurements"]
+  D["Classical detectors<br/>Logistic, forest and XGBoost"]
+  E["AASIST<br/>Waveform and window scores"]
+  F["Evidence package<br/>Scores, fusion and conflicts"]
+  G["Agent investigation<br/>Check evidence and apply policy"]
+  H["Forensic assessment<br/>Decision and evidence hashes"]
+  I["Local explanation<br/>Ollama or fallback template"]
+  Z["Case report<br/>React, PDF and JSON"]
+  A --> B
+  B --> C
+  C --> D
+  B --> E
+  D --> F
+  E --> F
+  F --> G
+  G --> H
+  H --> I
+  I --> Z

@@ -1,0 +1,157 @@
+{
+  "case_count": 5,
+  "distinct_recordings": 4,
+  "cases": [
+    {
+      "example": "genuine",
+      "case_id": "d392d3bb1a18462a9f3bafd159f9df26",
+      "file": "genuine.json",
+      "filename": "LA_E_4581379.flac",
+      "source_check": "matched",
+      "sha256": "fea3910b35cb6478a9403d290967bac2704d63ac28515149da3050c354bfef67",
+      "duplicate_audio_of": null,
+      "runs": 1,
+      "assessment_sha256": "4394a99e00b5957c5c693344e66a0fe1804eccb4fe1fd7dcb794cbdd6cfd97c2",
+      "status": "assessed",
+      "classification": "likely_genuine",
+      "synthetic_speech_risk": "low",
+      "reasons": [
+        "All four detectors and selected fusion support genuine speech"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E08",
+        "E09",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "example": "synthetic",
+      "case_id": "fde8f30719354e9fa9f0d9c38f162f65",
+      "file": "synthetic.json",
+      "filename": "LA_E_2834763.flac",
+      "source_check": "matched",
+      "sha256": "dca19033bbcc6ebf52e071bac8e9778ceae7e4ff0f390eafd03dcdb15d694d7e",
+      "duplicate_audio_of": null,
+      "runs": 1,
+      "assessment_sha256": "bdad79ff13e29cca6eb501bf5c60bc78ee2840eddc350f119ca6c767562665e9",
+      "status": "assessed",
+      "classification": "likely_synthetic",
+      "synthetic_speech_risk": "high",
+      "reasons": [
+        "All four detectors and selected fusion support synthetic speech"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E08",
+        "E09",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "example": "conflict",
+      "case_id": "43f3dc4decc94b7090cd052b2b59a011",
+      "file": "conflict.json",
+      "filename": "LA_E_8339197.flac",
+      "source_check": "matched",
+      "sha256": "811d38ec14db3357f0b139b67078614fd2970c68fbc7f059b4fb4b4050da510c",
+      "duplicate_audio_of": null,
+      "runs": 2,
+      "assessment_sha256": "0367e26b51b3316176846d98695950ed5ec5a9ebb934621d1b7c25d852eb26bf",
+      "status": "review",
+      "classification": "inconclusive",
+      "synthetic_speech_risk": "medium",
+      "reasons": [
+        "model_conflict"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E08",
+        "E09",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "example": "controlled",
+      "case_id": "955924e2627749c88f4dc16343ccd0f4",
+      "file": "controlled.json",
+      "filename": "controlled_mixture.wav",
+      "source_check": "matched",
+      "sha256": "2be9c9c37f301fa4c69a566073a5a9556e341c690ff21c221d1583a9a2c62f76",
+      "duplicate_audio_of": null,
+      "runs": 1,
+      "assessment_sha256": "ec8429261394cd19016af8316d9de092f05929d6a405750868dc5bbc7b3c5525",
+      "status": "review",
+      "classification": "inconclusive",
+      "synthetic_speech_risk": "medium",
+      "reasons": [
+        "model_conflict",
+        "segment_conflict"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E08",
+        "E09",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "example": "saved_upload",
+      "case_id": "d271f0c052014afea175725dd7dc398c",
+      "file": "saved_upload.json",
+      "filename": "LA_E_2834763.flac",
+      "source_check": "matched",
+      "sha256": "dca19033bbcc6ebf52e071bac8e9778ceae7e4ff0f390eafd03dcdb15d694d7e",
+      "duplicate_audio_of": "synthetic",
+      "runs": 1,
+      "assessment_sha256": "aace5c15341f50a4fc9f6e1850a70a47523f1c471847734be6ea018cef2497ae",
+      "status": "assessed",
+      "classification": "likely_synthetic",
+      "synthetic_speech_risk": "high",
+      "reasons": [
+        "All four detectors and selected fusion support synthetic speech"
+      ],
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E08",
+        "E09",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E10",
+        "E11"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "selected": "stack",
+  "reviewed": 22586,
+  "coverage": 0.6829456602608195,
+  "accepted_errors": 1168,
+  "selective_error": 0.024007728515343982,
+  "accepted_genuine": 7200,
+  "accepted_synthetic": 41451
+}

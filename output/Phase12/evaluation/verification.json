@@ -1,0 +1,105 @@
+[
+  {
+    "case_id": "37bf09db0e56491a81b42a683f9f8325",
+    "classification": "inconclusive",
+    "risk": "medium",
+    "pdf_pages": 2,
+    "generation": "ollama",
+    "steps": [
+      "queued",
+      "preprocessing",
+      "feature_extraction",
+      "classical_detection",
+      "aasist",
+      "fusion",
+      "investigation",
+      "forensic_assessment",
+      "explanation",
+      "saving",
+      "completed"
+    ]
+  },
+  {
+    "case_id": "bff843b687e44682a356240234952c86",
+    "classification": "inconclusive",
+    "risk": "medium",
+    "pdf_pages": 2,
+    "generation": "ollama",
+    "steps": [
+      "queued",
+      "preprocessing",
+      "feature_extraction",
+      "classical_detection",
+      "aasist",
+      "fusion",
+      "investigation",
+      "forensic_assessment",
+      "explanation",
+      "saving",
+      "completed"
+    ]
+  },
+  {
+    "case_id": "db81fdb8ea6d4beca91566b7d488359a",
+    "classification": "inconclusive",
+    "risk": "medium",
+    "pdf_pages": 2,
+    "generation": "ollama",
+    "steps": [
+      "uploaded",
+      "queued",
+      "preprocessing",
+      "feature_extraction",
+      "classical_detection",
+      "aasist",
+      "fusion",
+      "investigation",
+      "forensic_assessment",
+      "explanation",
+      "saving",
+      "completed"
+    ]
+  },
+  {
+    "case_id": "28ea3ddd3bee421699c4128651d742f5",
+    "classification": "likely_synthetic",
+    "risk": "high",
+    "pdf_pages": 2,
+    "generation": "ollama",
+    "steps": [
+      "uploaded",
+      "queued",
+      "preprocessing",
+      "feature_extraction",
+      "classical_detection",
+      "aasist",
+      "fusion",
+      "investigation",
+      "forensic_assessment",
+      "explanation",
+      "saving",
+      "completed"
+    ]
+  },
+  {
+    "case_id": "c60836653f894ab19533cfb88e2a5754",
+    "classification": "likely_genuine",
+    "risk": "low",
+    "pdf_pages": 2,
+    "generation": "ollama",
+    "steps": [
+      "uploaded",
+      "queued",
+      "preprocessing",
+      "feature_extraction",
+      "classical_detection",
+      "aasist",
+      "fusion",
+      "investigation",
+      "forensic_assessment",
+      "explanation",
+      "saving",
+      "completed"
+    ]
+  }
+]

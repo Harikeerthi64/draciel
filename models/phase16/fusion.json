@@ -1,0 +1,19 @@
+{
+  "version": 16,
+  "fields": [
+    "replay_xgb",
+    "replay_linear"
+  ],
+  "schema": "32f02adb66f33fba86380fbe6f73974f55884b28181430ce053806564176e598",
+  "weights": [
+    0.6938320056948338,
+    1.141516822842458
+  ],
+  "bias": -0.6459213478682393,
+  "dataset_revision": "7e9b4124410455ec7837d69ded6fc8e8eda95292",
+  "manifest_sha256": "82c09f7340c84210f5237533cf86bf10bab8f1616a72ff8b325c97368f6ef3cc",
+  "sha256": {
+    "replay.json": "37d3b7e6221558853b8c9970e9f19529339edc28e542e2dd22c1458147a396d4",
+    "linear.npz": "bf7f26ff25ff9b57cb3952d9b2630529458bcc075b62186cd6da8cfd54773955"
+  }
+}

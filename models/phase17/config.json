@@ -1,0 +1,10 @@
+{
+  "version": 17,
+  "schema": "32f02adb66f33fba86380fbe6f73974f55884b28181430ce053806564176e598",
+  "sha256": "a9dc645fc383104e820a12f85bc92502ed36957615cc23005960c58dbf329c0c",
+  "cutoff": 0.5,
+  "direct_train": 1425,
+  "playback_train": 1650,
+  "dev_direct": 192,
+  "dev_physical": 244
+}

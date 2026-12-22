@@ -1,0 +1,15 @@
+{
+  "phase": "phase16",
+  "revision": 1,
+  "duration": 36.66,
+  "baseline": 0.23876537980917437,
+  "candidate": 0.9518502003515698,
+  "decision": "likely_synthetic",
+  "review": "review",
+  "replay": "reproduced",
+  "inputs": {
+    "replay_xgb": 1.1008727056426046,
+    "replay_linear": 2.5108620965841335
+  },
+  "report": "750fce04d4fc4185b272dfb826ac9cb2.pdf"
+}

@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+backup/
+
+# Nested virtual environments
+**/.venv/
+**/venv/
+
+# Ollama downloaded models
+models/ollama/
+
+# Large experiment data and caches
+experiments/**/cache/
+experiments/phase4/*.npz
+
+# Runtime data and private case records
+storage/*
+!storage/.gitkeep
+
+# Temporary files
+tmp/
+
+# Large downloaded model
+models/dhwani/best_model.onnx

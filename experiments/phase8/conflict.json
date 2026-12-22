@@ -1,0 +1,164 @@
+{
+  "case_id": "43f3dc4decc94b7090cd052b2b59a011",
+  "policy": "voice-risk-v1",
+  "analysis": {
+    "status": "ok",
+    "feature_count": 890,
+    "speech_coverage": 0.9007122629365829,
+    "measurements": {
+      "rms_mean": 0.11794532090425491,
+      "pitch_hz_mean": 111.01354217529297,
+      "centroid_hz_mean": 895.9459228515625
+    },
+    "xgboost_contributors": [
+      {
+        "feature": "lfcc_18_median",
+        "value": 0.4992893636226654,
+        "contribution": -2.66483736038208
+      },
+      {
+        "feature": "lfcc_11_median",
+        "value": 0.25385913252830505,
+        "contribution": -0.7082650661468506
+      },
+      {
+        "feature": "lfcc_17_mean",
+        "value": 0.5066966414451599,
+        "contribution": 0.5734552145004272
+      }
+    ],
+    "refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09"
+    ]
+  },
+  "validation": {
+    "status": "verified",
+    "synthetic_votes": 2,
+    "unanimous": false,
+    "probability_range": 0.9994936803646646,
+    "supporting": [
+      "E05",
+      "E07"
+    ],
+    "conflicting": [
+      "E04",
+      "E06"
+    ],
+    "segment_count": 1,
+    "segment_conflict": false,
+    "reasons": [
+      "model_conflict"
+    ],
+    "selected": "stack",
+    "predictions": {
+      "logistic": "genuine",
+      "forest": "synthetic",
+      "xgboost": "genuine",
+      "aasist": "synthetic"
+    },
+    "refs": [
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11"
+    ]
+  },
+  "replay": {
+    "fusion_votes": {
+      "logistic_aasist": "synthetic",
+      "forest_aasist": "synthetic",
+      "xgboost_aasist": "genuine",
+      "mean": "genuine",
+      "weighted": "genuine",
+      "stack": "synthetic"
+    },
+    "segment_votes": [
+      "synthetic"
+    ],
+    "refs": [
+      "E01",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E11"
+    ],
+    "status": "reproduced",
+    "changed": [],
+    "raw_score_differences": {
+      "E04": 0.0,
+      "E05": 0.0,
+      "E06": 0.0,
+      "E07": 0.0
+    },
+    "hash_verified": true
+  },
+  "decision": {
+    "status": "review",
+    "classification": "inconclusive",
+    "synthetic_speech_risk": "medium",
+    "reasons": [
+      "model_conflict"
+    ],
+    "evidence_refs": [
+      "E01",
+      "E02",
+      "E03",
+      "E08",
+      "E09",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E10",
+      "E11"
+    ]
+  },
+  "trace": [
+    {
+      "agent": "evidence_analysis",
+      "tools": [
+        "inspect_package"
+      ],
+      "status": "ok",
+      "timestamp": "2026-12-17T09:03:20.757466+00:00"
+    },
+    {
+      "agent": "cross_validation",
+      "tools": [
+        "cross_check"
+      ],
+      "status": "verified",
+      "timestamp": "2026-12-17T09:03:20.886814+00:00"
+    },
+    {
+      "agent": "cross_validation",
+      "tools": [
+        "recheck"
+      ],
+      "status": "reproduced",
+      "timestamp": "2026-12-17T09:03:21.396566+00:00"
+    },
+    {
+      "agent": "risk_assessment",
+      "tools": [
+        "risk_rules_v1"
+      ],
+      "status": "review",
+      "timestamp": "2026-12-17T09:03:21.396566+00:00"
+    }
+  ],
+  "limitations": [
+    "Risk is a rule-based category, not a probability or proof of authenticity.",
+    "Agreement can be wrong. Fusion and replay reuse the same detectors.",
+    "Source audio is verified only when replay reports hash_verified."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "fields": [
+    "adapted_xgboost",
+    "aasist_mean",
+    "dhwani_mean_logit"
+  ],
+  "weights": [
+    0.5399740061840066,
+    0.3312986995304358,
+    0.027592068308290262
+  ],
+  "bias": -0.5897833993020594,
+  "dhwani_sha256": "d1c232bf4d7990526804b375c15804c0ee4e9b566478b908c5a57431491b7342",
+  "acoustic_sha256": "d9b432101dd140b4034fb3db59502808589caf52f0eaf4b368682b10867a5bae"
+}

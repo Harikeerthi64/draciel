@@ -1,0 +1,10 @@
+{
+  "weights_sha256": "51d2d9cf0738172f61e2a384ec50a54a55363240f67c971ed55a92435bc1a1c0",
+  "source_commit": "a04c9863f63d44471dde8a6abcb3b082b07cd1d1",
+  "slope": 1.4376965324943365,
+  "intercept": 0.6798464314400319,
+  "cutoff": 1.0742918252944946,
+  "threshold_group_eer": 0.002574002574002574,
+  "calibration_size": 7593,
+  "threshold_size": 7593
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "case_id": "43f3dc4decc94b7090cd052b2b59a011",
+  "assessment_sha256": "0367e26b51b3316176846d98695950ed5ec5a9ebb934621d1b7c25d852eb26bf",
+  "generated_at": "2026-12-17T09:21:40.623797+00:00",
+  "generation": {
+    "mode": "ollama",
+    "model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "version": "0.40.23"
+    },
+    "attempts": 1,
+    "semantic_check": "passed",
+    "constraints": "Case-specific grammar and locked verdict"
+  },
+  "classification": "inconclusive",
+  "synthetic_speech_risk": "medium",
+  "review_required": true,
+  "summary": "The assessment is inconclusive. The detectors disagree. Further review is needed.",
+  "technical": "The selected fusion method favored synthetic speech, but the disagreement remains unresolved.",
+  "prose_refs": [
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E10",
+    "E11"
+  ],
+  "risk_explanation": "The investigation assigned medium synthetic-speech risk. Conflicting evidence requires review.",
+  "detector_estimates": [
+    {
+      "ref": "E04",
+      "model": "Logistic regression",
+      "estimate": 2.439167872125836e-07,
+      "prediction": "genuine"
+    },
+    {
+      "ref": "E05",
+      "model": "Random forest",
+      "estimate": 0.9780368268284029,
+      "prediction": "synthetic"
+    },
+    {
+      "ref": "E06",
+      "model": "XGBoost",
+      "estimate": 0.005304734730043773,
+      "prediction": "genuine"
+    },
+    {
+      "ref": "E07",
+      "model": "AASIST",
+      "estimate": 0.9994939242814518,
+      "prediction": "synthetic"
+    }
+  ],
+  "evidence": [
+    {
+      "text": "Speech was detected in 90.1% of the recording.",
+      "refs": [
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "text": "Logistic regression and XGBoost classified the recording as genuine.",
+      "refs": [
+        "E04",
+        "E06"
+      ]
+    },
+    {
+      "text": "Random forest and AASIST classified the recording as synthetic.",
+      "refs": [
+        "E05",
+        "E07"
+      ]
+    },
+    {
+      "text": "The selected fusion method favored synthetic speech. It combines the same detector outputs and adds no independent vote.",
+      "refs": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "text": "Reanalysis reproduced the detector decisions and left the conflict unresolved.",
+      "refs": [
+        "E01",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ]
+    },
+    {
+      "text": "The largest recorded TreeSHAP contribution, lfcc_18_median (-2.665), pushed the XGBoost raw score toward genuine. This describes model behavior only.",
+      "refs": [
+        "E06",
+        "E08",
+        "E09"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start_seconds": 0.0,
+      "end_seconds": 1.456625,
+      "raw_score": 4.805236339569092,
+      "synthetic_probability": 0.9994939242814518,
+      "prediction": "synthetic"
+    }
+  ],
+  "limitations": [
+    "Risk is a policy category. It does not establish authenticity or speaker identity.",
+    "Model estimates are experimental. Shared features can lead to correlated errors."
+  ]
+}

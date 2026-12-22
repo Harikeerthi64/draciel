@@ -1,0 +1,16 @@
+{
+  "direct": {
+    "n": 50,
+    "matched": 45,
+    "classified": 50,
+    "manual": 39,
+    "auto": 39
+  },
+  "physical": {
+    "n": 406,
+    "matched": 348,
+    "classified": 406,
+    "manual": 371,
+    "auto": 351
+  }
+}

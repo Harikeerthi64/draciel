@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice evidence | Assessment register</title>
+<style>
+body{font:16px/1.52 system-ui;color:#193449;background:#f2f5f7;margin:4% auto;padding:0 4%;max-width:1060px}
+small{color:#526779;letter-spacing:.08em}h1{letter-spacing:-.035em;font-size:2.25rem;margin:.25em 0}
+section,details{padding:20px 24px;background:white;border:1px solid #dae4e9;border-radius:12px;margin:14px 0;overflow:auto}
+summary{cursor:pointer;font-weight:650}a{color:#145c86}p{max-width:90ch}
+table{border-collapse:collapse;width:100%;font-size:.94rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #e2eaee;white-space:nowrap}
+code{overflow-wrap:anywhere}b{color:#115d53}.medium{color:#904f06}.high{color:#a43638}
+@media print{details{break-inside:avoid}body{background:white}}
+</style><small>VOICE DEEPFAKE ANALYSIS &nbsp; / &nbsp; PHASE 09</small>
+<h1>Forensic assessment register</h1>5 cases · 4 distinct audio files · 6 investigation runs<section><table><tr><th>Case<th>Recording<th>Assessment<th>Risk<th>Source hash<th>Record<tr><td>Genuine<td>LA_E_4581379.flac<td>Likely genuine
+        <td><b class="low">Low</b><td>Matched
+        <td><a href="genuine.json">JSON</a><tr><td>Synthetic<td>LA_E_2834763.flac<td>Likely synthetic
+        <td><b class="high">High</b><td>Matched
+        <td><a href="synthetic.json">JSON</a><tr><td>Conflict<td>LA_E_8339197.flac<td>Inconclusive
+        <td><b class="medium">Medium</b><td>Matched
+        <td><a href="conflict.json">JSON</a><tr><td>Controlled<td>controlled_mixture.wav<td>Inconclusive
+        <td><b class="medium">Medium</b><td>Matched
+        <td><a href="controlled.json">JSON</a><tr><td>Saved upload<td>LA_E_2834763.flac<td>Likely synthetic
+        <td><b class="high">High</b><td>Matched
+        <td><a href="saved_upload.json">JSON</a></table></section>
+<p>The saved upload repeats the synthetic recording. The controlled mixture tests segment disagreement.
+A hash match confirms consistency with the supplied file. Risk categories are provisional and probability estimates are experimental.
+Detector scores use different scales. The AASIST recording score uses the first window.</p>
+<h2>Evidence by case</h2><details><summary>Genuine &nbsp; / &nbsp; Likely genuine</summary>
+        <p>Case <code>d392d3bb1a18462a9f3bafd159f9df26</code><br>SHA-256 <code>fea3910b35cb6478a9403d290967bac2704d63ac28515149da3050c354bfef67</code></p>
+        <p>2.128 seconds · 57.1% detected speech · 1 investigation run(s)</p>
+        <p>All four detectors and selected fusion support genuine speech</p>
+        <table><tr><th>Evidence<th>Detector<th>Prediction<th>Raw score<th>Cutoff<th>Synthetic estimate<tr><td>E04<td>Logistic regression<td>Genuine<td>-8.9849
+            <td>-1.2508<td>0.000%<tr><td>E05<td>Random forest<td>Genuine<td>0.3408
+            <td>0.7851<td>0.500%<tr><td>E06<td>XGBoost<td>Genuine<td>-10.2019
+            <td>0.0310<td>0.000%<tr><td>E07<td>AASIST<td>Genuine<td>-4.8284
+            <td>1.0743<td>0.190%</table><p>Selected fusion (E11) · Genuine</p><p>AASIST windows (E07)<br>0.0000–2.1282 s · Genuine</p><p>Investigation history</p><p>Evidence analysis (Ok) → Cross validation (Verified) → Risk assessment (Assessed)</p></details><details><summary>Synthetic &nbsp; / &nbsp; Likely synthetic</summary>
+        <p>Case <code>fde8f30719354e9fa9f0d9c38f162f65</code><br>SHA-256 <code>dca19033bbcc6ebf52e071bac8e9778ceae7e4ff0f390eafd03dcdb15d694d7e</code></p>
+        <p>1.427 seconds · 94.2% detected speech · 1 investigation run(s)</p>
+        <p>All four detectors and selected fusion support synthetic speech</p>
+        <table><tr><th>Evidence<th>Detector<th>Prediction<th>Raw score<th>Cutoff<th>Synthetic estimate<tr><td>E04<td>Logistic regression<td>Synthetic<td>21.1077
+            <td>-1.2508<td>100.000%<tr><td>E05<td>Random forest<td>Synthetic<td>0.9572
+            <td>0.7851<td>99.153%<tr><td>E06<td>XGBoost<td>Synthetic<td>6.4887
+            <td>0.0310<td>99.941%<tr><td>E07<td>AASIST<td>Synthetic<td>6.7436
+            <td>1.0743<td>99.997%</table><p>Selected fusion (E11) · Synthetic</p><p>AASIST windows (E07)<br>0.0000–1.4269 s · Synthetic</p><p>Investigation history</p><p>Evidence analysis (Ok) → Cross validation (Verified) → Risk assessment (Assessed)</p></details><details><summary>Conflict &nbsp; / &nbsp; Inconclusive</summary>
+        <p>Case <code>43f3dc4decc94b7090cd052b2b59a011</code><br>SHA-256 <code>811d38ec14db3357f0b139b67078614fd2970c68fbc7f059b4fb4b4050da510c</code></p>
+        <p>1.457 seconds · 90.1% detected speech · 2 investigation run(s)</p>
+        <p>model conflict</p>
+        <table><tr><th>Evidence<th>Detector<th>Prediction<th>Raw score<th>Cutoff<th>Synthetic estimate<tr><td>E04<td>Logistic regression<td>Genuine<td>-9.8197
+            <td>-1.2508<td>0.000%<tr><td>E05<td>Random forest<td>Synthetic<td>0.8979
+            <td>0.7851<td>97.804%<tr><td>E06<td>XGBoost<td>Genuine<td>-2.7135
+            <td>0.0310<td>0.530%<tr><td>E07<td>AASIST<td>Synthetic<td>4.8052
+            <td>1.0743<td>99.949%</table><p>Selected fusion (E11) · Synthetic</p><p>AASIST windows (E07)<br>0.0000–1.4566 s · Synthetic</p><p>Investigation history</p><p>Evidence analysis (Ok) → Cross validation (Verified) → Cross validation (Reproduced) → Risk assessment (Review)</p><p>Evidence analysis (Ok) → Cross validation (Verified) → Cross validation (Reproduced) → Risk assessment (Review)</p></details><details><summary>Controlled &nbsp; / &nbsp; Inconclusive</summary>
+        <p>Case <code>955924e2627749c88f4dc16343ccd0f4</code><br>SHA-256 <code>2be9c9c37f301fa4c69a566073a5a9556e341c690ff21c221d1583a9a2c62f76</code></p>
+        <p>8.075 seconds · 77.4% detected speech · 1 investigation run(s)</p>
+        <p>model conflict · segment conflict</p>
+        <table><tr><th>Evidence<th>Detector<th>Prediction<th>Raw score<th>Cutoff<th>Synthetic estimate<tr><td>E04<td>Logistic regression<td>Genuine<td>-2.7722
+            <td>-1.2508<td>0.599%<tr><td>E05<td>Random forest<td>Synthetic<td>0.8964
+            <td>0.7851<td>97.752%<tr><td>E06<td>XGBoost<td>Synthetic<td>0.3150
+            <td>0.0310<td>25.680%<tr><td>E07<td>AASIST<td>Genuine<td>-4.8284
+            <td>1.0743<td>0.190%</table><p>Selected fusion (E11) · Genuine</p><p>AASIST windows (E07)<br>0.0000–4.0375 s · Genuine<br>2.0187–6.0563 s · Genuine<br>4.0375–8.0750 s · Synthetic</p><p>Investigation history</p><p>Evidence analysis (Ok) → Cross validation (Verified) → Cross validation (Reproduced) → Risk assessment (Review)</p></details><details><summary>Saved upload &nbsp; / &nbsp; Likely synthetic</summary>
+        <p>Case <code>d271f0c052014afea175725dd7dc398c</code><br>SHA-256 <code>dca19033bbcc6ebf52e071bac8e9778ceae7e4ff0f390eafd03dcdb15d694d7e</code></p>
+        <p>1.427 seconds · 94.2% detected speech · 1 investigation run(s)</p>
+        <p>All four detectors and selected fusion support synthetic speech</p>
+        <table><tr><th>Evidence<th>Detector<th>Prediction<th>Raw score<th>Cutoff<th>Synthetic estimate<tr><td>E04<td>Logistic regression<td>Synthetic<td>21.1077
+            <td>-1.2508<td>100.000%<tr><td>E05<td>Random forest<td>Synthetic<td>0.9572
+            <td>0.7851<td>99.153%<tr><td>E06<td>XGBoost<td>Synthetic<td>6.4887
+            <td>0.0310<td>99.941%<tr><td>E07<td>AASIST<td>Synthetic<td>6.7436
+            <td>1.0743<td>99.997%</table><p>Selected fusion (E11) · Synthetic</p><p>AASIST windows (E07)<br>0.0000–1.4269 s · Synthetic</p><p>Investigation history</p><p>Evidence analysis (Ok) → Cross validation (Verified) → Risk assessment (Assessed)</p></details></html>

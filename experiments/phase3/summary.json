@@ -1,0 +1,28 @@
+{
+  "train": {
+    "bonafide": 2580,
+    "ok": 25369,
+    "segments": 34036,
+    "review": 11,
+    "insufficient_speech": 11,
+    "low_speech_coverage": 1,
+    "spoof": 22800
+  },
+  "dev": {
+    "bonafide": 2548,
+    "ok": 24836,
+    "segments": 34047,
+    "review": 8,
+    "insufficient_speech": 8,
+    "spoof": 22296
+  },
+  "eval": {
+    "spoof": 63882,
+    "ok": 71191,
+    "segments": 91386,
+    "bonafide": 7355,
+    "review": 46,
+    "insufficient_speech": 45,
+    "low_speech_coverage": 10
+  }
+}

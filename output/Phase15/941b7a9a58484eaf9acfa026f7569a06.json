@@ -1,0 +1,14 @@
+{
+  "duration": 32.88,
+  "baseline": 0.5832811275676668,
+  "candidate": 0.38119929628046345,
+  "decision": "likely_genuine",
+  "review": "review",
+  "replay": "reproduced",
+  "inputs": {
+    "paired_xgboost": 1.6994589567184448,
+    "dynamic_logistic": 0.016304548887362103,
+    "aasist_mean": 0.027938657207414508
+  },
+  "report": "941b7a9a58484eaf9acfa026f7569a06.pdf"
+}

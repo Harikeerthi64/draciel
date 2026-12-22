@@ -1,0 +1,20 @@
+{
+  "version": 15,
+  "fields": [
+    "paired_xgboost",
+    "dynamic_logistic",
+    "aasist_mean"
+  ],
+  "weights": [
+    0.34577183263099814,
+    0.1459751224633786,
+    0.2740688920577866
+  ],
+  "bias": -0.8826191212279543,
+  "sha256": {
+    "paired.json": "0965705ff7c6c989c0c4a982fde0fdb46751c6d6f65b78ef391822873e0084cf",
+    "dynamic.npz": "56679a9106bc95698f82d27837317db3ab41a238b93adec87ba660701e1198dc"
+  },
+  "feature_names_sha256": "32f02adb66f33fba86380fbe6f73974f55884b28181430ce053806564176e598",
+  "revision": 2
+}

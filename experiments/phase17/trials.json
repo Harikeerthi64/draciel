@@ -1,0 +1,3650 @@
+[
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9832705627192185,
+    "id": "66e31796406e0646af2ea7c6014289024d96657de197a14968d97a54c61f36b6",
+    "auto": 0.9832705627192185
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.999602518588856,
+    "id": "2cfd7d72cd09d75af2704573f746cce4a8bf2fb5575748201974907dfbebdaea",
+    "auto": 0.999602518588856
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.6687805353617048,
+    "id": "4a8aec0a838520cad201ecc564e94c716c99da67f86927b500d9c91b9d7c47a1",
+    "auto": 0.6687805353617048
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.05398858291495169,
+    "id": "797e113c837043a41e01c9e9c9aeba652b4a1fdbab1d20f058f2129d9683bb88",
+    "auto": 0.05398858291495169
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.09329037518208261,
+    "id": "7d04bd44b2068846aa3bd54582bfba861ceccc2bcb354472a3a2b869adfcec9c",
+    "auto": 0.09329037518208261
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9996904356012984,
+    "id": "ef80be5b961824c412f094f7693482f2d87ace7ef8c14208e38ab8dbcd1dbe32",
+    "auto": 0.9996904356012984
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9995384306502,
+    "id": "73376d1dbbf98782e60994b176a7b183726ef874301a72dbf795d42a05c23170",
+    "auto": 0.9995384306502
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9727298021730606,
+    "id": "faf826230b4c63bc8a13fc1d2940468a9d86209cd481b03c1c34fde51643f935",
+    "auto": 0.9727298021730606
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.366850394244519,
+    "id": "8bc8adaa400d36b72ee4ad27111ad4fdd9af72024bf8d6b39e3d38dd3b95971e",
+    "auto": 0.366850394244519
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.493993058013997,
+    "id": "159afc6053599de18d7e80254a16049cbafcd8af6725503562329d69e9e9a599",
+    "auto": 0.493993058013997
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.010956709480996725,
+    "id": "31cacc9dec46cb441baf17dea687569669428a2acb7160ac337196df2ed582ed",
+    "auto": 0.010956709480996725
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.6150949767692087,
+    "id": "11eb6ce3386587db30566ab0e8fcd795b91b4da50fe93a0ca74b89db09333cfa",
+    "auto": 0.6150949767692087
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9212589749546455,
+    "id": "2d38868b2896c61fe26b74496b6036a817edf54b744583a4c75ea68079ee33f7",
+    "auto": 0.9212589749546455
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8820239846307952,
+    "id": "a150f31f13b5c4042a564450be70a734a8ee0a839c8680210161f3fd5cf826b1",
+    "auto": 0.8820239846307952
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.38627453585725374,
+    "id": "bb2dd1752807f600288412486a785db5e26e046db1298b897fe31650fa8be6fb",
+    "auto": 0.38627453585725374
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.008074931013915189,
+    "id": "1c92ec12e2aaad3151b939d2f0767d04f98abad0796292239a7733bfd2f7c5f2",
+    "auto": 0.008074931013915189
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.17660906906074994,
+    "id": "93df88284eeeb6faf52d12db40d37094fbd1771b111560542a67de8bb8c07e14",
+    "auto": 0.17660906906074994
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9941216627102738,
+    "id": "6bce6199f9c82e2192a0a5f57ffa979d3a28a71b2734a77d24d92c386f2fa1d3",
+    "auto": 0.9941216627102738
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9996774426311659,
+    "id": "0cf13a25f517738d30e6dbc384270bd42d82b3ccd47fec50a1fbab49a699128f",
+    "auto": 0.9996774426311659
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9994478295150558,
+    "id": "7cc215d4f0bd41d31e954d5f0a7a6d639f26cf4a01b3c5646bba14128c6c94d3",
+    "auto": 0.9994478295150558
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.023959897721972392,
+    "id": "351cb12da3b47ae7f9af416ffd645675e76bfe636b07d9d90de44ce42d1bc9cf",
+    "auto": 0.023959897721972392
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.23536786357237416,
+    "id": "9e6b141d43d58cb98c1c78e22710bc041a02bbf423fe4d833e7f4fb036d9eee8",
+    "auto": 0.23536786357237416
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.07126665119213087,
+    "id": "b8c801179211f1f10ce76c63b76f6cbdfd63364c6f3f456bcb0b56521a4dfdf0",
+    "auto": 0.07126665119213087
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9916130481485097,
+    "id": "087124faee5632d9e51efb5fc654f4c77fedc26f93bd9e6c3f6f5a99df56b10e",
+    "auto": 0.9916130481485097
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.996992383731047,
+    "id": "98306ebea4fe7a913d738c7092e07bb730b7fcbb707777884109a9a5ac85f433",
+    "auto": 0.996992383731047
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.987057879671998,
+    "id": "d4c083b2cc72c51cfaa918a4d0d51804a4143d811e648ea4ba9a23ee86fd365a",
+    "auto": 0.987057879671998
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.011013561257680512,
+    "id": "a6470213988661d462b2f97c724ad3a77f926c1e43fcd46bb3a9dcdd1e50ef78",
+    "auto": 0.011013561257680512
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.06863972133784751,
+    "id": "ec6d7b7cf5fb6d4d11cf8059d8a8672deded899adc8f863e63cb102e688a3356",
+    "auto": 0.06863972133784751
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0807996617495654,
+    "id": "4ef6013c1adfab83db7e7541ceba52f07312ac84ffe2af165a7559a93cf1df4d",
+    "auto": 0.0807996617495654
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9733944894886426,
+    "id": "a86ec2b9fc2d04f01071c056422aed3fa989ba03231aab082d49f1e29526c9ad",
+    "auto": 0.9733944894886426
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9986752195884614,
+    "id": "998a8709e478d00eedbe0b59c46bfd86ef7703a9aef83a75325841565c742250",
+    "auto": 0.9986752195884614
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.04525511764109775,
+    "id": "7147be090a711655ac29ba3228f7bbf9fa900a61728d052e52c6d2b82d36149e",
+    "auto": 0.04525511764109775
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.19341111869395877,
+    "id": "110899eba23dd8312808197f6e1ec263a2f8633b1cf3ca37ba3045425757eda1",
+    "auto": 0.19341111869395877
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.22446166039775434,
+    "id": "959133562d1f88dfe5b71a4ea223508f9ec0d6f09f45c5c2062b80ceb6deaa26",
+    "auto": 0.22446166039775434
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9998974885698559,
+    "id": "2845183bcc78d73ca71a12879dd45913cad59cba7302b29abe50e5750e78a90b",
+    "auto": 0.9998974885698559
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9998836624660932,
+    "id": "3858a2eac4982fcf02bff082d0b2575baacfde2f585875719f3a7bbcb4f97a15",
+    "auto": 0.9998836624660932
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9992773938474577,
+    "id": "2d0344eebfaf05ca6544f10df18f05b8cb36ff9eb7a9515c597624b6704002ba",
+    "auto": 0.9992773938474577
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.15711969294983724,
+    "id": "a3c82c8f34ca9b1596e2be223bc3e65cf8b34fbf597446453fa2c3274a943f6f",
+    "auto": 0.15711969294983724
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.10000567914395271,
+    "id": "81acabb5409b80986f6248b48d33fe34bd80640d3a4a06a927f0050583b1574e",
+    "auto": 0.10000567914395271
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.002210847963716534,
+    "id": "aab12c20b5dd7ba8bcf420e46405dba2d58ffcf03d22f6dc8498e18fcbeb4df8",
+    "auto": 0.002210847963716534
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9816821840931083,
+    "id": "739ff61eef9907638c55083a088fbd9f539179fad22107364185b1cac99af383",
+    "auto": 0.9816821840931083
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9997266555493372,
+    "id": "2797dd81f6754d47f57fb6a722b412370b95a3bdbb720636c29c99bd3d9840f9",
+    "auto": 0.9997266555493372
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9991084067748617,
+    "id": "dbe964a69fc32db9bdb6832e48f2b66822ded9b18786568138298d393ffb5c92",
+    "auto": 0.9991084067748617
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.5491353318578805,
+    "id": "a8015377c198f1a1966bbec62c475dd6cc43764a454ba059fe078768fc5100c1",
+    "auto": 0.5491353318578805
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.1397243992406191,
+    "id": "795f20d6af8aee1b674e6650d5b2c95fae71019a18ee47d5fb29d21f3ab2ee56",
+    "auto": 0.1397243992406191
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.4216602938265369,
+    "id": "a4053ec71a56a8f62e303ef17b88082dc0fb556895252e27239b9fa17a6ebbd8",
+    "auto": 0.4216602938265369
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9992081628566123,
+    "id": "1cf5fba5df7437aa2e5ac636b74e9fc0799284cea222fc66a2da7a39d2cf3e89",
+    "auto": 0.9992081628566123
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9850519908436735,
+    "id": "4d43c8323a8707ee32fecaa8eb032699d89cc8959a9d708f73162134e39e3832",
+    "auto": 0.9850519908436735
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9918298964725405,
+    "id": "599f4fa86675edb2be2444874b3890e61be847fe1cfc46f14662fabf793c8a1c",
+    "auto": 0.9918298964725405
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.002701052140455554,
+    "id": "9d355b93612bff8aafce785895f10d564e636b472e48dace212d96d349138064",
+    "auto": 0.002701052140455554
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.17497083033782543,
+    "id": "c258f313c0551186a2bae358bc0d0fac401272532e3918b1afde72bdb8939c7c",
+    "auto": 0.17497083033782543
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.010368738676606606,
+    "id": "334c670ab0c2b0d979d2b32643ec95f1bba938ef54455d7c729e0c6c5141283a",
+    "auto": 0.010368738676606606
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9996361627074926,
+    "id": "e2d5cde513b29f7fccba5e9d763fd2aa4927248bab4b9e174bcf13722388c2c5",
+    "auto": 0.9996361627074926
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9943547216792191,
+    "id": "27d2a71a0145d81791ee3a9e1d10ecde725364b5dc6324325efcd255ba7a45a0",
+    "auto": 0.9943547216792191
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9960292808640218,
+    "id": "e9615e2e5de854d816395fd6c5774ab4184ad720a00c5e8347031a3f7d7c09af",
+    "auto": 0.9960292808640218
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.6848859884726415,
+    "id": "e052149a9b77ad2bbed2ac473d6e61c65a0e182999a7a8cca38e7c7f5c99bb2a",
+    "auto": 0.6848859884726415
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.46677228105345664,
+    "id": "4e1e61c5ec4cbbb6272a410a7783e444ad2d01aa466f4eaeb51683ffca57fcf1",
+    "auto": 0.46677228105345664
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.3055408231168784,
+    "id": "5d6ef1a03631c0f8b8993dbf61315f205fef306c9b5255af63979043f7858709",
+    "auto": 0.3055408231168784
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7743268715633207,
+    "id": "412db79c0946bbd7647511ccd6aeaa5d5574a287e490ab86e91eca38263ba547",
+    "auto": 0.7743268715633207
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9809747601079931,
+    "id": "1ea28077e73325f8f6db2016de3990e7ef957239fbcf935241efe8dca7e77852",
+    "auto": 0.9809747601079931
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5832910240875282,
+    "id": "0eb0931448480c4aa830d234ba9055728ec8d98f1f0158f044c48eddac0cb07d",
+    "auto": 0.5832910240875282
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.4132689615704698,
+    "id": "9eaafbf9510636a5182630f01c83f8ab5b285d8ff66b13bed772e1f5011f5143",
+    "auto": 0.4132689615704698
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.1269634371237083,
+    "id": "9622fb0b4322418e8092afa12c19312b578938923069898c77f4c653617df636",
+    "auto": 0.1269634371237083
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.01156053089143848,
+    "id": "03639a546c9092002838e8a1d92c3af519e110660fe3b6285f6fcda840b60cb5",
+    "auto": 0.01156053089143848
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9802422835899754,
+    "id": "1319287c6e55f314142089804c2e2b4f0a46fe48a8ed8e89ac004d81511ca355",
+    "auto": 0.9802422835899754
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9960293378787141,
+    "id": "42532b776b17bb403a02fbf24dbef0d0ef7f236f98dc908431128603b6a0996f",
+    "auto": 0.9960293378787141
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9317942708212469,
+    "id": "77e122d92985ef84fd3481ffdb827a9cf1e9a6d5bde12657445930d17a550121",
+    "auto": 0.9317942708212469
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.18730805667865097,
+    "id": "c37859d402a69ffb1f00715a297a8b271a83687f71fd72ebec5b3c05c7b4542b",
+    "auto": 0.18730805667865097
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.011881335282553787,
+    "id": "1c9431f7d55b6cd8d104cb0775779b3fe7b19457a5a29ab3b08d28653959e975",
+    "auto": 0.011881335282553787
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.17012443564522772,
+    "id": "30a040098d277976b2642eb070afea93f201cc4ea21a382b4f104cf4b3291f18",
+    "auto": 0.17012443564522772
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.989522655115811,
+    "id": "6a51c3be5fc011152892e2e8f19b824f443612317877032b2a7d6accd9b80ecd",
+    "auto": 0.989522655115811
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9982092412212914,
+    "id": "3b728d168fc7e2557c0650358b1e7e31d3f49b9ae6296b140cc95b674a0854e8",
+    "auto": 0.9982092412212914
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9959076541104415,
+    "id": "27f02375ced374e5c6057a70facee61151e86de5eeb8795f056a6900533d6209",
+    "auto": 0.9959076541104415
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.24556912715533416,
+    "id": "5e8f2bc8ed37e51b7a3a03de84230955521eedb681d0c287aeb85887c2cd01d3",
+    "auto": 0.24556912715533416
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.26113356894405326,
+    "id": "6c42e0b205a0d1d581293df52fc71cc73e3007ef64bfa2b8c05e0ad65f7bbd69",
+    "auto": 0.26113356894405326
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.043954518716056046,
+    "id": "2804df69b4f39e6bdee33004c2f790e2e7e578b8b99c20a8c96b01672a6d4c38",
+    "auto": 0.043954518716056046
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9987210973002666,
+    "id": "3e52bfcb4ee06e5d00a218739bc721d2e1b28596c9fdc5cb0fce2f0cf62e7244",
+    "auto": 0.9987210973002666
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9989359709927794,
+    "id": "7446bbe135edc6e8ddf9fe562ef2462ea8a5a18934a9bf2e3861cdd01284bdb8",
+    "auto": 0.9989359709927794
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9954197312401915,
+    "id": "da971dade2314fd6ce58b54b6007c825c799a5f89cdbfff2ed21e52e41b2d7a1",
+    "auto": 0.5663359945761548
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.16791342421875946,
+    "id": "7ee1a58ac04ebb6ca70adbe4c6d49423f659e081f878c626279576fb9679fdfd",
+    "auto": 0.16791342421875946
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.2144350950042624,
+    "id": "7b8fc1eaf4eaf62c8d52146fd69ee52961698ce2ccf0101c035d28d2bb0c058a",
+    "auto": 0.2144350950042624
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.09674476409240745,
+    "id": "37097cc1987d64853b0d473871d7a21a4c02c34174565422790b487fa714a1bc",
+    "auto": 0.09674476409240745
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9947963023855216,
+    "id": "d6b420a8f2c6dee3c504f5212aeed51f6bffcb5d0e626d22a2fdc97fd6db3503",
+    "auto": 0.9947963023855216
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9720499049752622,
+    "id": "f2aec1c7f7744c21ae08d914e353ed2f4af4bbeada1d24f3f8495ab33527c2c2",
+    "auto": 0.9720499049752622
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9972506241244752,
+    "id": "86b967f39b76558e83e94d0c3b77c38fad02d752c646a27d837607f05b1b27ca",
+    "auto": 0.9972506241244752
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.6412691176848038,
+    "id": "3165b2a492d6548d8b673e2c68bdbbb3114a180752e099716380520df817c8cb",
+    "auto": 0.6412691176848038
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.07096918882455347,
+    "id": "447b77898f14b82431e6a9b701e5a6e0907ca417a87d54108cdd090e094134e4",
+    "auto": 0.07096918882455347
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.12418230907700044,
+    "id": "9e811294912e3e7521819d4d369e9378f4a26d35bc5d0374e1529ed42e18a005",
+    "auto": 0.12418230907700044
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.99863332434993,
+    "id": "c36d74813a1d06e8a491ea3822576a8632151ce06eda8640213a9a05d313cf28",
+    "auto": 0.99863332434993
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9875394650791449,
+    "id": "2a931899476c38edc4a658ea4d3d5d97d47a29715bf494c520976ab5518c55a7",
+    "auto": 0.9875394650791449
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9996127687222987,
+    "id": "4c6602a6183a83841a7e054aa3f38f5252e08af3f065b44f321b02f9b6d4656c",
+    "auto": 0.9996127687222987
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.6419808703601998,
+    "id": "70bd7f1fe4d83fbc1f874d23e707d8ce12e306a57524f1bdc502047886b7d380",
+    "auto": 0.6419808703601998
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.08654339803341433,
+    "id": "95ad91cbabde64e7bdd4ab68908edf289f3b84d7794a3fa86ddf92352493fa55",
+    "auto": 0.08654339803341433
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.3519798927139468,
+    "id": "d0e119d42ebfac00b78fbbe0442e1383d3c587b8f1b583e1487def80318ff80a",
+    "auto": 0.3519798927139468
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9754841954575041,
+    "id": "989e9f12aec1062298c98e72cbb7512b96dbe7f009f03809b48e15218f99595d",
+    "auto": 0.9754841954575041
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9465457783575628,
+    "id": "0e6df4739f6dd05b6b7f86bc0d4ba0fd93df630331cca7df08421bdb1535509e",
+    "auto": 0.9465457783575628
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9161317657946612,
+    "id": "6d1455cd4579f325e54ede7f8e640a24f85dfc39830c6ef319d9dcfb660b38b3",
+    "auto": 0.9161317657946612
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.8782479518566899,
+    "id": "ec57934061405057816840dab03e3b621b7290a4b8fe27a5535ff6cf9a519a8e",
+    "auto": 0.8782479518566899
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.7311422996692803,
+    "id": "a44f675915c76ef64f9bab42f99a5a8310ca4904172e1363a203f159c94a3c6c",
+    "auto": 0.7311422996692803
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.02242403044841929,
+    "id": "b1fb114c9edca01ebe425d31350ed29d59f4d27b04a14fe12da64db4ba0e1daa",
+    "auto": 0.02242403044841929
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9985736830812615,
+    "id": "5b5f08ab136bd718b7aeae2b15e86a305611399f14359c3a0bb4047a6c2ab85b",
+    "auto": 0.9985736830812615
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9971500455294079,
+    "id": "85ff77e5a8f1c9e9d841b98a4ca58c089a24c65a9025799449bbcb590c12f1e0",
+    "auto": 0.9971500455294079
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.999702958994256,
+    "id": "f9b4fe7a3ce4e12d0cdce12ee5ac83d08f658b3c21a2ec0b0027c2834d6bf652",
+    "auto": 0.999702958994256
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.684075800417697,
+    "id": "911dc1e26961386e76ba1c8aa6c24cdb303427604d14fb8693812be1fc90d184",
+    "auto": 0.684075800417697
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.8798591053017848,
+    "id": "94f3650871aa9e7858a253264ef78262353bde0038960ba761122633cbbacde3",
+    "auto": 0.8798591053017848
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.04484648543720091,
+    "id": "734e5564ee531ed4745b3009c7174662c64bc51950247d493a17a22c2d206f9d",
+    "auto": 0.04484648543720091
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9995426763508367,
+    "id": "931c4e581385634106850ffba219d709975e13207b2792847884fdf6d643f1e5",
+    "auto": 0.9995426763508367
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9991695587805077,
+    "id": "36de6cd94b21e52aab20a341cf47a0cbfb2b9af6db822cdb9f0fed858512c679",
+    "auto": 0.9991695587805077
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9997366784888735,
+    "id": "7613ac3e4cf93145acc300868b28350e9985ab71edfd001b1833b57d680e3b94",
+    "auto": 0.9997366784888735
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.2586628704267277,
+    "id": "45c8747355c9286477326ce7266e93f82178c8cd89be73ab8efb906eefe49015",
+    "auto": 0.2586628704267277
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.6719027019238872,
+    "id": "a1c78032e66cd05e376c24d8767bc010667ac6337744f54aa846614c4378cd3b",
+    "auto": 0.6719027019238872
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.2393955631027835,
+    "id": "9e09266179b38fe3ad9a9a9971c9e0341761a9e80e00871ab9e3626e8a7e62ce",
+    "auto": 0.2393955631027835
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9958468148532965,
+    "id": "2ef8b57ad8e21da395a8f3e32b9136dce33eb24a7c5ac41cb2608e33e53d38ae",
+    "auto": 0.9958468148532965
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9951520195366295,
+    "id": "493ec49ec6d73e1c6d2e63d1bcfebb12eeab1c80b151494780ee2fd75feea47a",
+    "auto": 0.22866553388561128
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9953560675800995,
+    "id": "74f7bbb4e5af55d9895e3dd7ae97021814ffd4ef3dc178fd8e894cece0f76c82",
+    "auto": 0.9953560675800995
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.007720050913196286,
+    "id": "abce8ec9c794015cbc222d73fa0035340d141f98e778b344a06f5d4464bf5d3a",
+    "auto": 0.007720050913196286
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.8653867197054036,
+    "id": "5e24fa7e6a1ff0883b3d81c45636409037b884f046e86be105680cb5dff28b36",
+    "auto": 0.8653867197054036
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.03351683304640665,
+    "id": "138f0cb305f469086db1c933b2a4e59d5cbbff85f8dfccd5ecb18eb9db03dccd",
+    "auto": 0.03351683304640665
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9427734206260151,
+    "id": "79fe27ea63d39feb617abc9f436fbd0eb63becf1b4e1c550ef86d89a6fb1e8eb",
+    "auto": 0.9427734206260151
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9622822941000303,
+    "id": "21bd72d2641456ec73ff714af77d8677d4efc4c6c69d4c0d21c992465e9b404b",
+    "auto": 0.9622822941000303
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9809244915356677,
+    "id": "4f82d2a59a1eafe4188c0f99dd30e65212e4a895b2bb1fcc7726aeecc2072228",
+    "auto": 0.9809244915356677
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.21592573674170207,
+    "id": "8401bc5824f91ba106903c099d673aa1f9f4df3c72673f704d2636647e2aab99",
+    "auto": 0.21592573674170207
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.07009350198070269,
+    "id": "7cdcf82e831ec4942743fdc74775082d2cdda3e69aa76a5e0f2a091f20dc0218",
+    "auto": 0.07009350198070269
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.035698762900925406,
+    "id": "211f9f1e1ee8ed5ce9793b5107eb32e87cbc04c690397697b303c3a54b7eb877",
+    "auto": 0.035698762900925406
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9998987359109524,
+    "id": "504a7dbb070eadc2102893014b9080ddbeebd02e198d5a5de424efe0780fa28b",
+    "auto": 0.9998987359109524
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.03666917669271065,
+    "id": "0bde21880d0e6480cc01300b8dfd97fb8201374a87de5b66d4cc5743e7ff3dda",
+    "auto": 0.03666917669271065
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.2331706584166596,
+    "id": "a40dbc186db86abe6fa98505868dcbaa5d1c93b676e3a6b4dd5eb96fa9143a37",
+    "auto": 0.2331706584166596
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.00867912515283528,
+    "id": "3526730a2a6ceb5fa36bf3ec4cc15477908fba24a4db406e4c0b6b287af50827",
+    "auto": 0.00867912515283528
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9995352028605005,
+    "id": "d430d35a8fcc203d7da80da1296384d5567267bd99adacab67abc78767ed286f",
+    "auto": 0.9995352028605005
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9997659000703571,
+    "id": "02ca67d4b26aef959f40f1d5e21adc7ffb43d02b9dc8313fafd0169df2083056",
+    "auto": 0.9997659000703571
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9984953938978816,
+    "id": "8e7e2055697226c206f83afcb1b2ec79c6de89c45db2c806dd53969cfef4dda5",
+    "auto": 0.9984953938978816
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.3470365064358667,
+    "id": "523b86e406ade32005833210966297e8bd2831ba1facb283cab16d157118cf77",
+    "auto": 0.3470365064358667
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.6997096123778028,
+    "id": "96a27ac464e8b975a6bf7d37228d3e82eea33f18764569d7cd2875f3f46149e6",
+    "auto": 0.6997096123778028
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.03258899857405807,
+    "id": "c144600dc8b490c2de9f7f8429195f60d778d70a586e4e7cd812150a7458301a",
+    "auto": 0.03258899857405807
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9979277448865125,
+    "id": "47b7b8a16116d5e95fc80faebf44fed4989d29bf0ff2b512206cb1558c7b60c4",
+    "auto": 0.9979277448865125
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.955158569249845,
+    "id": "a1aa75ce53e60f8e62c8f18302e14b9ecc53860ec6eb18550a61d7bd9b6a64f9",
+    "auto": 0.955158569249845
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9881710868768342,
+    "id": "9c18a78936e9a2052e20a7cc8eca00883ec1f7ce869e12005263b11ba9f8c03b",
+    "auto": 0.9881710868768342
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.24139444450449915,
+    "id": "8061151bed0df57e4122150c6d1456f2ed3eb694490d751f2e7e4d418c2b2573",
+    "auto": 0.24139444450449915
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.030836862732999484,
+    "id": "56e8c7b56f1c8215805e4f8275969f67d2e04d3996d8be3ae5fc9d3d0abfcef4",
+    "auto": 0.030836862732999484
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.008433064714821425,
+    "id": "b1327ebebce80bd9d7d91ea35704e2c6c112645d228630ad82406ed9c6df6b7c",
+    "auto": 0.008433064714821425
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9368858019842877,
+    "id": "e20258f6b4e77d3dbee758bcea02b18e3e950cd1523e1f82ec1b0bb7c62d5c46",
+    "auto": 0.9368858019842877
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5472729880343411,
+    "id": "e2158828e1baf59c16a6b731be55a50bff5c238f72d5af7864745d58a5b5447a",
+    "auto": 0.5472729880343411
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9664405183396295,
+    "id": "622cf710accc03b343c4200225d41bb0872ced03e17fca6a033d674bc52d903e",
+    "auto": 0.9664405183396295
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.0014865319648337601,
+    "id": "1818061aab4e4bde74079524cee709fc1ecf0688d8c6738fdb2c287a96be1ea7",
+    "auto": 0.2853438674816264
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.10176802593647122,
+    "id": "65799f37c1ce05747e83ef6d46c01280b0bca2b4f7290f53e63f346f726b5134",
+    "auto": 0.10176802593647122
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.021417061051907944,
+    "id": "3178343a65eb2f24871605bc0c9c0f0d71732db49eeb0d0996005458f13702e6",
+    "auto": 0.021417061051907944
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.999122572493587,
+    "id": "43edfc7dd72afa19650a17f14c89b6b63ce502d355b8772ee2f90d9c6a3b9155",
+    "auto": 0.999122572493587
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9283029557383269,
+    "id": "071c94367d0b14672330a911bb2c792fe72bbd938e103531c180f55e457670f8",
+    "auto": 0.9283029557383269
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9907342301521225,
+    "id": "8266f256acee06a4cffd1803e74acad5d5c65f29bbc7ff4c201d2f6c69267619",
+    "auto": 0.9907342301521225
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.1695307555977996,
+    "id": "9b0986bce7bed73152d075d14d41b85f97c4f77f9cd7212f841fea575d4291c6",
+    "auto": 0.1695307555977996
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0029935524498963372,
+    "id": "fc08cdf8aa0045b28b6782eeb2d0d68d75d546a6596343c6ff079e3eab0bd9e9",
+    "auto": 0.0029935524498963372
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.00059027559371788,
+    "id": "7543c7ab00695edeececa7beb38e57c65b0f2b1d7e02488d6baaba1f0848f9b1",
+    "auto": 0.00059027559371788
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.2135515535852079,
+    "id": "f118b4ddb96223cad05001e770338b3c7944aadd36728591f5e0244d105c1b4d",
+    "auto": 0.2926301002329455
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.2875585352458356,
+    "id": "6ddd5757699b8e175c08e376f50a9e55113b6cccac57e5abf9bfb65b04a121ec",
+    "auto": 0.2875585352458356
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.2034943987760158,
+    "id": "3f816138469224df6c8f8d91269f1ebf5bd27d0e6e3d1c14f1b22c1a80279935",
+    "auto": 0.28842928206738583
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0015469602141470187,
+    "id": "e647d1f84d53a80b1c4fdb36e75778992162363525bd5100057a8e9aa134db57",
+    "auto": 0.0015469602141470187
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.003596726816423351,
+    "id": "e04aec930d59c3fe5313510bebc3f1ccaba17ea6b033036bf67ca7e5c8ed1151",
+    "auto": 0.003596726816423351
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0006307619123659953,
+    "id": "aaa445573ee16b3b0cf1ff056d2bd988769cf0eda165985470f600260977c736",
+    "auto": 0.0006307619123659953
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8056066593683529,
+    "id": "765c7af9f37be60ddd5d89fc321ca7d3f69d28c6a741052ffcc16f37f951be95",
+    "auto": 0.8056066593683529
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7783515969729327,
+    "id": "b8f02cb7e1e71ae3f34985873e9e90dc31caddbeb63a5b252f8bef2a95f30830",
+    "auto": 0.7783515969729327
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9750251710137611,
+    "id": "c05d8659cb4bc4c33fefa76968adce08a07e498d04c8710427881206789aeda1",
+    "auto": 0.9750251710137611
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.011607819308987894,
+    "id": "e780b8b41703e32f6c61ae91f19c3d274c32c9286622a8449f2d822145ec3c9f",
+    "auto": 0.011607819308987894
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0021116468924558492,
+    "id": "ccf1ccae78564fdaff46bae5ad5ed537a0a65116885f7807b9946745d9e8ca27",
+    "auto": 0.0021116468924558492
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.016898133758845555,
+    "id": "71b950b0a3cab07d4826c1e782d2275363c7e3b3e59742c6b393953c7ce00bec",
+    "auto": 0.016898133758845555
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8228339675458898,
+    "id": "5f267185affd827c745d9386c98e6549ff945897e373bf0439dbd90fe2715240",
+    "auto": 0.8228339675458898
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8377203700235799,
+    "id": "74c3985a62f7fcf6c31299b97c5670dc05a65de39d956dd21f41e0e31954254e",
+    "auto": 0.8377203700235799
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7570707602066594,
+    "id": "633b579c85a0df01926b2f173cbae5bdb89bdb3ae79c5ec13a56f0486b682736",
+    "auto": 0.7570707602066594
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.000245444340708697,
+    "id": "c84747ee29271dcd07c0d88d15f736a706574e70317ecc6ec876647e7b6b0246",
+    "auto": 0.000245444340708697
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.00022399176687768504,
+    "id": "ee4cab3b5e51ee5438d4835fb9075939632e230e36372b09b78b4d03308d32fd",
+    "auto": 0.00022399176687768504
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.003377936970179019,
+    "id": "43342bf20a3251e233ab2223f101ef104e0f530af04a5900dbd312b44c575e47",
+    "auto": 0.003377936970179019
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9639915690258991,
+    "id": "80bdd67778b654ec4d006a8e82ab9ca3a4dc8ba6083d3c9ce7e48600f35aa08c",
+    "auto": 0.9639915690258991
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9978496289016827,
+    "id": "5879232aa42b47922316d5d0be9fd9f426808198382d3d3c46ae29a6d764b09b",
+    "auto": 0.9978496289016827
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9994565608994734,
+    "id": "854570efb82381868b285ff13147c094b6fcab503b0411d5c3b73909f0709613",
+    "auto": 0.9994565608994734
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0019523339048948,
+    "id": "4e8117cc6703c1b36759e1906d8da28f2635537305a8d310dd32d8db592fa500",
+    "auto": 0.0019523339048948
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.00024291994090238175,
+    "id": "5806853e24f484a6251936af8205e52ebf3c8925fc76a699225d561d23426e78",
+    "auto": 0.00024291994090238175
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.00029160749757687395,
+    "id": "82020868cefff98f1a4efa151bf532b8bd2fe1cf01f15d05ba016ddcbbabb521",
+    "auto": 0.00029160749757687395
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.98282783221285,
+    "id": "71f82e0d9f8f6aba6cba80d00bc0bb1f81e7c1d4e9a43a042ffd7459adb0b9f6",
+    "auto": 0.98282783221285
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9888852571342136,
+    "id": "b4da8a8df53042b1959c1b7aeea80a6e641a7eb925effe19e0441531e3b8f84e",
+    "auto": 0.9888852571342136
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9982120358646658,
+    "id": "70ed99d38c60cba02e63f141ac2dabd733cf352a5307cb9132196a8421fdb352",
+    "auto": 0.9982120358646658
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.004280088085648458,
+    "id": "6d2ab4f2da84a5a9fe10f31314519e74898ac31f9449e8bfab424d5fbca5ebfe",
+    "auto": 0.004280088085648458
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.006962788822498568,
+    "id": "e0c5abefbe1c5124db69a8ff86bade1aec574adeb628797af50a711531db3dfb",
+    "auto": 0.006962788822498568
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.003508031505401722,
+    "id": "eebf3f35ceec4baaa512581f3da2f4b5917f6791cd8fd82ba7f337e95b301138",
+    "auto": 0.003508031505401722
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.2327603247918132,
+    "id": "1c89cba28ed592aeba6903a3c4abe714db5d4866932469c3941ad40feffd5b53",
+    "auto": 0.2327603247918132
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.189268856014266,
+    "id": "571fb27c6b0f5bdf9829d76ca9b8d7756f6539a4fbf2637a5a96296b56ff1220",
+    "auto": 0.189268856014266
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5104112464176433,
+    "id": "08fe4dc095746530686e685c07f5ce980c4e42d433dbdbf4b32c740aa9c002b7",
+    "auto": 0.5104112464176433
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.006938786768198873,
+    "id": "51b2c7febadfea4e6426ce85291cd7602577a8c752719ec29ee73abd08eb5068",
+    "auto": 0.006938786768198873
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.007498449808077886,
+    "id": "cdada9c26ffa8e27d420e20de08ab24cfb9651d6e300b632f771a8828043cd04",
+    "auto": 0.007498449808077886
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0008818327502841202,
+    "id": "bca6d15ca399d2f9d864fafb38aa7e22eaa0b35795c9e2b6e56ede3c453d0090",
+    "auto": 0.0008818327502841202
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5115676668537142,
+    "id": "d5a27967127451bb45f68cd75ce1a631327dc0340844da03018bacc45a13a819",
+    "auto": 0.5115676668537142
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.08737646211165594,
+    "id": "980ba6f1e267fdcdfddc593949a78b2508e470eea2d185bf8d96fd2baee6226a",
+    "auto": 0.08737646211165594
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8926537202742745,
+    "id": "b823b28868b307a6d3695f2d22a9492a28fc093c1c19ee7fdeae3a1a16cb806d",
+    "auto": 0.8926537202742745
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.02941677052924995,
+    "id": "ba5c37832f4403d6e85085c3b571ce0b56e2bf75ff33428856739681389498d0",
+    "auto": 0.02941677052924995
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.014093010467518506,
+    "id": "5a371b13d08002bdae2882527b1ffd4b4b5f06ab412290004a723d9874382b64",
+    "auto": 0.014093010467518506
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.012731118118658596,
+    "id": "c86e41f868cf723edefbc3e8ab167fd3d655078166b164477fde24ed3b39c45b",
+    "auto": 0.012731118118658596
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9577657471627288,
+    "id": "bd7f8cc4ec2a1f29bf1641bdd7864fadffcfa56cf7680e40f16fe6f738751214",
+    "auto": 0.9577657471627288
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9997102810215875,
+    "id": "0747d0010cde28d25bec753c59348134cab12c4309a4c9349f86b7101844a4fb",
+    "auto": 0.9997102810215875
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9772516664606283,
+    "id": "9237c69be1c38b503c534aa86b00ba78d06121a183ee82d53521ecae81b0db1b",
+    "auto": 0.9772516664606283
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0031897857013074233,
+    "id": "82bd6a5bb2f4268fa794347bdf701b9c236172c324e3612cb5e05468cc17d23b",
+    "auto": 0.0031897857013074233
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.057506702419381134,
+    "id": "845a8bddc7e2fd9c641bcfc9d11bee9a13743f00f44ba28a6ab55f5ff02cba74",
+    "auto": 0.057506702419381134
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.16600973195508706,
+    "id": "b9d6a354580e1319ba70bce679f7f8dab11a3cdd55fb8394a356172674dd3bb8",
+    "auto": 0.582825649465135
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.04639937541203709,
+    "id": "fdd07b72d934e2875c65d1bc43d734e0828bb91eed67da3b25569a840199683c",
+    "auto": 0.36870280513774495
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.167602395188831,
+    "id": "2888f1b89cdf36744a651f00454aacd1791aad148ae0c7be5b840909ccd297d2",
+    "auto": 0.167602395188831
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.07716498810746554,
+    "id": "9fc14d30e5ceaf630f1ebc45bb1af0251a645b526714e8b01bd093c1b0691bb3",
+    "auto": 0.07716498810746554
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.011581040358236231,
+    "id": "9529285a9d1e73e0db21d6378d4c61d39041d54ad2b143fa57f0096a6b0d972b",
+    "auto": 0.011581040358236231
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0032151427332947837,
+    "id": "6a0fd4b3f6d4ad498c1e91b872d755df9bb702784e7e8f3c48aba9f452e95cb6",
+    "auto": 0.0032151427332947837
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0063342274364438,
+    "id": "10359348c777655657b404127c4de9981740aaae41b51f8eadc71bbb3276c461",
+    "auto": 0.0063342274364438
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7829697002984614,
+    "id": "d9c0434808afff09f9526872ef678f301242aa25e4c253f2dd7c3fb9fd3511f0",
+    "auto": 0.7829697002984614
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7326793297716075,
+    "id": "3e22b023a765b01708afb9973963df952719ee8f4b49fc1b34f92b6a2672b414",
+    "auto": 0.7326793297716075
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9241764451744541,
+    "id": "1a10c4043c32dd9d3d1fefc86cd22642a5e50f5d278efc84b9bf5ab2b70c0f12",
+    "auto": 0.5551677036786117
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.028515779679765613,
+    "id": "32559c3284516aa44b8f460fa02e52f41a2d4e20e08497bca928c364da8a9daf",
+    "auto": 0.2823032903108393
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.000572199240269787,
+    "id": "e9d54d1a4373179aa610a2ffe732398ccb140bdd9d947125f6f16a29d0c147d4",
+    "auto": 0.2615077899639612
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0023045902247782295,
+    "id": "d50a8a9fa070dcc29e31921985a4b05ea69c242e6ad2b497e75665ecc2d84ff3",
+    "auto": 0.0023045902247782295
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.22869036779647325,
+    "id": "87999002db011a4aaf9988a98949b76e692c38c33e4e0eea45330fe2d7e64dd6",
+    "auto": 0.6138444246397927
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8828624699184999,
+    "id": "e7fa71f41f61950a159f5342a9125e6c5dcc1afd4f718c3871ab40579356f4ab",
+    "auto": 0.8828624699184999
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5218847372126625,
+    "id": "b00787ad61a23c851a0662e8ca59b32d864d8e8000107b84b04ea71fd4c05944",
+    "auto": 0.5218847372126625
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.023734958485727875,
+    "id": "748a421e3900e19b7f5c37a5d4a85e48b48dec2e996855c664356081604828d7",
+    "auto": 0.023734958485727875
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0012604705747004327,
+    "id": "432b520511cc5065e4bc0402c07750e0c0654222371ca11f52133b352e515f5d",
+    "auto": 0.0012604705747004327
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0030426607032789225,
+    "id": "f38a54ce686c308e2234167d05c9dc4456fbe39ea236b6fe24da4f222fabc6c4",
+    "auto": 0.0030426607032789225
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9974107331799642,
+    "id": "99b19bf02b04d1b1c62cf5056bc3f768b984c10c4627858d7bbc3c21b30c7a1c",
+    "auto": 0.9974107331799642
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9947095934472721,
+    "id": "65cb23b60b6cc1fc206885f757757099c80d65a5780f42979325b2c80de12ecd",
+    "auto": 0.9947095934472721
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8142687754119639,
+    "id": "a4b3b00c5b7dfb6bc2986fa092cf542a132f7eda5b16f191b4256c09ebddb3ed",
+    "auto": 0.8142687754119639
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.000331750372796596,
+    "id": "8a2af1832e4c1b6467c10b93c94103a1f55773459cbfdc3fd16082832eb1d7c6",
+    "auto": 0.000331750372796596
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0008730004463501837,
+    "id": "041b233aeb93ed3475742f6004481a79fb1f1ec3ea681276ceea998c0d48e62c",
+    "auto": 0.0008730004463501837
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.002622488258574013,
+    "id": "625c4b1b15116a76ca344df38404c8fbe6954ce18b0fc1262b02b9f6c01c2aeb",
+    "auto": 0.002622488258574013
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9352725654611738,
+    "id": "7a148960c6c62b87368fc28c2977914841ff0db9de93b0ad0cf35a4b5268e9ce",
+    "auto": 0.9352725654611738
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9735373210661746,
+    "id": "05c939f01ad4e9f03e6f636ad49f78499984320321ec885579ee8da1f773f93e",
+    "auto": 0.9735373210661746
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.5519863776161733,
+    "id": "59f0489e13519a005044e6da2c5d2756a802e43a602196e1c58fd4a7ee113da9",
+    "auto": 0.118497693418454
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0023704174522212037,
+    "id": "97900f480a6d57279771e2930cbbb29ec5c36be8cced7f9adeb8d5b3f3937641",
+    "auto": 0.0023704174522212037
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.025242354308559815,
+    "id": "be12a00c533f7cc24ac40b742ea53a56928cc22e0e11fd391ff6c88ee392202d",
+    "auto": 0.025242354308559815
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0006723587157268805,
+    "id": "f308747b1c3c95ec328cc4c7771b3e1bf9f8b6d194cec8027044057f33f61ec6",
+    "auto": 0.0006723587157268805
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7807989741445988,
+    "id": "9b4c8e1c955225c98e24b7e37a3fb40292ae61266a6af3003a38788dd10f9fb7",
+    "auto": 0.7807989741445988
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.2352019200547556,
+    "id": "05d7b4aea2af05a7086619febbbfbe8988a841be854602c61d298e26a00d3cea",
+    "auto": 0.2352019200547556
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.39610339908523734,
+    "id": "f68feebfffbd2755f3e7783c3777503dc003dd8a6ac145cce49950a3fde94347",
+    "auto": 0.39610339908523734
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.02624274345010141,
+    "id": "fd7ffa85fe93a920251683f04434056dfecce3941251c9df4871d0ba5aa1f253",
+    "auto": 0.02624274345010141
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0006807493359908615,
+    "id": "bc730c7a9335c6889399a1df8c8e94ce0a42ded182832e7eb223ffff5d05e0fa",
+    "auto": 0.0006807493359908615
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0004734262343946236,
+    "id": "61e8c9cc4722c865bce42113058d7997b3d153e8f81dd97d80d24ff5b77b6549",
+    "auto": 0.0004734262343946236
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.978002271620052,
+    "id": "893e5b459b0b3cd884f9c858ed3a0217c96ec53a0b297adacdabef1b5b8e0671",
+    "auto": 0.23622347871640642
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5599439227966634,
+    "id": "9874699b4f7b864e3ecc1835b387e513864622018d028c5170906b71893c6dcc",
+    "auto": 0.5599439227966634
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8907054936935058,
+    "id": "9b27de3838e60f9af116d47106c27ac23f6246dbfacb2f8b8b69d6dc71aed5fb",
+    "auto": 0.8907054936935058
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0030693486249956862,
+    "id": "c3a0656d8a0ea2fd10e3164dd65ab5ae7b835bd5f0065f37cc4e63e501b0556d",
+    "auto": 0.0030693486249956862
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.04007493866481878,
+    "id": "99d0dcfe56425ed0566ebada550e2c5462ccbb8840df9e338b79279f3088d525",
+    "auto": 0.04007493866481878
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.011468223678535063,
+    "id": "c7c30464ecc136d23c4204c821d46513fd56743f61b85bf03a81419f437f05b6",
+    "auto": 0.011468223678535063
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.39979205096415993,
+    "id": "aef74f40cb9a28aad19416f8aa507d21d438deca83820102e04aa6a95648797c",
+    "auto": 0.39979205096415993
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9496488458826045,
+    "id": "fa5231a5934455051ee1ac5379823fe2c9b828bcf25ea9dfe28ebdf2b15d8cc2",
+    "auto": 0.9496488458826045
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9992928956526008,
+    "id": "cd9756fb7d6fe683bfa79b2bb402baa2e40ee9e29dee79103200884e65adb2fa",
+    "auto": 0.9992928956526008
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.15974549651843237,
+    "id": "0146cdf048379ff0f0d3bcb07a9b6524f5b61c8380c0dd77636ad57cd877ead3",
+    "auto": 0.15974549651843237
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.04955414490476942,
+    "id": "e17ac98dcb311ed8a7baf19fefce9e3ae400b4d7480420bc000444cb935572d9",
+    "auto": 0.04955414490476942
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.010384863463973621,
+    "id": "2a9d09d1060aaffed0a1a14a3c6e89045e9f827b27502fa9be62ec008ddf2f7d",
+    "auto": 0.010384863463973621
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9255697242881664,
+    "id": "de86e7f597517d157f2edae39b8f7d5626f9889590553ae563c4bf161f6a700d",
+    "auto": 0.9255697242881664
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8858128017788273,
+    "id": "f34c371b7903a368a047404445c7fb00e2b676059ba48a830c511855b84f9040",
+    "auto": 0.8858128017788273
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7947827989615074,
+    "id": "dfc0ba20e9122123635a6e790e0556826cf5d4cd6e2150e49663e4d9439282e0",
+    "auto": 0.7947827989615074
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.003746508401377329,
+    "id": "cdfef895d79c8bbc6b297b2c056c57462c024b5ad148137b40d1502440fdafa9",
+    "auto": 0.003746508401377329
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0011320069752954194,
+    "id": "6a01ffdc2516ca9d0462f6e7931df404ac6256d9221027ec6eff9722b085355d",
+    "auto": 0.0011320069752954194
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.007515959870073194,
+    "id": "f63af4fc16c882122140e1027ad337fbd178921ef9c3f3e741b884b1fc6788eb",
+    "auto": 0.007515959870073194
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.22172399768004183,
+    "id": "01663337c386ccc15a402d93f26edc76e958fec59c699303549e5ce9b2e0eb3c",
+    "auto": 0.5967646652931572
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.34418635257077307,
+    "id": "5395775f432b2b7f21594109e7dee8e1c2520871c12539d282b4ca6d25ff2692",
+    "auto": 0.34418635257077307
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9992465134380758,
+    "id": "44401972a59b827894a7a498d7b75f79f4bda3a839a911269ef8c99d27672649",
+    "auto": 0.9992465134380758
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 6.651861259365191e-05,
+    "id": "7f441fdd70aa4c658fc4d9a0c06a7f1a4958b616aa3daa091bf612ecad3d4b67",
+    "auto": 6.651861259365191e-05
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.015523425217520564,
+    "id": "22d333d26d3888cdc04e0e140b4271896c96093f36b66aa9c28960abf823dcd4",
+    "auto": 0.015523425217520564
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.0923090938562459,
+    "id": "827d41d5bc0c76b5b69b9e80a359e1b803ea822b0fdd2700857e064d6ca0a2d4",
+    "auto": 0.5428200595723586
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9215879517331038,
+    "id": "a111a943468047451acae767744742335e6327f538d07587c9deddef54121eef",
+    "auto": 0.37655630332353296
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.1851812128677369,
+    "id": "7331dcfa3f6e05d6cb6b5778218f6551e51937d655a899e406b9531f4ff8957b",
+    "auto": 0.8477911358783038
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.4783485989378725,
+    "id": "30c1156b967a4acd278a5067041ccbd53ea35db5f7d82215bf92f26ac5cfbcfe",
+    "auto": 0.4783485989378725
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.018430236455049587,
+    "id": "3c87795670979f5bb244304b89ad1da6c9232e2c28e87358e5204caa7b73f12a",
+    "auto": 0.018430236455049587
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0019586915008010003,
+    "id": "3350e3bd5ddc60d5710f2695f75775fbecab8058d4b22f08901536c1bb87c1bf",
+    "auto": 0.0019586915008010003
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.07899653856842616,
+    "id": "95f6c78304e204fc499d6694c1d83cfcb09e5587847267d778d7b5bfc7f463ab",
+    "auto": 0.07899653856842616
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9934996838918961,
+    "id": "4803789ed385bb0e942519581ee3a99bfa1f6aab5fc5c38580ed48de77f84226",
+    "auto": 0.9934996838918961
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9974903800398234,
+    "id": "12709cb00a5864821a5366d367480174e30274851b9bdae4ddc5737d92c277dd",
+    "auto": 0.9974903800398234
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7764701441480754,
+    "id": "315643f9c6ee84b518272f1694e961bdcfa2a6b3e4a3b70b244ff2136ead6aec",
+    "auto": 0.7764701441480754
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0025279646844427323,
+    "id": "abd6f1ad4ab1371c430d729d048718ae95671b9ce20f93d1c7a45aecd32d0f95",
+    "auto": 0.0025279646844427323
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.00831233989522622,
+    "id": "b5c4e7c2079b706dc2f0e32820afb8ef60265682faeee520ead54157eedfc565",
+    "auto": 0.00831233989522622
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0015288914799035137,
+    "id": "4cf056305498bc002c5e6f443361281cd7ad1b163e9d882349288030b9acc7cf",
+    "auto": 0.0015288914799035137
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8484464674815625,
+    "id": "38c3cf0a1922b4b35de34493c72fd1d0d0f214b56aff9ec67799770383367e21",
+    "auto": 0.8484464674815625
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7945371938226563,
+    "id": "1228cf14cc36575462ebb68b76ca0a97796909ebff136b26f85d72f0e1f95c2c",
+    "auto": 0.7945371938226563
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.968845141341299,
+    "id": "6e0de2edb6538d5dac47da74fece4b9857607683b0be88c9966c2b9bab539e49",
+    "auto": 0.968845141341299
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.058652255608985966,
+    "id": "f108ec381d86bd02c44399eb1419c7253f74c94d77caaf9b298a9bf62e649035",
+    "auto": 0.058652255608985966
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.006044193210686176,
+    "id": "c976d3c67d2f10fcd3b38e37856b76a39eb3fe7df2f232f7d310b7e022dfd9a9",
+    "auto": 0.006044193210686176
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.001584410205164314,
+    "id": "d2ee449e6c52a39440b18a6610aa281007a57cb6214735bd6e843f0475cdee72",
+    "auto": 0.001584410205164314
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.4375281103275267,
+    "id": "9c66ca6955f7e67b6ef52b42302f93742ab67b3089729d35317f01804da9ac1e",
+    "auto": 0.4375281103275267
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.6092872887069979,
+    "id": "cd4c7fb34d582baa5faf4785d3bc4f1d2e8a9a1ad9e20b1b7e3d486179df3620",
+    "auto": 0.6092872887069979
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9934291189932842,
+    "id": "8beea3de8dc6399bd25e48e26c85a128107025d38db01eafd5d3d8531fab5776",
+    "auto": 0.9934291189932842
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.16696796019009913,
+    "id": "8df0b75733661f2f9617022d7047b7f5c6085bc8052c2141440d88761310a0d0",
+    "auto": 0.6278392275463065
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.004381900038133628,
+    "id": "6692244d6dd545c7c3672f663f3a1be2c88728f40746efcaf3f8cf4ab33d012d",
+    "auto": 0.004381900038133628
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.004251776784116341,
+    "id": "cdb6f896729141b0b8e6d8f4d244a0c2cc15ee20de152d4bf951ffb76a5d8020",
+    "auto": 0.49850426602780457
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5144142194785517,
+    "id": "d92ecc2295155db5bbfb8077e6aad9282beb4d402383f7304887cd813c4f3fed",
+    "auto": 0.5144142194785517
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.1761610673905675,
+    "id": "d145ec07a502e0f0eb9dbeb5da12385fe20ebd7670207d8fab3446253598cbd3",
+    "auto": 0.1761610673905675
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.03377042048729982,
+    "id": "01146a9eaa158e86ad73d355aac9c2ee39bd42ee6f7d5970e892cf516a1bc969",
+    "auto": 0.03377042048729982
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.02166877711097148,
+    "id": "f4504765f772be889482108e3966ee71aa4c608d1331b0633b3d09809a2f6c33",
+    "auto": 0.02166877711097148
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.026827356477271823,
+    "id": "7725fce0e248e01f732e029b65635e0e8c19d937cd230e915e1b82b15d8be606",
+    "auto": 0.026827356477271823
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9991156998563611,
+    "id": "aba4a5ccd180771617094229ead52c1ee1d80aed8011ea39fa839239540f835b",
+    "auto": 0.1671523077103584
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9992100120824245,
+    "id": "daf86566a5e228f424a5189c27a0f06fff9e111ed07849b8af42d25b30aa2f1b",
+    "auto": 0.4859490905966287
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.993721363365412,
+    "id": "425142705662f4bf4fe6522aecd25e5eed8c4d2622445c998916ed07b42b99d0",
+    "auto": 0.993721363365412
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.15018525317652762,
+    "id": "52fb2ae9053c08e82f2b6df5300fff4ee6565b4f2615f88b2dede360d204a714",
+    "auto": 0.15018525317652762
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.01571501691389778,
+    "id": "7651d10dad09eb44d1c944f529b150751c835791b8e7b3b532d0c2028bdb1e04",
+    "auto": 0.01571501691389778
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9725798061811995,
+    "id": "eec57c57e946047f56c284569b64434e8309c85e7e6dbe6d8e31309751e92cdf",
+    "auto": 0.30908292993465825
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.79795335334181,
+    "id": "eda87d127961c72903808af00f0ada0e081a3966a6e0eeb2a56776855e595c11",
+    "auto": 0.27489435143443963
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9219835149401294,
+    "id": "594ffba6f4574d6c34c1ef5e06eb580865798f2fae950fc93cb5ad875fc8af86",
+    "auto": 0.3458177872200761
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.29625997226647677,
+    "id": "463387a91823c29ed533bc520a3771d1f15699623d4f01e46804f6c2dd434b0f",
+    "auto": 0.3141555833305974
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.07739122104318988,
+    "id": "8ec59222371e61d0b27ff7045fe1c7c6a17ffddcc535c92426c6d30123721afb",
+    "auto": 0.300076254826027
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.011718684121371992,
+    "id": "61d765ff4c9949366da31817a171576c902eb5d43c0fd7c4945e91665a86732f",
+    "auto": 0.011718684121371992
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.09216324690808769,
+    "id": "7c1c415a6ba7f920e9f8d933ca54289c77389059e6c002c1948c8365307de991",
+    "auto": 0.09216324690808769
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.27281695136341866,
+    "id": "f800a5f79138b902272241ff89a0e29f32eae7bd0c4bb6a0b73ad6f63a67a97f",
+    "auto": 0.27281695136341866
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.14932358722266714,
+    "id": "56c2c4b24d27e42360d1ff42e0ccd5afe2a507381f0927d7fb69b31486e63623",
+    "auto": 0.14932358722266714
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9943445154343968,
+    "id": "b8aea9972a53b3a34a3666700bd128fd067db5ed4104415ee1c0746477bd014a",
+    "auto": 0.18015940164675348
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9994738967337219,
+    "id": "b7cf4874f2531a575b024d97a6ee3172eb9a337a0e0983381d7f7c097a090935",
+    "auto": 0.4024745473554727
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9774553310690326,
+    "id": "edca0c27706cced4bda078af5405fe0a83a187febc4560cc33ddaa31df4a0180",
+    "auto": 0.5336406360193167
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.4208612451019957,
+    "id": "933da3f07accd6240a288a3ea1955287495e900c7efbe51089f97a5985de7492",
+    "auto": 0.4208612451019957
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.037767550182261425,
+    "id": "fcf8b2f8d09533f27a8dad9bce9192c556e82f2c14840812215c87d0881cfff2",
+    "auto": 0.037767550182261425
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0001136913328639344,
+    "id": "7ebd9708cb2ac4601e8d1c3bd11c09d756c9584d2ce75c26621ddb750e6e6968",
+    "auto": 0.0001136913328639344
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.6282886573056403,
+    "id": "1935a99c1e5f9010585cba7ac769a083804edb18f7f53c2a1c1192891e6f821d",
+    "auto": 0.17153571242632393
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.998173941587257,
+    "id": "c9f7d71bc756ff1b9e8f84b04f4b6fba1289438afb336c29ca14f6bbb86e6dab",
+    "auto": 0.998173941587257
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9710541769908206,
+    "id": "cc3a9ae0ce624450d462ba71eac80c8bce58c25b59a7c38fbcfeb23fce82f9a5",
+    "auto": 0.9710541769908206
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.1583325329174187,
+    "id": "d39b94bd80217243375770dd661b91557834b86544bc9319eb0ef73fd8a3ce04",
+    "auto": 0.1583325329174187
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.1329042687645278,
+    "id": "0bbca8bb0be0d1b3e9a5bfc0b54b42893b9945619d82eb05ef59a0234093d507",
+    "auto": 0.1329042687645278
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0005145292796768548,
+    "id": "6d614af9a6c2f132037d558fa76872940ac54ee3f938445d58a9139160a2143c",
+    "auto": 0.0005145292796768548
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9997708375807051,
+    "id": "3d9af5bcec2166eb4530033d68b5831760ffb3371b5ee130b45549f7c23d0d45",
+    "auto": 0.9997708375807051
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9967999888313789,
+    "id": "a8880c8dbb4e1e7e4044a352a73877ac30d2a66eb1398c7e97212ce1351d0501",
+    "auto": 0.9967999888313789
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.04506426609693774,
+    "id": "1298023f93b680030878278ed4d28c7c846ae8470d9e26656620af3a90304486",
+    "auto": 0.04506426609693774
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.01824458154779832,
+    "id": "02d4a3195f892c8ffb6f531414812cbba407a3e373e2e0f82aaa6ec121977ea1",
+    "auto": 0.01824458154779832
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.1516188241605555,
+    "id": "f2ca902880182e34965cc43a810d21883e9a1e05156e3cbe5bb909b27b945612",
+    "auto": 0.1516188241605555
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9925185309584668,
+    "id": "c3ba4060aac28520b46da1c401fcd6ef7d91d6ce5130fa5dc10497ce6948fd42",
+    "auto": 0.9925185309584668
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.5737583728807275,
+    "id": "4eb2a85121a3ef5e85f4017b7c3d81fa6b8d3ef5e2e36c47c3e1fdf63d3bd1dd",
+    "auto": 0.5737583728807275
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9976469354144133,
+    "id": "e5fb3c7ae37adc6cd6f2070cceac0ae4a7a6a2e200b61c409d43490f707fda5f",
+    "auto": 0.9976469354144133
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.12236846226295159,
+    "id": "6181de0af0982cfb148278e94346187bd91639b5e684353735974a6749be6d43",
+    "auto": 0.12236846226295159
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.17824553275137894,
+    "id": "51620e7839fa8d07ff88be867ccbce584390febcd04f358d77634f18b80c78aa",
+    "auto": 0.17824553275137894
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.24644027041676822,
+    "id": "3fd9f7cd1fcf6300cef37779e461b29e3dc3a1b1e293bcded8764ec0157999d3",
+    "auto": 0.24644027041676822
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9793587322357736,
+    "id": "981db7d78940a3348abd089aed5f931bf75a270c75fd71c8246cb557e43c8a94",
+    "auto": 0.9793587322357736
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8484182014640017,
+    "id": "6d90766b5bd7d7941183e47791fe6304a6a90300dc81f9e2bace8fe147ec7cef",
+    "auto": 0.8484182014640017
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9231148968821197,
+    "id": "d7cdc8d6db47d6390a625c0a70dd4dd59be62fa954c41ad81bc93855cd50b650",
+    "auto": 0.9231148968821197
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.21129665197726583,
+    "id": "109e9e03b6860f8bdab47f1f27211aa69d10066c67b1eca9f42f0fbe4d726364",
+    "auto": 0.29829239406344804
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.006217003310690754,
+    "id": "6c501f0916cf16f534e564be2f80f14f81404c7f67cdb68aee5046f613d84204",
+    "auto": 0.3757438355460808
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9934427987278261,
+    "id": "d1fea9d859245e6ed2fcec65d276e4c9063d7163570242a7b7d0cfb206cb388f",
+    "auto": 0.5726154878253326
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9877726830212518,
+    "id": "73a4a5e5d0dad7264dc4cc64111c418be017d5d3804988cd65fba293855f9b4d",
+    "auto": 0.9877726830212518
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9604481460675937,
+    "id": "d007f48d1e58cea2ae51f287dd566415b385344f51d1ac4cb30317ef34b40f78",
+    "auto": 0.5387444380849542
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.00946074309154011,
+    "id": "0b59e4fd85de875a64efcf2b811bf012ea87e0fe6771338b6918edf7434ed295",
+    "auto": 0.7022049018880546
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.0357083368240688,
+    "id": "ce780666924e7145f76c1de18f7b7501f89d4b2f51fe22a29ffffb21f369461a",
+    "auto": 0.2279429539210268
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.971994827125538,
+    "id": "92e411bb6c0251fd416a5b7f44c3b004688d191b8b64a0225f0b2ed954715333",
+    "auto": 0.6124717865980054
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.12954086774231308,
+    "id": "f5f3422c4b171a4b5559eff74c6b0ed3f436ebe6f41119162a60af9769d631e8",
+    "auto": 0.4058896585786783
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.005455890196939149,
+    "id": "12455c8e9bcec2c3d38867df0a30ddffeb9a638a655928690880e7505fb4f384",
+    "auto": 0.2510997288909144
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.26458023962354005,
+    "id": "5feb8107d07bc3b202d01d24da0968a06bedf8cf4dfd13fafab56aff3b95358f",
+    "auto": 0.3402576027975033
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9358155768339907,
+    "id": "5814b52926c038e0f36d538d095eb8baab7474917faef19540523cf6b5290b00",
+    "auto": 0.15961123882601122
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9787857331362335,
+    "id": "b87a6e33d1640017d07a5f2e498695c0c5c10e2af1d1386623d574a68c072b0d",
+    "auto": 0.13887695133139133
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9928823395883088,
+    "id": "85591d71424401fc1fe4c96c2f32da2d1af8ce74a5642500e6438fa652c55210",
+    "auto": 0.9928823395883088
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.037943939231178586,
+    "id": "712e702ef4e336addfa45f9d59b47e55100c2588de2de14104464a28e023d37b",
+    "auto": 0.037943939231178586
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0026242506221678557,
+    "id": "785cd509afc67270e20a7f361f0b8ecd8468c9d9bd7303b697c03258b84e9a6a",
+    "auto": 0.0026242506221678557
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.06702500733766911,
+    "id": "612690b498f16d4059f040ad25fe2e06416694a34d943c0f5d8a48377c6b72c5",
+    "auto": 0.06702500733766911
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9858272338916472,
+    "id": "84d9fd9b684134beb896e4d6a20d491ef04fede2bca27c28f0e03b56ec9d442c",
+    "auto": 0.9858272338916472
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8576919629957159,
+    "id": "5492ecade0dff4e997f4380a8c9bb0ad8f6946835bd3917ed14cc9f538a9fd46",
+    "auto": 0.8576919629957159
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0028263604620414867,
+    "id": "2c8440656156f47f5f6d60cc6bde416414d537a83968da4fbd466a9681d207bb",
+    "auto": 0.0028263604620414867
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0060187246381392615,
+    "id": "c42b3082ba3a782dc0906d559d72dfed98a51642b4a88a39df9a8cc70b77d369",
+    "auto": 0.0060187246381392615
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.0004962020683603143,
+    "id": "9959bf1a93a9904145ceee375523f0bdc251cfee5bfc20467041f2ababafb41a",
+    "auto": 0.4243545403892332
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9968365270317542,
+    "id": "093fa32daa3bb7afab3d5cdfe7fc43676037016deaa7d94e0b3497b307489614",
+    "auto": 0.46830539764017703
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9984887227077124,
+    "id": "65ed07fa64a44d5255bad90b9f05e15f01e904fa42d65e2df473d728a3279049",
+    "auto": 0.9984887227077124
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9977563310848865,
+    "id": "fef6414f9dc1babf2a24476787716cbb0f47e48e77e826757580f6dd7c7d9d3d",
+    "auto": 0.9977563310848865
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.09580947551716598,
+    "id": "8568682344b6e2a1fa2736502ec27f19669559911fd1056a8a0778a830618373",
+    "auto": 0.08806956510098839
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.14547408130138537,
+    "id": "00772a9226e6ff6c79e8106dca90d25fcc7daff6f5dd4964701971fc9d701153",
+    "auto": 0.14547408130138537
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9915998346989083,
+    "id": "4fd00d2963bf1084253468321b25e28f679cd2551e92cfc51e4b61fcac7f505d",
+    "auto": 0.21591621783437576
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9883379371475866,
+    "id": "a3d5a170be8aad5fc614c0fcae9af6b6913dd66c440c8bc256d1dd6a22ef3b16",
+    "auto": 0.31721190619664646
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9979754043504391,
+    "id": "d60a054effb233932494c2d084441a31278e0b4be7e7b18e19a3ce7a71da915c",
+    "auto": 0.16960473012975075
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.006219736824739638,
+    "id": "4c246fc97441273b86512e51deb85510b216dd9d33c70f768d33ac8667917198",
+    "auto": 0.006219736824739638
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.026549846737063867,
+    "id": "7169ef8251050ad189819642b3d0d6bff864337c2a59ec65b4ef53126368dd1a",
+    "auto": 0.1928611044987969
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.012228696447021828,
+    "id": "71394e09f655f0084dca6661152b5259250cecb77e33921fc2cabd89bae7b3a8",
+    "auto": 0.012228696447021828
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9997843536585586,
+    "id": "7e66c988c5bb566483359fa9e682b2205ec14bc5d42163c33f047d1605c3b2d6",
+    "auto": 0.9997843536585586
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9972347091693821,
+    "id": "5f439154e1f7056f07a4e89a6a73fbc32bb43816ab7cd9ea8aa0056ba471570e",
+    "auto": 0.9972347091693821
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.027373434058073846,
+    "id": "6a0e31f895d4837d9cfe5f5cfa5c1817fe677d37a5b46981da2cca41baa316f6",
+    "auto": 0.027373434058073846
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.25271771179719843,
+    "id": "a238a43d45230c81cc52c60818678dd5216556ca126bb56fa1b3bb1cac5ea888",
+    "auto": 0.25271771179719843
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.06864747832872822,
+    "id": "5cdf54e6357dcd89bb33b628613447ed709bf1b6cb1f279080370f258e25c3ef",
+    "auto": 0.06864747832872822
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.04790200999573547,
+    "id": "dd2a256cd17d470ade4ac9938cf5585bc18ca576fa405729d276f52dd9bab5f4",
+    "auto": 0.04790200999573547
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0700102597250827,
+    "id": "67eea65cfaa43cf8440699da9c0812e11f64f4ff69c0f8177bcec3a9027a7668",
+    "auto": 0.0700102597250827
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9994521281126846,
+    "id": "9aee559a19976bda857eb43c2b95a0ebc764680df1ae19fdcbadb5bf6f1cf172",
+    "auto": 0.9994521281126846
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9926448501519711,
+    "id": "01f5329def1afd522f408996f0f085942e1a63bba0c6dcf65bdb7245405bea79",
+    "auto": 0.9926448501519711
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.014200144320896972,
+    "id": "60894ce85f95fcfd5641c76250db92a9af2d98a12a00551dbd7875ccb60c85f6",
+    "auto": 0.014200144320896972
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.3301683459803531,
+    "id": "5023e71356780696f75145a17a7dd84aefd94ae2c14c98fcf77b257428985a5a",
+    "auto": 0.3301683459803531
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.908399788212866,
+    "id": "2a7680cb52b26a9a87e5e65b513a2b114d7131bab848c367924b80052fb61122",
+    "auto": 0.3821370569013387
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9962832189274088,
+    "id": "fe76ac5cceba1e44d6c812207276d6154aa26064878d644cc39e912bf5fccf43",
+    "auto": 0.9962832189274088
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9997086062843558,
+    "id": "d85a6896d619c2c180cb1a7fe218546722f0f9d58a3d505813624afe3f9b3642",
+    "auto": 0.7520060916495228
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.2800372898249674,
+    "id": "a97b98179624950a62337b3b2013f08b6c3d1c09a48fc161bfe150bb183e909b",
+    "auto": 0.2970527016120486
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.3944810503491202,
+    "id": "55b25bc00f031778b1d2b1195a6d3ffe264332361c6d5683c16c81fe612e48e5",
+    "auto": 0.3944810503491202
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.001618021062114045,
+    "id": "75fd242ed55fcca6891c6da27bce10871a4ba0cffb408401b19576421c812f1f",
+    "auto": 0.3526832610263649
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9982545876866279,
+    "id": "8b2199ccd365ee4c986c32db98f7062c675a8aef8559751bf6963896583e1c65",
+    "auto": 0.9982545876866279
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9986423829837605,
+    "id": "47c6672d6de73f136fa3543e0d44eb41ea7ac6ad291f28c75e08062e445a6cb1",
+    "auto": 0.43320635210637876
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9979024497761353,
+    "id": "dd7a6ae37e44ef73619e482dacc00f55fedb35463d18e711a7f18a30133865ab",
+    "auto": 0.9979024497761353
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.23412311786269996,
+    "id": "69c60ea157ebd75767cb288b8c31840c742ac43db2a788b798ecba50d81c8e84",
+    "auto": 0.20692049397052853
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9924299113800082,
+    "id": "d91859ce10a4397e1de17a6db4ecad8e84bca626d3347a417f1536f4cabfd3a3",
+    "auto": 0.5889900050031127
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9890509477636455,
+    "id": "79bda576c3c8ddd61663fd9256127b8adb8e54b43c1a38c99a38f8bc13e5adb5",
+    "auto": 0.9890509477636455
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.20808942636675576,
+    "id": "13e6c5bd5010257d315aeef83043015f11bfb6773491e87fd4e47e2dfef3f824",
+    "auto": 0.20808942636675576
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.14207892258817528,
+    "id": "dc8bbd7aab41207e5eea7bda6e50dcf363b2c0c2cf5a2e96bebbce90312e4666",
+    "auto": 0.14207892258817528
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.09371096920964776,
+    "id": "4a51f8af92d5f3bd4dbfa6e484949f807f7efc4b2b64bf27f9c5ed3772537fba",
+    "auto": 0.09371096920964776
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9168743224083399,
+    "id": "eda2e56b88408ade79d3d725f87e487d821bff936044f6049a79974d6ed939a2",
+    "auto": 0.9168743224083399
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9984649323862986,
+    "id": "c74901d3a9349332932aaa7d8a62d8f8c5ad6a7ec604a1ea896c5bbcbdf8890c",
+    "auto": 0.9984649323862986
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9920276551085717,
+    "id": "452537665f8647d3ec858866ad60f86a05e0114bae4093f16b60d541091dbfbb",
+    "auto": 0.9920276551085717
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.0005121444036116601,
+    "id": "db18fa3b6ec937e49739e58acb6cbfb965b34d2dd6fbdcfc6919a106feeb60dc",
+    "auto": 0.0005121444036116601
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.03652012334642333,
+    "id": "aed640fc7be21dfccd5d6d5f68cb50d15de020f8cdca3854d1d2e995d9050adb",
+    "auto": 0.03652012334642333
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.05172286597027128,
+    "id": "f20a0baf4ee2281ddcecc8283f8aac66f0a4314e32e77f0255062e0690e7f88f",
+    "auto": 0.05172286597027128
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9998567332882837,
+    "id": "4b2da53c5121ce98fded0018312a25d696e3b04ac3b0fdc747c1467f9eb6be8b",
+    "auto": 0.9998567332882837
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9974075250915615,
+    "id": "03a42a77bb29293c29d36d759cd62f702eea8bdfb2d3293fa4d92c9fecb20567",
+    "auto": 0.9974075250915615
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.752440820218082,
+    "id": "90b8dd759939991299ac8ff313040d92855bc9b279e5302f151603ad97ebf98b",
+    "auto": 0.752440820218082
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.004613258971973327,
+    "id": "d1dcc8894acc0da9136fd85792e3165369767600dfa2a3b0cc65d20df9f14b36",
+    "auto": 0.004613258971973327
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9938543913130561,
+    "id": "7fcad16fc6060b495bcb8c05ea65d91fa62a7e6571560e7423652153717ca62b",
+    "auto": 0.9938543913130561
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8314046949180592,
+    "id": "b5fb8567e61bb4215bb5455a1d6be7c3fa70b15c32038368be2e229bf307e7f3",
+    "auto": 0.8314046949180592
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9830769641402225,
+    "id": "904d61e609717a6df20165c2826708228de6605bb53d4a90037e02997766910c",
+    "auto": 0.9830769641402225
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 0,
+    "manual": 0.00510024929178144,
+    "id": "93238bc33188d33600f6c918040c2c8cbbb9e70f6e413d8e91734a996388c57a",
+    "auto": 0.00510024929178144
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.004581903803397683,
+    "id": "c7eb3058cbfbe610c94af6e176807c55943d9182ab98dfc624083136bf431928",
+    "auto": 0.5018079843061252
+  },
+  {
+    "domain": "physical",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9179511558378765,
+    "id": "c6763bf2bc02c2fb0843c0916f6667519f80f155d5b0f112523272e26a6dd559",
+    "auto": 0.7090381733204485
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8845057541889928,
+    "id": "ae9599ffb64ee70ebee8f3b31e045553c3fe45c0e763117a6c01cfd1de267f04",
+    "auto": 0.8845057541889928
+  },
+  {
+    "domain": "physical",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.7665201623639455,
+    "id": "2be11a944b3aef9f8a1411f3d531e24aca1435be9bb70f25e4912d16f7cd1337",
+    "auto": 0.7665201623639455
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.39247281475836987,
+    "auto": 0.39247281475836987
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.8615516542505415,
+    "auto": 0.8615516542505415
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.2560889615382483,
+    "auto": 0.2560889615382483
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.4136107656317702,
+    "auto": 0.4136107656317702
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.19989644562554085,
+    "auto": 0.19989644562554085
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9207070496760774,
+    "auto": 0.9207070496760774
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.24475687972712148,
+    "auto": 0.24475687972712148
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9685609785482796,
+    "auto": 0.9685609785482796
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.2951843847727069,
+    "auto": 0.2951843847727069
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9821009317216596,
+    "auto": 0.9821009317216596
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.049673458764673585,
+    "auto": 0.049673458764673585
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9975308290653544,
+    "auto": 0.9975308290653544
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.07869583241978848,
+    "auto": 0.07869583241978848
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.932256270321045,
+    "auto": 0.932256270321045
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.0798028831449207,
+    "auto": 0.0798028831449207
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9901764223157631,
+    "auto": 0.9901764223157631
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.19387231212577072,
+    "auto": 0.19387231212577072
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.8061756332151517,
+    "auto": 0.8061756332151517
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.13601965800911714,
+    "auto": 0.13601965800911714
+  },
+  {
+    "domain": "direct",
+    "source": "la",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9264746103221718,
+    "auto": 0.9264746103221718
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.1704995893361802,
+    "auto": 0.1704995893361802
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "call",
+    "y": 1,
+    "manual": 0.5452467492599262,
+    "auto": 0.5452467492599262
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.5562138727552866,
+    "auto": 0.5562138727552866
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.8118038208659716,
+    "auto": 0.8118038208659716
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.1807046465632965,
+    "auto": 0.1807046465632965
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.8744263465363569,
+    "auto": 0.8744263465363569
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.7356495270264714,
+    "auto": 0.7356495270264714
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9281650597273232,
+    "auto": 0.9281650597273232
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.22622775907037462,
+    "auto": 0.22622775907037462
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9447918683079124,
+    "auto": 0.9447918683079124
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.4284413180165387,
+    "auto": 0.4284413180165387
+  },
+  {
+    "domain": "direct",
+    "source": "wild",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.7498205233178509,
+    "auto": 0.7498205233178509
+  },
+  {
+    "domain": "direct",
+    "source": "mlaad",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.8878949168850512,
+    "auto": 0.6228290892454351
+  },
+  {
+    "domain": "direct",
+    "source": "mlaad",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9387400501433482,
+    "auto": 0.16518957219245148
+  },
+  {
+    "domain": "direct",
+    "source": "mlaad",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.7398043755776551,
+    "auto": 0.7398043755776551
+  },
+  {
+    "domain": "direct",
+    "source": "mlaad",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.9188955663078261,
+    "auto": 0.839409776308465
+  },
+  {
+    "domain": "direct",
+    "source": "mlaad",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.9446216923343531,
+    "auto": 0.9446216923343531
+  },
+  {
+    "domain": "direct",
+    "source": "mlaad",
+    "route": "playback",
+    "y": 1,
+    "manual": 0.25862372114741294,
+    "auto": 0.9413402641850529
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.8402928945748056,
+    "auto": 0.8402928945748056
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.7912509409634058,
+    "auto": 0.7912509409634058
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.7303007441041637,
+    "auto": 0.7303007441041637
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.5881665446345722,
+    "auto": 0.5881665446345722
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.6637582956244463,
+    "auto": 0.6637582956244463
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.08654087910749711,
+    "auto": 0.08654087910749711
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.8567641514810059,
+    "auto": 0.8567641514810059
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.4828599809219724,
+    "auto": 0.4828599809219724
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.7297622275975347,
+    "auto": 0.7297622275975347
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.7688125199631121,
+    "auto": 0.7688125199631121
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 0,
+    "manual": 0.18869100523920004,
+    "auto": 0.18869100523920004
+  },
+  {
+    "domain": "direct",
+    "source": "telugu",
+    "route": "standard",
+    "y": 1,
+    "manual": 0.715046221903288,
+    "auto": 0.715046221903288
+  }
+]

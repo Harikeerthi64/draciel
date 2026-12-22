@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "case_id": "fde8f30719354e9fa9f0d9c38f162f65",
+  "assessment_sha256": "bdad79ff13e29cca6eb501bf5c60bc78ee2840eddc350f119ca6c767562665e9",
+  "generated_at": "2026-12-17T09:21:39.545085+00:00",
+  "generation": {
+    "mode": "ollama",
+    "model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "version": "0.40.23"
+    },
+    "attempts": 1,
+    "semantic_check": "passed",
+    "constraints": "Case-specific grammar and locked verdict"
+  },
+  "classification": "likely_synthetic",
+  "synthetic_speech_risk": "high",
+  "review_required": false,
+  "summary": "The assessment is likely synthetic. The four models support synthetic speech.",
+  "technical": "The selected fusion method favored synthetic speech, matching the individual predictions.",
+  "prose_refs": [
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E10",
+    "E11"
+  ],
+  "risk_explanation": "The investigation assigned high synthetic-speech risk. The detectors and selected fusion agreed.",
+  "detector_estimates": [
+    {
+      "ref": "E04",
+      "model": "Logistic regression",
+      "estimate": 1.0,
+      "prediction": "synthetic"
+    },
+    {
+      "ref": "E05",
+      "model": "Random forest",
+      "estimate": 0.9915331203813506,
+      "prediction": "synthetic"
+    },
+    {
+      "ref": "E06",
+      "model": "XGBoost",
+      "estimate": 0.999413353286992,
+      "prediction": "synthetic"
+    },
+    {
+      "ref": "E07",
+      "model": "AASIST",
+      "estimate": 0.9999688016375387,
+      "prediction": "synthetic"
+    }
+  ],
+  "evidence": [
+    {
+      "text": "Speech was detected in 94.2% of the recording.",
+      "refs": [
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "text": "Logistic regression, Random forest, XGBoost, and AASIST classified the recording as synthetic.",
+      "refs": [
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ]
+    },
+    {
+      "text": "The selected fusion method favored synthetic speech. It combines the same detector outputs and adds no independent vote.",
+      "refs": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "text": "The largest recorded TreeSHAP contribution, mfcc_00_min (+3.477), pushed the XGBoost raw score toward synthetic. This describes model behavior only.",
+      "refs": [
+        "E06",
+        "E08",
+        "E09"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start_seconds": 0.0,
+      "end_seconds": 1.4269375,
+      "raw_score": 6.743611812591553,
+      "synthetic_probability": 0.9999688016375387,
+      "prediction": "synthetic"
+    }
+  ],
+  "limitations": [
+    "Risk is a policy category. It does not establish authenticity or speaker identity.",
+    "Model estimates are experimental. Shared features can lead to correlated errors."
+  ]
+}

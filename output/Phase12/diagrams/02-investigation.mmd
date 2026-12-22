@@ -1,0 +1,15 @@
+flowchart TD
+  A["Evidence analysis<br/>Inspect package and quality"]
+  B["Cross-validation<br/>Check scores or record a skip"]
+  C["Recheck<br/>Replay if source is available"]
+  D["Risk assessment<br/>Apply voice-risk-v1"]
+  E["Likely genuine<br/>Agreement and low risk"]
+  Z["Human review<br/>Conflict or insufficient evidence"]
+  F["Likely synthetic<br/>Agreement and high risk"]
+  A --> B
+  B -->|Conflict| C
+  B -->|Direct| D
+  C --> D
+  D --> E
+  D --> Z
+  D --> F

@@ -1,0 +1,27 @@
+{
+  "train": {
+    "rows": 25380,
+    "features": 890,
+    "bonafide": 2580,
+    "spoof": 22800,
+    "missing": 0,
+    "xgboost_dmatrix": true,
+    "constant_columns": 0
+  },
+  "dev": {
+    "rows": 24844,
+    "features": 890,
+    "bonafide": 2548,
+    "spoof": 22296,
+    "missing": 0,
+    "xgboost_dmatrix": true
+  },
+  "eval": {
+    "rows": 71237,
+    "features": 890,
+    "bonafide": 7355,
+    "spoof": 63882,
+    "missing": 0,
+    "xgboost_dmatrix": true
+  }
+}

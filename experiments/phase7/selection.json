@@ -1,0 +1,100 @@
+{
+  "order": [
+    "logistic",
+    "forest",
+    "xgboost",
+    "aasist"
+  ],
+  "models": {
+    "ml/logistic.joblib": "84ffb7602c8dd1a37f29b172a0d05703cf2ffea1a67c6baacfbc27fd6e0442f9",
+    "ml/forest.joblib": "c57cf092639ea20c8f4736360752904bd543d0fea4c80f3758ea06ef4edc3237",
+    "ml/xgboost.joblib": "17396fd85a35e6f911f6e3e2bba1b05ec88671e2a5dbd8bbb150d7ec77e8adff",
+    "aasist/AASIST.pth": "51d2d9cf0738172f61e2a384ec50a54a55363240f67c971ed55a92435bc1a1c0",
+    "aasist/calibration.json": "871d2926d094ba0f884b9a2e6a0004c600b20af12443e52c8a17129fd710ace2"
+  },
+  "selected": "stack",
+  "methods": {
+    "logistic_aasist": {
+      "weights": [
+        0.5,
+        0,
+        0,
+        0.5
+      ],
+      "cutoff": 0.4985593562204757
+    },
+    "forest_aasist": {
+      "weights": [
+        0,
+        0.5,
+        0,
+        0.5
+      ],
+      "cutoff": 0.8530585938054758
+    },
+    "xgboost_aasist": {
+      "weights": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "cutoff": 0.5058585877222751
+    },
+    "mean": {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cutoff": 0.5034245722327313
+    },
+    "weighted": {
+      "weights": [
+        0.19999999999999998,
+        0.19999999999999998,
+        0.19999999999999998,
+        0.4
+      ],
+      "cutoff": 0.6082198749730848
+    },
+    "stack": {
+      "weights": [
+        0.22433617150889965,
+        8.022680764057164,
+        0.2662239270572404,
+        0.5607085970769229
+      ],
+      "bias": -5.726303963376322,
+      "cutoff": 0.6095694472940583
+    }
+  },
+  "selection_oof": {
+    "logistic_aasist": {
+      "eer": 0.00011542012927056432,
+      "brier": 0.0016376667816998512
+    },
+    "forest_aasist": {
+      "eer": 0.0015004616805171143,
+      "brier": 0.0012292302786199771
+    },
+    "xgboost_aasist": {
+      "eer": 0.0,
+      "brier": 0.000851684315196523
+    },
+    "mean": {
+      "eer": 0.00023084025854112864,
+      "brier": 0.00102681078076511
+    },
+    "weighted": {
+      "eer": 0.00011542012927056432,
+      "brier": 0.0008415470708328014
+    },
+    "stack": {
+      "eer": 0.0,
+      "brier": 2.772822173090313e-05
+    }
+  },
+  "version": 1
+}

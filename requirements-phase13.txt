@@ -1,0 +1,2 @@
+# Training only. Inference uses the existing ONNX runtime.
+pyarrow==24.0.0

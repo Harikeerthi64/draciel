@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "case_id": "d392d3bb1a18462a9f3bafd159f9df26",
+  "assessment_sha256": "4394a99e00b5957c5c693344e66a0fe1804eccb4fe1fd7dcb794cbdd6cfd97c2",
+  "generated_at": "2026-12-17T09:21:38.499984+00:00",
+  "generation": {
+    "mode": "ollama",
+    "model": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "version": "0.40.23"
+    },
+    "attempts": 1,
+    "semantic_check": "passed",
+    "constraints": "Case-specific grammar and locked verdict"
+  },
+  "classification": "likely_genuine",
+  "synthetic_speech_risk": "low",
+  "review_required": false,
+  "summary": "The assessment is likely genuine. The four models support genuine speech.",
+  "technical": "The selected fusion method favored genuine speech, matching the individual predictions.",
+  "prose_refs": [
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E10",
+    "E11"
+  ],
+  "risk_explanation": "The investigation assigned low synthetic-speech risk. The detectors and selected fusion agreed.",
+  "detector_estimates": [
+    {
+      "ref": "E04",
+      "model": "Logistic regression",
+      "estimate": 8.083193279162515e-07,
+      "prediction": "genuine"
+    },
+    {
+      "ref": "E05",
+      "model": "Random forest",
+      "estimate": 0.0050036754482125564,
+      "prediction": "genuine"
+    },
+    {
+      "ref": "E06",
+      "model": "XGBoost",
+      "estimate": 1.768963509459632e-07,
+      "prediction": "genuine"
+    },
+    {
+      "ref": "E07",
+      "model": "AASIST",
+      "estimate": 0.0019039383712461074,
+      "prediction": "genuine"
+    }
+  ],
+  "evidence": [
+    {
+      "text": "Speech was detected in 57.1% of the recording.",
+      "refs": [
+        "E02",
+        "E03"
+      ]
+    },
+    {
+      "text": "Logistic regression, Random forest, XGBoost, and AASIST classified the recording as genuine.",
+      "refs": [
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ]
+    },
+    {
+      "text": "The selected fusion method favored genuine speech. It combines the same detector outputs and adds no independent vote.",
+      "refs": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "text": "The largest recorded TreeSHAP contribution, lfcc_18_median (-2.314), pushed the XGBoost raw score toward genuine. This describes model behavior only.",
+      "refs": [
+        "E06",
+        "E08",
+        "E09"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "start_seconds": 0.0,
+      "end_seconds": 2.12825,
+      "raw_score": -4.82839822769165,
+      "synthetic_probability": 0.0019039383712461074,
+      "prediction": "genuine"
+    }
+  ],
+  "limitations": [
+    "Risk is a policy category. It does not establish authenticity or speaker identity.",
+    "Model estimates are experimental. Shared features can lead to correlated errors."
+  ]
+}
